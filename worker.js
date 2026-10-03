@@ -10,7 +10,7 @@
  *    国が分からない場合（ローカルでのテスト時など）は何もせず、
  *    amazon-links.js側の言語ベースの判定にそのまま任せる。
  *
- * 2. 各レベル（N5/N4/N3/N2）のスペイン語版Kindle本の読者限定ボーナス問題
+ * 2. 各レベル（N5/N4/N3/N2）のKindle本の読者限定ボーナス問題
  *    （data/bonus_n{level}.json）を、本に印刷されたコードを知っている人
  *    にだけ配信すること。コードはこのファイルの中（サーバー側）にだけ
  *    置かれ、ブラウザ側のコードからは一切見えない。検証に成功したら、
@@ -27,12 +27,13 @@ const BONUS_CODES = {
   n4: "CUERVO-N4",
   n3: "CUERVO-N3",
   n2: "CUERVO-N2",
-  // 英語版の本専用のコード。スペイン語版の同じレベルとは別の問題セット
-  // （data/bonus_{level}en.json）を解放するので、別のレベルキー・
-  // 別のコードにしている。
+  // 英語版・ポルトガル語版の本専用のコード。スペイン語版の同じレベルとは
+  // 別の問題セット（data/bonus_{level}en.json, data/bonus_{level}pt.json）
+  // を解放するので、別のレベルキー・別のコードにしている。
   n5en: "CUERVO-N5-EN",
   n4en: "CUERVO-N4-EN",
   n3en: "CUERVO-N3-EN",
+  n5pt: "CUERVO-N5-PT",
 };
 
 // Cookieの署名に使うだけの秘密鍵（ブラウザには送らない）。
@@ -49,7 +50,7 @@ function bonusCookieName(level) {
 }
 
 const BONUS_COOKIE_MAX_AGE_SECONDS = 60 * 60 * 24 * 365; // 1年
-const BONUS_DATA_PATH_PATTERN = /^\/data\/bonus_(n5en|n4en|n3en|n5|n4|n3|n2)\.json$/;
+const BONUS_DATA_PATH_PATTERN = /^\/data\/bonus_(n5en|n4en|n3en|n5pt|n5|n4|n3|n2)\.json$/;
 
 async function hmacHex(message, secret) {
   const key = await crypto.subtle.importKey(

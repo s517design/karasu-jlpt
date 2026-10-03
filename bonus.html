@@ -101,11 +101,11 @@
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
 
-  // Cada nivel (N5/N4/N3/N2, más n5en para el libro en inglés) tiene su
-  // propio código, impreso solo en el libro correspondiente - por eso esta
-  // página necesita saber de cuál libro se trata. Sin ?level en la URL, se
-  // asume N5 (el primer libro que incluyó este código, para no romper el
-  // enlace ya impreso).
+  // Cada nivel (N5/N4/N3/N2, más n5en/n5pt para los libros en otros
+  // idiomas) tiene su propio código, impreso solo en el libro
+  // correspondiente - por eso esta página necesita saber de cuál libro se
+  // trata. Sin ?level en la URL, se asume N5 (el primer libro que incluyó
+  // este código, para no romper el enlace ya impreso).
   const BOOK_TITLES = {
     n5: "Gramática y Práctica JLPT N5",
     n4: "Gramática y Práctica JLPT N4",
@@ -114,8 +114,39 @@
     n5en: "JLPT N5 Grammar and Practice",
     n4en: "JLPT N4 Grammar and Practice",
     n3en: "JLPT N3 Grammar and Practice",
+    n5pt: "Gramática e Prática JLPT N5",
   };
-  const ENGLISH_LEVELS = new Set(["n5en", "n4en", "n3en"]);
+  // Cada idioma no-español tiene su propio juego de textos de la página.
+  // Añadir un idioma nuevo es solo agregar una entrada aquí, sin tocar la
+  // lógica de abajo.
+  const STRINGS = {
+    en: {
+      htmlLang: "en",
+      pageTitle: (baseLevel) => `Bonus mock exam for readers (${baseLevel}) — Karasu`,
+      heading: "Bonus mock exam for readers",
+      introHTML: (title) =>
+        `If you bought <strong id="book-title">${title}</strong>, ` +
+        "find the code at the end of the book (on the Credits page) and enter " +
+        "it here to unlock a bonus mock exam, exclusive to readers.",
+      placeholder: "Code from the book",
+      submit: "Unlock mock exam",
+      error: "That code isn't valid. Check the Credits page in the book and try again.",
+      checking: "Checking...",
+    },
+    pt: {
+      htmlLang: "pt",
+      pageTitle: (baseLevel) => `Simulado extra para leitores (${baseLevel}) — Karasu`,
+      heading: "Simulado extra para leitores",
+      introHTML: (title) =>
+        `Se você comprou <strong id="book-title">${title}</strong>, procure o ` +
+        "código no final do livro (na página de Créditos) e digite-o aqui " +
+        "para desbloquear um simulado extra, exclusivo para leitores.",
+      placeholder: "Código do livro",
+      submit: "Desbloquear simulado",
+      error: "Esse código não é válido. Verifique a página de Créditos do livro e tente novamente.",
+      checking: "Verificando...",
+    },
+  };
 
   function getLevelFromUrl() {
     const params = new URLSearchParams(window.location.search);
@@ -124,26 +155,22 @@
   }
 
   const level = getLevelFromUrl();
-  const isEnglish = ENGLISH_LEVELS.has(level);
+  const baseLevel = level.replace(/(en|pt)$/, "").toUpperCase();
+  const strings = level.endsWith("en") ? STRINGS.en : level.endsWith("pt") ? STRINGS.pt : null;
 
   document.getElementById("book-title").textContent = BOOK_TITLES[level];
 
-  if (isEnglish) {
-    document.documentElement.lang = "en";
-    document.getElementById("page-title").textContent =
-      `Bonus mock exam for readers (${level.replace("en", "").toUpperCase()}) — Karasu`;
-    document.getElementById("page-heading").textContent = "Bonus mock exam for readers";
-    document.getElementById("page-intro").innerHTML =
-      `If you bought <strong id="book-title">${BOOK_TITLES[level]}</strong>, ` +
-      "find the code at the end of the book (on the Credits page) and enter " +
-      "it here to unlock a bonus mock exam, exclusive to readers.";
-    document.getElementById("code-input").placeholder = "Code from the book";
-    document.getElementById("code-submit").textContent = "Unlock mock exam";
-    document.getElementById("code-error").textContent =
-      "That code isn't valid. Check the Credits page in the book and try again.";
+  if (strings) {
+    document.documentElement.lang = strings.htmlLang;
+    document.getElementById("page-title").textContent = strings.pageTitle(baseLevel);
+    document.getElementById("page-heading").textContent = strings.heading;
+    document.getElementById("page-intro").innerHTML = strings.introHTML(BOOK_TITLES[level]);
+    document.getElementById("code-input").placeholder = strings.placeholder;
+    document.getElementById("code-submit").textContent = strings.submit;
+    document.getElementById("code-error").textContent = strings.error;
   } else {
     document.getElementById("page-title").textContent =
-      `Simulacro extra para lectores (${level.toUpperCase()}) — Karasu`;
+      `Simulacro extra para lectores (${baseLevel}) — Karasu`;
   }
 
   const form = document.getElementById("code-form");
@@ -151,7 +178,7 @@
   const submitBtn = document.getElementById("code-submit");
   const errorMsg = document.getElementById("code-error");
   const submitDefaultText = submitBtn.textContent;
-  const checkingText = isEnglish ? "Checking..." : "Comprobando...";
+  const checkingText = strings ? strings.checking : "Comprobando...";
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();

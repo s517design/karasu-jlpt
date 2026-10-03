@@ -1,0 +1,200 @@
+[
+  {
+    "id": "bonus_n5pt_001",
+    "grammar_point": "〜ことができる",
+    "question_ja": "わたしは漢字を少し（　　）ことができます。",
+    "choices": ["書きます", "書いた", "書いて", "書く"],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_pt": "「ことができます」(conseguir fazer algo) vem depois da forma de dicionário do verbo (書く), não da forma -masu.",
+    "answer_sentence_ja": "わたしは漢字を少し書くことができます。",
+    "answer_sentence_pt": "Eu consigo escrever um pouco de kanji."
+  },
+  {
+    "id": "bonus_n5pt_002",
+    "grammar_point": "〜と思う",
+    "question_ja": "あしたは天気が（　　）とおもいます。",
+    "choices": ["いい", "いいです", "よくて", "よかった"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Antes de とおもいます (eu acho que), usa-se a forma simples do adjetivo (いい), não a forma educada.",
+    "answer_sentence_ja": "あしたは天気がいいとおもいます。",
+    "answer_sentence_pt": "Acho que o tempo vai estar bom amanhã."
+  },
+  {
+    "id": "bonus_n5pt_003",
+    "grammar_point": "〜ので",
+    "question_ja": "かぜをひいている（　　）、今日は休みます。",
+    "choices": ["のに", "ので", "けど", "でも"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "ので expressa uma razão de forma mais suave e objetiva do que から.",
+    "answer_sentence_ja": "かぜをひいているので、今日は休みます。",
+    "answer_sentence_pt": "Como estou gripado, vou descansar hoje."
+  },
+  {
+    "id": "bonus_n5pt_004",
+    "grammar_point": "〜のに",
+    "question_ja": "たくさんねた（　　）、まだねむいです。",
+    "choices": ["と", "のに", "ので", "から"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "のに expressa um resultado inesperado ou contrário ao que se esperava: dormiu bastante, mas ainda está com sono.",
+    "answer_sentence_ja": "たくさんねたのに、まだねむいです。",
+    "answer_sentence_pt": "Mesmo tendo dormido bastante, ainda estou com sono."
+  },
+  {
+    "id": "bonus_n5pt_005",
+    "grammar_point": "〜すぎる",
+    "question_ja": "きのうのよる、おさけを（　　）すぎて、あたまがいたいです。",
+    "choices": ["飲んだ", "飲んで", "飲み", "飲む"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜すぎる conecta-se à raiz da forma -masu do verbo (飲み), não à forma de dicionário nem à forma -ta.",
+    "answer_sentence_ja": "きのうのよる、おさけを飲みすぎて、あたまがいたいです。",
+    "answer_sentence_pt": "Ontem à noite bebi demais, e por isso minha cabeça está doendo."
+  },
+  {
+    "id": "bonus_n5pt_006",
+    "grammar_point": "〜かた",
+    "question_ja": "すみません、このかんじの（　　）をおしえてください。",
+    "choices": ["書きかた", "書くかた", "書いてかた", "書いたかた"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜かた (o jeito de fazer algo) conecta-se à raiz da forma -masu do verbo (書き), formando um substantivo.",
+    "answer_sentence_ja": "すみません、このかんじの書きかたをおしえてください。",
+    "answer_sentence_pt": "Desculpe, poderia me ensinar como se escreve este kanji?"
+  },
+  {
+    "id": "bonus_n5pt_007",
+    "grammar_point": "〜くなる",
+    "question_ja": "ふゆになると、（　　）なります。",
+    "choices": ["さむかった", "さむい", "さむくて", "さむく"],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_pt": "Antes de なります (ficar/tornar-se), um adjetivo -i muda para a forma 〜く (さむく).",
+    "answer_sentence_ja": "ふゆになると、さむくなります。",
+    "answer_sentence_pt": "Quando chega o inverno, fica frio."
+  },
+  {
+    "id": "bonus_n5pt_008",
+    "grammar_point": "〜つもり",
+    "question_ja": "来月、新しいアパートに（　　）つもりです。",
+    "choices": ["ひっこして", "ひっこす", "ひっこした", "ひっこします"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜つもりです (ter a intenção de) vem depois da forma de dicionário do verbo (ひっこす).",
+    "answer_sentence_ja": "来月、新しいアパートにひっこすつもりです。",
+    "answer_sentence_pt": "No mês que vem, pretendo me mudar para um apartamento novo."
+  },
+  {
+    "id": "bonus_n5pt_009",
+    "grammar_point": "〜たことがある",
+    "question_ja": "わたしはいちど、ふじさんに（　　）ことがあります。",
+    "choices": ["のぼります", "のぼる", "のぼった", "のぼって"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜たことがあります (já ter feito algo alguma vez) conecta-se à forma -ta do verbo (のぼった).",
+    "answer_sentence_ja": "わたしはいちど、ふじさんにのぼったことがあります。",
+    "answer_sentence_pt": "Eu já subi o Monte Fuji uma vez."
+  },
+  {
+    "id": "bonus_n5pt_010",
+    "grammar_point": "〜てみる",
+    "question_ja": "この新しいカフェに（　　）みたいです。",
+    "choices": ["行く", "行って", "行きます", "行った"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜てみる (tentar fazer, fazer e ver como é) conecta-se à forma -te do verbo (行って).",
+    "answer_sentence_ja": "この新しいカフェに行ってみたいです。",
+    "answer_sentence_pt": "Quero experimentar ir a este café novo."
+  },
+  {
+    "id": "bonus_n5pt_011",
+    "grammar_point": "〜ておく",
+    "question_ja": "友だちが来る前に、りょうりを（　　）おきます。",
+    "choices": ["つくります", "つくった", "つくって", "つくる"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜ておく (fazer algo de antemão, deixar preparado) conecta-se à forma -te do verbo (つくって).",
+    "answer_sentence_ja": "友だちが来る前に、りょうりをつくっておきます。",
+    "answer_sentence_pt": "Vou preparar a comida antes de os amigos chegarem."
+  },
+  {
+    "id": "bonus_n5pt_012",
+    "grammar_point": "〜てしまう",
+    "question_ja": "たいせつなノートを（　　）しまいました。",
+    "choices": ["よごした", "よごします", "よごして", "よごす"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜てしまう (acabar fazendo algo, muitas vezes com arrependimento) conecta-se à forma -te do verbo (よごして).",
+    "answer_sentence_ja": "たいせつなノートをよごしてしまいました。",
+    "answer_sentence_pt": "Acabei sujando meu caderno importante."
+  },
+  {
+    "id": "bonus_n5pt_013",
+    "grammar_point": "〜やすい",
+    "question_ja": "このじしょはせつめいがくわしくて、とても（　　）です。",
+    "choices": ["使ったやすい", "使いやすい", "使うやすい", "使ってやすい"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜やすい (fácil de fazer) conecta-se à raiz da forma -masu do verbo (使い).",
+    "answer_sentence_ja": "このじしょはせつめいがくわしくて、とても使いやすいです。",
+    "answer_sentence_pt": "Este dicionário tem explicações detalhadas, e é muito fácil de usar."
+  },
+  {
+    "id": "bonus_n5pt_014",
+    "grammar_point": "〜という",
+    "question_ja": "「もみじ」（　　）木をしっていますか。",
+    "choices": ["とも", "との", "とは", "という"],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_pt": "〜という (chamado de, que se chama) apresenta o nome de algo antes do substantivo que o descreve.",
+    "answer_sentence_ja": "「もみじ」という木をしっていますか。",
+    "answer_sentence_pt": "Você conhece uma árvore chamada \"momiji\"?"
+  },
+  {
+    "id": "bonus_n5pt_015",
+    "grammar_point": "〜かもしれない",
+    "question_ja": "来週、母が日本に（　　）かもしれません。",
+    "choices": ["来る", "来ます", "来て", "来た"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜かもしれない (pode ser que) conecta-se à forma simples do verbo (来る), não à forma -masu.",
+    "answer_sentence_ja": "来週、母が日本に来るかもしれません。",
+    "answer_sentence_pt": "Pode ser que minha mãe venha ao Japão na semana que vem."
+  },
+  {
+    "id": "bonus_n5pt_016",
+    "grammar_point": "あげる・くれる・もらう",
+    "question_ja": "わたしは先生にチョコレートを（　　）。",
+    "choices": ["くれました", "あげました", "くれます", "もらいました"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "あげました (dar) é usado quando o sujeito (eu) dá algo a outra pessoa; くれました seria usado se fosse a outra pessoa dando algo a mim.",
+    "answer_sentence_ja": "わたしは先生にチョコレートをあげました。",
+    "answer_sentence_pt": "Eu dei chocolate para o professor."
+  },
+  {
+    "id": "bonus_n5pt_017",
+    "grammar_point": "〜ほうがいい",
+    "question_ja": "おなかがいたい時は、びょういんに（　　）ほうがいいです。",
+    "choices": ["行った", "行く", "行きます", "行って"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ほうがいい (é melhor) conecta-se à forma -ta do verbo (行った) ao dar um conselho.",
+    "answer_sentence_ja": "おなかがいたい時は、びょういんに行ったほうがいいです。",
+    "answer_sentence_pt": "Quando você está com dor de barriga, é melhor ir ao hospital."
+  },
+  {
+    "id": "bonus_n5pt_018",
+    "grammar_point": "〜とき",
+    "question_ja": "日本に（　　）とき、カメラをもっていきました。",
+    "choices": ["行く", "行きます", "行った", "行って"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Como ainda não se tinha chegado ao Japão no momento em que a câmera foi levada, usa-se a forma de dicionário 行く, não a forma -ta 行った.",
+    "answer_sentence_ja": "日本に行くとき、カメラをもっていきました。",
+    "answer_sentence_pt": "Quando fui ao Japão, levei uma câmera."
+  }
+]

@@ -7,12 +7,99 @@
  *    間違えた問題があれば「repasar mis errores」で再挑戦できる
  */
 
-const LEVEL_LABELS = { n5: "N5", n4: "N4", n3: "N3", n2: "N2", n5en: "N5", n4en: "N4", n3en: "N3" };
-// "n5en"/"n4en" are the English-language bonus sets (data/bonus_{level}.json,
-// answer_sentence_en/explanation_en fields) - every other level/type is
-// Spanish-only. Kept as its own small set rather than a per-question
-// language field, since today only these bonus sets are English.
-const ENGLISH_LEVELS = new Set(["n5en", "n4en", "n3en"]);
+const LEVEL_LABELS = {
+  n5: "N5",
+  n4: "N4",
+  n3: "N3",
+  n2: "N2",
+  n5en: "N5",
+  n4en: "N4",
+  n3en: "N3",
+  n5pt: "N5",
+};
+// "n5en"/"n4en"/"n3en" are the English-language bonus sets, "n5pt" is the
+// Portuguese one (data/bonus_{level}.json, answer_sentence_{lang}/
+// explanation_{lang} fields) - every other level/type is Spanish-only.
+// Mapping each bonus level to its language here, rather than adding a
+// per-question language field, keeps adding a future language to a single
+// line: a new LEVEL_LABELS entry plus a new LANG_BY_LEVEL entry plus a new
+// UI_STRINGS entry below.
+const LANG_BY_LEVEL = { n5en: "en", n4en: "en", n3en: "en", n5pt: "pt" };
+
+// All the UI text that varies by language, keyed the same way as
+// LANG_BY_LEVEL's values ("es" is the default and reached by falling back
+// to this object's "es" entry whenever a level isn't in LANG_BY_LEVEL).
+// Today every non-Spanish level is bonus-only (no questions_{level}.json/
+// vocab_{level}.json exist for them), so the "es"-only strings further
+// below (type === "vocab"/"grammar" branches) don't need en/pt entries.
+const UI_STRINGS = {
+  es: {
+    progress: (n, total) => `Pregunta ${n} / ${total}`,
+    nextBtn: (isLast) => (isLast ? "Ver resultado" : "Siguiente pregunta →"),
+    reviewCompleteTitle: "¡Repaso terminado!",
+    reviewCompleteMessage: (total) =>
+      `Repasaste ${total} pregunta${total === 1 ? "" : "s"} que habías fallado antes. ¡Sigue así!`,
+    bonusCompleteTitleHTML: '¡Completaste el simulacro extra de <span data-level-label></span>!',
+    ranks: [
+      { min: 0.8, label: "🐦‍⬛ Cuervo veterano", message: "Vuelas alto: dominas la mayoría de este tramo del camino. Sigue así y el siguiente nivel será aún más tuyo." },
+      { min: 0.5, label: "Cuervo en vuelo", message: "Buen ritmo de vuelo. Con un poco más de práctica, este nivel dejará de ponerte a prueba." },
+      { min: 0, label: "Cuervo en el nido", message: "Todavía hay terreno nuevo por delante. Como todo buen vuelo, se empieza paso a paso — vamos a reforzar las bases juntos." },
+    ],
+    reviewBoxMessage: (count) =>
+      `Fallaste ${count} pregunta${count === 1 ? "" : "s"}. Repasarlas ayuda a que se te queden mejor.`,
+    reviewBtn: (count) => `Repasar mis ${count} error${count === 1 ? "" : "es"}`,
+    bonusShareText: (score, total, label) => `Hice ${score}/${total} en el simulacro extra de JLPT ${label} de Karasu.`,
+    copiedText: "¡Copiado! Pégalo donde quieras compartirlo",
+    shareBtnDefault: "Compartir mi resultado",
+    copyFailedText: "No se pudo copiar, cópialo manualmente",
+    tryAnotherLevel: "← Probar otro nivel",
+    bonusDocTitle: (label) => `Simulacro extra ${label} — Karasu`,
+  },
+  en: {
+    progress: (n, total) => `Question ${n} / ${total}`,
+    nextBtn: (isLast) => (isLast ? "See result" : "Next question →"),
+    reviewCompleteTitle: "Review complete!",
+    reviewCompleteMessage: (total) =>
+      `You reviewed ${total} question${total === 1 ? "" : "s"} you missed before. Keep it up!`,
+    bonusCompleteTitleHTML: 'You completed the <span data-level-label></span> bonus mock exam!',
+    ranks: [
+      { min: 0.8, label: "🐦‍⬛ Veteran crow", message: "You're flying high: you've mastered most of this stretch of the path. Keep it up." },
+      { min: 0.5, label: "Crow in flight", message: "Good pace. With a bit more practice, this level won't test you anymore." },
+      { min: 0, label: "Crow in the nest", message: "There's still new ground ahead. Every good flight starts step by step - let's strengthen the basics together." },
+    ],
+    reviewBoxMessage: (count) =>
+      `You missed ${count} question${count === 1 ? "" : "s"}. Reviewing them helps them stick.`,
+    reviewBtn: (count) => `Review my ${count} mistake${count === 1 ? "" : "s"}`,
+    bonusShareText: (score, total, label) => `I scored ${score}/${total} on the JLPT ${label} bonus mock exam from Karasu.`,
+    copiedText: "Copied! Paste it anywhere you want to share it",
+    shareBtnDefault: "Share my result",
+    copyFailedText: "Couldn't copy it, copy it manually",
+    tryAnotherLevel: "← Try another level",
+    bonusDocTitle: (label) => `${label} Bonus Mock Exam — Karasu`,
+  },
+  pt: {
+    progress: (n, total) => `Pergunta ${n} / ${total}`,
+    nextBtn: (isLast) => (isLast ? "Ver resultado" : "Próxima pergunta →"),
+    reviewCompleteTitle: "Revisão concluída!",
+    reviewCompleteMessage: (total) =>
+      `Você revisou ${total} pergunta${total === 1 ? "" : "s"} que tinha errado antes. Continue assim!`,
+    bonusCompleteTitleHTML: 'Você completou o simulado extra de <span data-level-label></span>!',
+    ranks: [
+      { min: 0.8, label: "🐦‍⬛ Corvo veterano", message: "Você está voando alto: domina a maior parte deste trecho do caminho. Continue assim e o próximo nível será ainda mais seu." },
+      { min: 0.5, label: "Corvo em voo", message: "Bom ritmo de voo. Com um pouco mais de prática, este nível vai deixar de te testar." },
+      { min: 0, label: "Corvo no ninho", message: "Ainda há terreno novo pela frente. Como todo bom voo, começa passo a passo — vamos reforçar as bases juntos." },
+    ],
+    reviewBoxMessage: (count) =>
+      `Você errou ${count} pergunta${count === 1 ? "" : "s"}. Revisá-las ajuda a fixar melhor.`,
+    reviewBtn: (count) => `Revisar meus ${count} erro${count === 1 ? "" : "s"}`,
+    bonusShareText: (score, total, label) => `Fiz ${score}/${total} no simulado extra de JLPT ${label} da Karasu.`,
+    copiedText: "Copiado! Cole onde quiser compartilhar",
+    shareBtnDefault: "Compartilhar meu resultado",
+    copyFailedText: "Não foi possível copiar, copie manualmente",
+    tryAnotherLevel: "← Experimentar outro nível",
+    bonusDocTitle: (label) => `Simulado extra ${label} — Karasu`,
+  },
+};
 // レベルアップの順番（N5が一番やさしく、N2が一番むずかしい）
 const NEXT_LEVEL = { n5: "n4", n4: "n3", n3: "n2", n2: null };
 const PLACEMENT_LEVELS = ["n5", "n4", "n3", "n2"];
@@ -56,7 +143,8 @@ class Quiz {
   constructor(questions, level, options = {}) {
     this.level = level;
     this.type = options.type || "grammar";
-    this.isEnglish = ENGLISH_LEVELS.has(level);
+    this.lang = LANG_BY_LEVEL[level] || "es";
+    this.strings = UI_STRINGS[this.lang];
     this.isReview = Boolean(options.isReview);
     this.isPlacement = Boolean(options.isPlacement);
     this.questions = options.skipShuffle ? questions : shuffle(questions);
@@ -102,9 +190,7 @@ class Quiz {
     const q = this.currentQuestion();
 
     const progressPercent = Math.round((this.index / total) * 100);
-    this.els.progressText.textContent = this.isEnglish
-      ? `Question ${this.index + 1} / ${total}`
-      : `Pregunta ${this.index + 1} / ${total}`;
+    this.els.progressText.textContent = this.strings.progress(this.index + 1, total);
     this.els.progressBar.style.width = `${progressPercent}%`;
     this.els.progressBarWrap.setAttribute("aria-valuenow", String(progressPercent));
 
@@ -160,19 +246,12 @@ class Quiz {
     }
 
     this.els.answerSentenceJa.textContent = q.answer_sentence_ja || q.question_ja;
-    this.els.answerSentenceEs.textContent =
-      (this.isEnglish ? q.answer_sentence_en : q.answer_sentence_es) || "";
-    this.els.explanationEs.textContent = (this.isEnglish ? q.explanation_en : q.explanation_es) || "";
+    this.els.answerSentenceEs.textContent = q[`answer_sentence_${this.lang}`] || "";
+    this.els.explanationEs.textContent = q[`explanation_${this.lang}`] || "";
     this.els.explanation.classList.add("is-visible");
     this.els.nextBtn.disabled = false;
     const isLastQuestion = this.index === this.questions.length - 1;
-    this.els.nextBtn.textContent = this.isEnglish
-      ? isLastQuestion
-        ? "See result"
-        : "Next question →"
-      : isLastQuestion
-        ? "Ver resultado"
-        : "Siguiente pregunta →";
+    this.els.nextBtn.textContent = this.strings.nextBtn(isLastQuestion);
   }
 
   goNext() {
@@ -214,16 +293,18 @@ class Quiz {
     document.getElementById("result-score").textContent = `${this.score} / ${total}`;
 
     if (this.isReview) {
-      titleEl.textContent = this.isEnglish ? "Review complete!" : "¡Repaso terminado!";
+      titleEl.textContent = this.strings.reviewCompleteTitle;
       rankEl.style.display = "none";
-      document.getElementById("result-message").textContent = this.isEnglish
-        ? `You reviewed ${total} question${total === 1 ? "" : "s"} you missed before. Keep it up!`
-        : `Repasaste ${total} pregunta${total === 1 ? "" : "s"} que habías fallado antes. ¡Sigue así!`;
+      document.getElementById("result-message").textContent =
+        this.strings.reviewCompleteMessage(total);
       document.getElementById("next-level-box").hidden = true;
       document.getElementById("share-cta").hidden = true;
     } else {
-      if (this.isEnglish) {
-        titleEl.innerHTML = 'You completed the <span data-level-label></span> bonus mock exam!';
+      // Every non-Spanish level is bonus-only today, so it always gets the
+      // bonus-exam title; Spanish levels can also be the free grammar/vocab
+      // quiz, so those keep their own type-dependent title.
+      if (this.lang !== "es") {
+        titleEl.innerHTML = this.strings.bonusCompleteTitleHTML;
       } else {
         titleEl.innerHTML =
           this.type === "vocab"
@@ -238,30 +319,9 @@ class Quiz {
       rankEl.style.display = "";
 
       const ratio = this.score / total;
-      let rank, message;
-      if (this.isEnglish) {
-        if (ratio >= 0.8) {
-          rank = "🐦‍⬛ Veteran crow";
-          message = "You're flying high: you've mastered most of this stretch of the path. Keep it up.";
-        } else if (ratio >= 0.5) {
-          rank = "Crow in flight";
-          message = "Good pace. With a bit more practice, this level won't test you anymore.";
-        } else {
-          rank = "Crow in the nest";
-          message = "There's still new ground ahead. Every good flight starts step by step - let's strengthen the basics together.";
-        }
-      } else if (ratio >= 0.8) {
-        rank = "🐦‍⬛ Cuervo veterano";
-        message = "Vuelas alto: dominas la mayoría de este tramo del camino. Sigue así y el siguiente nivel será aún más tuyo.";
-      } else if (ratio >= 0.5) {
-        rank = "Cuervo en vuelo";
-        message = "Buen ritmo de vuelo. Con un poco más de práctica, este nivel dejará de ponerte a prueba.";
-      } else {
-        rank = "Cuervo en el nido";
-        message = "Todavía hay terreno nuevo por delante. Como todo buen vuelo, se empieza paso a paso — vamos a reforzar las bases juntos.";
-      }
-      rankEl.textContent = rank;
-      document.getElementById("result-message").textContent = message;
+      const tier = this.strings.ranks.find((r) => ratio >= r.min);
+      rankEl.textContent = tier.label;
+      document.getElementById("result-message").textContent = tier.message;
 
       if (this.type === "bonus") {
         // Quien llega aquí ya compró el libro (desbloqueó este simulacro
@@ -297,12 +357,8 @@ class Quiz {
     const reviewBtn = document.getElementById("review-btn");
     const count = this.wrongQuestions.length;
     if (count > 0) {
-      document.getElementById("review-message").textContent = this.isEnglish
-        ? `You missed ${count} question${count === 1 ? "" : "s"}. Reviewing them helps them stick.`
-        : `Fallaste ${count} pregunta${count === 1 ? "" : "s"}. Repasarlas ayuda a que se te queden mejor.`;
-      reviewBtn.textContent = this.isEnglish
-        ? `Review my ${count} mistake${count === 1 ? "" : "s"}`
-        : `Repasar mis ${count} error${count === 1 ? "" : "es"}`;
+      document.getElementById("review-message").textContent = this.strings.reviewBoxMessage(count);
+      reviewBtn.textContent = this.strings.reviewBtn(count);
       reviewBtn.onclick = () => this.startReview();
       reviewBox.hidden = false;
     } else {
@@ -375,29 +431,23 @@ class Quiz {
     // que no tiene sentido invitar a quien lo vea a "probarlo también" -
     // no podría sin haber comprado el libro.
     let shareText;
-    if (this.isEnglish) {
-      shareText = `I scored ${this.score}/${total} on the JLPT ${LEVEL_LABELS[this.level]} bonus mock exam from Karasu.`;
-    } else if (this.type === "bonus") {
-      shareText = `Hice ${this.score}/${total} en el simulacro extra de JLPT ${LEVEL_LABELS[this.level]} de Karasu.`;
+    if (this.lang !== "es" || this.type === "bonus") {
+      shareText = this.strings.bonusShareText(this.score, total, LEVEL_LABELS[this.level]);
     } else {
       const topic = this.type === "vocab" ? "vocabulario" : "gramática";
       shareText = `Hice ${this.score}/${total} en la práctica de ${topic} JLPT ${LEVEL_LABELS[this.level]} de Karasu. ¡Pruébalo tú también!`;
     }
     const shareUrl = window.location.href;
-    const copiedText = this.isEnglish
-      ? "Copied! Paste it anywhere you want to share it"
-      : "¡Copiado! Pégalo donde quieras compartirlo";
-    const shareBtnDefaultText = this.isEnglish ? "Share my result" : "Compartir mi resultado";
-    const copyFailedText = this.isEnglish
-      ? "Couldn't copy it, copy it manually"
-      : "No se pudo copiar, cópialo manualmente";
+    const copiedText = this.strings.copiedText;
+    const shareBtnDefaultText = this.strings.shareBtnDefault;
+    const copyFailedText = this.strings.copyFailedText;
     // The button's static HTML text is Spanish by default - reset it here
-    // so an English session doesn't flash Spanish text before the first
+    // so a non-Spanish session doesn't flash Spanish text before the first
     // click (and so re-entering results after a review isn't left stale).
     shareBtn.textContent = shareBtnDefaultText;
     const tryAnotherLevelLink = document.getElementById("try-another-level-link");
     if (tryAnotherLevelLink) {
-      tryAnotherLevelLink.textContent = this.isEnglish ? "← Try another level" : "← Probar otro nivel";
+      tryAnotherLevelLink.textContent = this.strings.tryAnotherLevel;
     }
 
     shareBtn.onclick = async () => {
@@ -481,14 +531,16 @@ async function initLevelQuiz() {
   document.querySelectorAll("[data-level-label]").forEach((el) => {
     el.textContent = LEVEL_LABELS[level];
   });
-  document.title = ENGLISH_LEVELS.has(level)
-    ? `${LEVEL_LABELS[level]} Bonus Mock Exam — Karasu`
-    : type === "vocab"
-      ? `Vocabulario y Kanji ${LEVEL_LABELS[level]} — Karasu`
-      : type === "bonus"
-        ? `Simulacro extra ${LEVEL_LABELS[level]} — Karasu`
-        : `Práctica JLPT ${LEVEL_LABELS[level]} — Karasu`;
-  document.documentElement.lang = ENGLISH_LEVELS.has(level) ? "en" : "es";
+  const lang = LANG_BY_LEVEL[level] || "es";
+  document.title =
+    lang !== "es"
+      ? UI_STRINGS[lang].bonusDocTitle(LEVEL_LABELS[level])
+      : type === "vocab"
+        ? `Vocabulario y Kanji ${LEVEL_LABELS[level]} — Karasu`
+        : type === "bonus"
+          ? `Simulacro extra ${LEVEL_LABELS[level]} — Karasu`
+          : `Práctica JLPT ${LEVEL_LABELS[level]} — Karasu`;
+  document.documentElement.lang = lang;
   // El simulacro extra no es contenido público/indexable (está bloqueado
   // detrás de un código), así que no debe anunciarse como un Course
   // gratuito en los datos estructurados.
