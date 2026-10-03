@@ -34,6 +34,7 @@ const BONUS_CODES = {
   n4en: "CUERVO-N4-EN",
   n3en: "CUERVO-N3-EN",
   n5pt: "CUERVO-N5-PT",
+  n4pt: "CUERVO-N4-PT",
 };
 
 // Cookieの署名に使うだけの秘密鍵（ブラウザには送らない）。
@@ -50,7 +51,7 @@ function bonusCookieName(level) {
 }
 
 const BONUS_COOKIE_MAX_AGE_SECONDS = 60 * 60 * 24 * 365; // 1年
-const BONUS_DATA_PATH_PATTERN = /^\/data\/bonus_(n5en|n4en|n3en|n5pt|n5|n4|n3|n2)\.json$/;
+const BONUS_DATA_PATH_PATTERN = /^\/data\/bonus_(n5en|n4en|n3en|n5pt|n4pt|n5|n4|n3|n2)\.json$/;
 
 async function hmacHex(message, secret) {
   const key = await crypto.subtle.importKey(

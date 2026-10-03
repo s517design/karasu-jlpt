@@ -1,0 +1,200 @@
+[
+  {
+    "id": "bonus_n4pt_001",
+    "grammar_point": "〜そうだ（様態）",
+    "question_ja": "この料理、とても（　　）です。",
+    "choices": ["おいしそう", "おいしいそう", "おいしくそう", "おいしいだ"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜そうだ (aparência) conecta-se à raiz do adjetivo -i (おいし), sem o い final, formando おいしそう. おいしいそう é a forma de ouvir dizer (dembun), おいしくそう e おいしいだ são formas incorretas.",
+    "answer_sentence_ja": "この料理、とてもおいしそうです。",
+    "answer_sentence_pt": "Esta comida parece muito gostosa."
+  },
+  {
+    "id": "bonus_n4pt_002",
+    "grammar_point": "〜ようだ（様態）",
+    "question_ja": "音がしないから、だれも（　　）ようです。",
+    "choices": ["いない", "いた", "いて", "います"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ようだ (suposição) se conecta à forma simples do verbo. Como não há som, infere-se que não há ninguém: いない. いた é o passado, いて é a forma -te, います é a forma educada; nenhuma se encaixa antes de ようだ aqui.",
+    "answer_sentence_ja": "音がしないから、だれもいないようです。",
+    "answer_sentence_pt": "Como não há som, parece que não tem ninguém."
+  },
+  {
+    "id": "bonus_n4pt_003",
+    "grammar_point": "〜らしい（推測）",
+    "question_ja": "この店はいつも行列ができているから、（　　）らしいです。",
+    "choices": ["人気", "人気だ", "人気な", "人気の"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜らしい conecta-se diretamente ao substantivo sem partícula, então 人気らしい está correto. 人気だ, 人気な e 人気の acrescentam elementos extras desnecessários antes de らしい.",
+    "answer_sentence_ja": "この店はいつも行列ができているから、人気らしいです。",
+    "answer_sentence_pt": "Esta loja sempre tem fila, então parece que é popular."
+  },
+  {
+    "id": "bonus_n4pt_004",
+    "grammar_point": "〜てみる",
+    "question_ja": "このカフェに（　　）みたいです。",
+    "choices": ["行く", "行って", "行った", "行きます"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜てみる (tentar fazer) conecta-se à forma -te do verbo, então 行ってみたいです está correto. 行く é a forma de dicionário, 行った é a forma -ta, e 行きます é a forma -masu; nenhuma se une assim a みる.",
+    "answer_sentence_ja": "このカフェに行ってみたいです。",
+    "answer_sentence_pt": "Quero experimentar ir a este café."
+  },
+  {
+    "id": "bonus_n4pt_005",
+    "grammar_point": "〜てしまう",
+    "question_ja": "たいせつな本を（　　）しまいました。",
+    "choices": ["よごす", "よごした", "よごして", "よごさない"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜てしまう conecta-se à forma -te do verbo, então よごして está correto. よごす é a forma de dicionário, よごした é a forma -ta, e よごさない é a forma negativa; nenhuma se une assim a しまう.",
+    "answer_sentence_ja": "たいせつな本を、よごしてしまいました。",
+    "answer_sentence_pt": "Acabei sujando um livro importante."
+  },
+  {
+    "id": "bonus_n4pt_006",
+    "grammar_point": "〜のに",
+    "question_ja": "がんばって練習した（　　）、試合にまけました。",
+    "choices": ["のに", "し", "から", "まで"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "のに expressa surpresa por um resultado contrário ao esperado ('apesar de ter praticado com empenho, perdi a partida'). し enumera razões, から e まで não expressam esse contraste.",
+    "answer_sentence_ja": "がんばって練習したのに、試合にまけました。",
+    "answer_sentence_pt": "Apesar de ter praticado com empenho, perdi a partida."
+  },
+  {
+    "id": "bonus_n4pt_007",
+    "grammar_point": "〜し",
+    "question_ja": "このアパートはしずかだ（　　）、やちんも安いです。",
+    "choices": ["のに", "から", "し", "けど"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "し enumera várias razões, com o matiz de 'além disso'. のに expressa contraste, から expressa só uma razão isolada, e けど expressa contraste suave; nenhuma expressa a enumeração como し.",
+    "answer_sentence_ja": "このアパートはしずかだし、やちんも安いです。",
+    "answer_sentence_pt": "Este apartamento é tranquilo, e além disso o aluguel é barato."
+  },
+  {
+    "id": "bonus_n4pt_008",
+    "grammar_point": "〜ほど〜ない",
+    "question_ja": "きょうは、おとといほど（　　）です。",
+    "choices": ["さむい", "さむくない", "さむかった", "さむくて"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜ほど〜ない expressa um grau comparativamente menor. さむくない (não está tão frio) está correto. さむい, さむかった e さむくて não formam a estrutura negativa necessária.",
+    "answer_sentence_ja": "きょうは、おとといほどさむくないです。",
+    "answer_sentence_pt": "Hoje não está tão frio quanto anteontem."
+  },
+  {
+    "id": "bonus_n4pt_009",
+    "grammar_point": "〜と（仮定・条件）",
+    "question_ja": "このレバーを引く（　　）、水が出ます。",
+    "choices": ["なら", "たら", "と", "ば"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜と expressa uma lei natural: 'sempre que A, B acontece'. なら, たら e ば são outras formas condicionais que não expressam essa relação automática e repetível.",
+    "answer_sentence_ja": "このレバーを引くと、水が出ます。",
+    "answer_sentence_pt": "Se você puxar esta alavanca, sai água."
+  },
+  {
+    "id": "bonus_n4pt_010",
+    "grammar_point": "〜たら",
+    "question_ja": "もし熱が（　　）、学校を休んでね。",
+    "choices": ["あるなら", "あったら", "あると", "あれば"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "もし〜たら é o par condicional mais usado na conversa cotidiana, então あったら está correto. あるなら, あると e あれば são outras formas condicionais com nuances diferentes.",
+    "answer_sentence_ja": "もし熱があったら、学校を休んでね。",
+    "answer_sentence_pt": "Se você tiver febre, falta à escola, tá?"
+  },
+  {
+    "id": "bonus_n4pt_011",
+    "grammar_point": "疑問詞＋か",
+    "question_ja": "ひきだしの中に（　　）入っているかもしれません。",
+    "choices": ["何も", "何が", "何か", "何と"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "何か (algo não especificado) é usado antes de かもしれません. 何も é usado com negação, 何が é o sujeito de uma pergunta, e 何と expressa 'com o quê'; nenhuma se encaixa.",
+    "answer_sentence_ja": "ひきだしの中に何か入っているかもしれません。",
+    "answer_sentence_pt": "Pode ser que tenha alguma coisa dentro da gaveta."
+  },
+  {
+    "id": "bonus_n4pt_012",
+    "grammar_point": "疑問詞＋も",
+    "question_ja": "きのうは、いそがしくて（　　）食べられませんでした。",
+    "choices": ["何も", "何か", "何を", "何が"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "何も＋negação expressa uma negação total ('não comi nada'). 何か é usado em frases afirmativas, e 何を／何が levam partículas diferentes; nenhuma se encaixa.",
+    "answer_sentence_ja": "きのうは、いそがしくて何も食べられませんでした。",
+    "answer_sentence_pt": "Ontem estava ocupado e não consegui comer nada."
+  },
+  {
+    "id": "bonus_n4pt_013",
+    "grammar_point": "〜がる",
+    "question_ja": "息子は、新しいゲームを（　　）います。",
+    "choices": ["ほしくて", "ほしがる", "ほしがって", "ほしいで"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜がる expressa que outra pessoa mostra sinais de sentir um desejo, então ほしがって está correto. ほしくて é a forma -te do adjetivo ほしい (usado para a própria pessoa), ほしがる é a forma de dicionário, e ほしいで é incorreta.",
+    "answer_sentence_ja": "息子は、新しいゲームをほしがっています。",
+    "answer_sentence_pt": "Meu filho quer um jogo novo."
+  },
+  {
+    "id": "bonus_n4pt_014",
+    "grammar_point": "〜たがる",
+    "question_ja": "娘は、いつもお菓子を（　　）ます。",
+    "choices": ["食べたい", "食べたがり", "食べる", "食べて"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜たがる expressa que outra pessoa mostra sinais de querer fazer algo, então 食べたがります está correto. 食べたい expressa o desejo da própria pessoa, 食べる é a forma de dicionário, e 食べて é a forma -te.",
+    "answer_sentence_ja": "娘は、いつもお菓子を食べたがります。",
+    "answer_sentence_pt": "Minha filha sempre quer comer doces."
+  },
+  {
+    "id": "bonus_n4pt_015",
+    "grammar_point": "〜かもしれない",
+    "question_ja": "らいしゅう、台風が（　　）かもしれません。",
+    "choices": ["来る", "来て", "来た", "来ます"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜かもしれない conecta-se à forma simples do verbo, então 来る está correto. 来て é a forma -te, 来た é a forma -ta, e 来ます é a forma -masu; nenhuma se une assim a かもしれない.",
+    "answer_sentence_ja": "らいしゅう、台風が来るかもしれません。",
+    "answer_sentence_pt": "Semana que vem, pode ser que venha um tufão."
+  },
+  {
+    "id": "bonus_n4pt_016",
+    "grammar_point": "〜てもらえますか",
+    "question_ja": "すみませんが、まどを（　　）もらえますか。",
+    "choices": ["しめた", "しめます", "しめて", "しめる"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜てもらえますか é um pedido educado que se une à forma -te, então しめて está correto. しめた é a forma -ta, しめます é a forma -masu, e しめる é a forma de dicionário; nenhuma é a forma -te.",
+    "answer_sentence_ja": "すみませんが、まどをしめてもらえますか。",
+    "answer_sentence_pt": "Desculpe, você poderia fechar a janela?"
+  },
+  {
+    "id": "bonus_n4pt_017",
+    "grammar_point": "〜という",
+    "question_ja": "「ありがた迷惑」（　　）言葉を知っていますか。",
+    "choices": ["とも", "とは", "という", "との"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜という apresenta o nome de algo antes do substantivo que o descreve. とも, とは e との não expressam essa apresentação de nome.",
+    "answer_sentence_ja": "「ありがた迷惑」という言葉を知っていますか。",
+    "answer_sentence_pt": "Você conhece a expressão \"arigata-meiwaku\"?"
+  },
+  {
+    "id": "bonus_n4pt_018",
+    "grammar_point": "〜場合",
+    "question_ja": "遅れる（　　）は、かならずれんらくしてください。",
+    "choices": ["とき", "ところ", "場合", "うち"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜場合 expressa uma hipótese sobre uma situação específica. とき, ところ e うち têm significados diferentes e não expressam a mesma condição hipotética.",
+    "answer_sentence_ja": "遅れる場合は、かならずれんらくしてください。",
+    "answer_sentence_pt": "Caso vá se atrasar, entre em contato sem falta."
+  }
+]

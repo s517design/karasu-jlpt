@@ -16,15 +16,16 @@ const LEVEL_LABELS = {
   n4en: "N4",
   n3en: "N3",
   n5pt: "N5",
+  n4pt: "N4",
 };
-// "n5en"/"n4en"/"n3en" are the English-language bonus sets, "n5pt" is the
-// Portuguese one (data/bonus_{level}.json, answer_sentence_{lang}/
+// "n5en"/"n4en"/"n3en" are the English-language bonus sets, "n5pt"/"n4pt"
+// are the Portuguese ones (data/bonus_{level}.json, answer_sentence_{lang}/
 // explanation_{lang} fields) - every other level/type is Spanish-only.
 // Mapping each bonus level to its language here, rather than adding a
 // per-question language field, keeps adding a future language to a single
 // line: a new LEVEL_LABELS entry plus a new LANG_BY_LEVEL entry plus a new
 // UI_STRINGS entry below.
-const LANG_BY_LEVEL = { n5en: "en", n4en: "en", n3en: "en", n5pt: "pt" };
+const LANG_BY_LEVEL = { n5en: "en", n4en: "en", n3en: "en", n5pt: "pt", n4pt: "pt" };
 
 // All the UI text that varies by language, keyed the same way as
 // LANG_BY_LEVEL's values ("es" is the default and reached by falling back
