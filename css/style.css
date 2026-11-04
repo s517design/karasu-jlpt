@@ -341,7 +341,12 @@ section {
 /* ----- 本の紹介カード ----- */
 .book-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  /* auto-fillにする理由：auto-fitだとカード数が少ないグリッド（英語版の
+     「教養」セクションなど、本が2冊しかない場合）で、空いた列幅を
+     残り少ないカードが吸収してしまい、1枚だけ他のセクションより
+     不自然に大きく表示されてしまう。auto-fillは空の列をそのまま
+     残すので、カード数に関わらず同じ幅で揃う。 */
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 24px;
 }
 .book-card {
