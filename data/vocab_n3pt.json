@@ -1,0 +1,482 @@
+[
+  {
+    "id": "vocab_n3_001",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "先生に【相談します】。",
+    "choices": [
+      "そうだんします",
+      "そうろんします",
+      "あいだんします",
+      "そうたんします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「相談する」se lê「そうだんする」(consultar).",
+    "answer_sentence_ja": "先生に相談します。",
+    "answer_sentence_pt": "Consulto o professor."
+  },
+  {
+    "id": "vocab_n3_002",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "よていを【確認します】。",
+    "choices": [
+      "かくにんします",
+      "かくじつします",
+      "こうにんします",
+      "かっきんします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「確認する」se lê「かくにんする」(confirmar).",
+    "answer_sentence_ja": "よていを確認します。",
+    "answer_sentence_pt": "Confirmo o horário."
+  },
+  {
+    "id": "vocab_n3_003",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "会議に【参加します】。",
+    "choices": [
+      "さんかします",
+      "さんがします",
+      "さんにゅうします",
+      "さんせいします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「参加する」se lê「さんかする」(participar). Não confundir com「賛成する(さんせいする)」.",
+    "answer_sentence_ja": "会議に参加します。",
+    "answer_sentence_pt": "Participo da reunião."
+  },
+  {
+    "id": "vocab_n3_004",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "仕事が【完成しました】。",
+    "choices": [
+      "かんせいしました",
+      "かんぜんしました",
+      "かんじょうしました",
+      "がんせいしました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「完成する」se lê「かんせいする」(ficar concluído). Não confundir com「完全(かんぜん)」.",
+    "answer_sentence_ja": "仕事が完成しました。",
+    "answer_sentence_pt": "O trabalho foi concluído."
+  },
+  {
+    "id": "vocab_n3_005",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "人口が【増えて】います。",
+    "choices": [
+      "ふえて",
+      "ましえて",
+      "まして",
+      "ぞうえて"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「増える」se lê「ふえる」(aumentar).",
+    "answer_sentence_ja": "人口が増えています。",
+    "answer_sentence_pt": "A população está aumentando."
+  },
+  {
+    "id": "vocab_n3_006",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "来月【引っ越します】。",
+    "choices": [
+      "ひっこします",
+      "いんこします",
+      "ひきこします",
+      "ひっごします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「引っ越す」se lê「ひっこす」(mudar de casa).",
+    "answer_sentence_ja": "来月引っ越します。",
+    "answer_sentence_pt": "No mês que vem eu me mudo."
+  },
+  {
+    "id": "vocab_n3_007",
+    "grammar_point": "ことばの意味",
+    "question_ja": "さそいを【断りました】。",
+    "choices": [
+      "recusar",
+      "aceitar",
+      "esquecer",
+      "lembrar"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「断る」significa「recusar」.",
+    "answer_sentence_ja": "さそいを断りました。",
+    "answer_sentence_pt": "Recusei o convite."
+  },
+  {
+    "id": "vocab_n3_008",
+    "grammar_point": "ことばの意味",
+    "question_ja": "留学で【苦労しました】。",
+    "choices": [
+      "passar por dificuldades",
+      "divertir-se",
+      "descansar",
+      "ganhar dinheiro"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「苦労する」significa「passar por dificuldades / se esforçar com privações」.",
+    "answer_sentence_ja": "留学で苦労しました。",
+    "answer_sentence_pt": "Passei por dificuldades durante meu estudo no exterior."
+  },
+  {
+    "id": "vocab_n3_009",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かれは【おだやか】なひとです。",
+    "choices": [
+      "tranquilo, pacífico",
+      "irritável",
+      "ruidoso",
+      "distraído"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「おだやかな」significa「tranquilo / pacífico」.",
+    "answer_sentence_ja": "かれはおだやかなひとです。",
+    "answer_sentence_pt": "Ele é uma pessoa tranquila e pacífica."
+  },
+  {
+    "id": "vocab_n3_010",
+    "grammar_point": "ことばの意味",
+    "question_ja": "【まえむき】にかんがえましょう。",
+    "choices": [
+      "de forma positiva",
+      "de forma negativa",
+      "de forma estranha",
+      "de forma lenta"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「まえむきな」significa「positivo / com atitude construtiva」.",
+    "answer_sentence_ja": "まえむきにかんがえましょう。",
+    "answer_sentence_pt": "Vamos pensar de forma positiva."
+  },
+  {
+    "id": "vocab_n3_011",
+    "grammar_point": "ことばの意味",
+    "question_ja": "くすりをのんだら、【かえって】ぐあいがわるくなった。",
+    "choices": [
+      "pelo contrário",
+      "é claro",
+      "pouco a pouco",
+      "finalmente"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「かえって」significa「pelo contrário / ao contrário do esperado」. Expressa um resultado contrário ao previsto.",
+    "answer_sentence_ja": "くすりをのんだら、かえってぐあいがわるくなった。",
+    "answer_sentence_pt": "Ao tomar o remédio, pelo contrário, me senti pior."
+  },
+  {
+    "id": "vocab_n3_012",
+    "grammar_point": "ことばの意味",
+    "question_ja": "【どうしても】いきたいです。",
+    "choices": [
+      "definitivamente",
+      "talvez",
+      "quase nunca",
+      "de vez em quando"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「どうしても」significa「definitivamente, não importa o quê」.",
+    "answer_sentence_ja": "どうしてもいきたいです。",
+    "answer_sentence_pt": "Quero ir custe o que custar."
+  },
+  {
+    "id": "vocab_n3_013",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "きゃくを【訪問します】。",
+    "choices": [
+      "ほうもんします",
+      "ほうぶんします",
+      "とうもんします",
+      "ほうかんします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「訪問する」se lê「ほうもんする」(visitar).",
+    "answer_sentence_ja": "きゃくを訪問します。",
+    "answer_sentence_pt": "Visito o cliente."
+  },
+  {
+    "id": "vocab_n3_014",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "合格のために【努力します】。",
+    "choices": [
+      "どりょくします",
+      "どりきします",
+      "のうりょくします",
+      "どうりょくします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「努力する」se lê「どりょくする」(esforçar-se). Não confundir com「能力(のうりょく)」.",
+    "answer_sentence_ja": "合格のために努力します。",
+    "answer_sentence_pt": "Me esforço para passar."
+  },
+  {
+    "id": "vocab_n3_015",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "実験に【失敗しました】。",
+    "choices": [
+      "しっぱいしました",
+      "しつばいしました",
+      "しっぱんしました",
+      "せいこうしました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「失敗する」se lê「しっぱいする」(fracassar). 「成功する(せいこうする)」tem sentido oposto.",
+    "answer_sentence_ja": "実験に失敗しました。",
+    "answer_sentence_pt": "Fracassei no experimento."
+  },
+  {
+    "id": "vocab_n3_016",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "来年の計画を【決定しました】。",
+    "choices": [
+      "けっていしました",
+      "けつじょうしました",
+      "けってしました",
+      "かくていしました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「決定する」se lê「けっていする」(decidir). Não confundir com「確定する(かくていする)」.",
+    "answer_sentence_ja": "来年の計画を決定しました。",
+    "answer_sentence_pt": "Decidimos o plano para o ano que vem."
+  },
+  {
+    "id": "vocab_n3_017",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "きせつが【変化します】。",
+    "choices": [
+      "へんかします",
+      "へんげします",
+      "へんこうします",
+      "かわかします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「変化する」se lê「へんかする」(mudar). Não confundir com「変更する(へんこうする)」.",
+    "answer_sentence_ja": "きせつが変化します。",
+    "answer_sentence_pt": "As estações mudam."
+  },
+  {
+    "id": "vocab_n3_018",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "気持ちを【表現します】。",
+    "choices": [
+      "ひょうげんします",
+      "ひょうけんします",
+      "ひょうげいします",
+      "びょうげんします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「表現する」se lê「ひょうげんする」(expressar).",
+    "answer_sentence_ja": "気持ちを表現します。",
+    "answer_sentence_pt": "Expresso meus sentimentos."
+  },
+  {
+    "id": "vocab_n3_019",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "仕事で【疲れました】。",
+    "choices": [
+      "つかれました",
+      "ひかれました",
+      "つかいました",
+      "ひろれました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「疲れる」se lê「つかれる」(cansar-se).",
+    "answer_sentence_ja": "仕事で疲れました。",
+    "answer_sentence_pt": "Fiquei cansado por causa do trabalho."
+  },
+  {
+    "id": "vocab_n3_020",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "せいかくが【変わりました】。",
+    "choices": [
+      "かわりました",
+      "へんわりました",
+      "かえりました",
+      "かわきました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「変わる」se lê「かわる」(mudar). Não confundir com「帰る(かえる)」.",
+    "answer_sentence_ja": "せいかくが変わりました。",
+    "answer_sentence_pt": "A personalidade dele mudou."
+  },
+  {
+    "id": "vocab_n3_021",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "値段を【比べます】。",
+    "choices": [
+      "くらべます",
+      "ひかくべます",
+      "くらます",
+      "ひべます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「比べる」se lê「くらべる」(comparar).",
+    "answer_sentence_ja": "値段を比べます。",
+    "answer_sentence_pt": "Comparo os preços."
+  },
+  {
+    "id": "vocab_n3_022",
+    "grammar_point": "ことばの意味",
+    "question_ja": "痛くても【がまんしました】。",
+    "choices": [
+      "aguentar",
+      "reclamar",
+      "chorar",
+      "gritar"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「がまんする」significa「aguentar / suportar」.",
+    "answer_sentence_ja": "痛くてもがまんしました。",
+    "answer_sentence_pt": "Mesmo doendo, eu aguentei."
+  },
+  {
+    "id": "vocab_n3_023",
+    "grammar_point": "ことばの意味",
+    "question_ja": "夢を【あきらめません】。",
+    "choices": [
+      "desistir",
+      "continuar",
+      "começar",
+      "conseguir"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「あきらめる」significa「desistir / abandonar」.",
+    "answer_sentence_ja": "夢をあきらめません。",
+    "answer_sentence_pt": "Não desisto do meu sonho."
+  },
+  {
+    "id": "vocab_n3_024",
+    "grammar_point": "ことばの意味",
+    "question_ja": "家族に【たよって】います。",
+    "choices": [
+      "depender de",
+      "independizar-se de",
+      "ajudar",
+      "afastar-se de"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「たよる」significa「depender de / confiar em」.",
+    "answer_sentence_ja": "家族にたよっています。",
+    "answer_sentence_pt": "Dependo da minha família."
+  },
+  {
+    "id": "vocab_n3_025",
+    "grammar_point": "ことばの意味",
+    "question_ja": "うわさが【広がりました】。",
+    "choices": [
+      "espalhar-se",
+      "desaparecer",
+      "reduzir-se",
+      "parar"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「広がる」significa「espalhar-se / expandir-se」.",
+    "answer_sentence_ja": "うわさが広がりました。",
+    "answer_sentence_pt": "O rumor se espalhou."
+  },
+  {
+    "id": "vocab_n3_026",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かれはれきしに【くわしい】です。",
+    "choices": [
+      "conhecedor de algo",
+      "ignorante de algo",
+      "entediado com algo",
+      "cansado de algo"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「くわしい」significa「detalhado / entendido de algo」.",
+    "answer_sentence_ja": "かれはれきしにくわしいです。",
+    "answer_sentence_pt": "Ele é conhecedor de história."
+  },
+  {
+    "id": "vocab_n3_027",
+    "grammar_point": "ことばの意味",
+    "question_ja": "一人で【さびしい】です。",
+    "choices": [
+      "solitário",
+      "feliz",
+      "ocupado",
+      "tranquilo"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「さびしい」significa「solitário / triste」.",
+    "answer_sentence_ja": "一人でさびしいです。",
+    "answer_sentence_pt": "Estou solitário, estando sozinho."
+  },
+  {
+    "id": "vocab_n3_028",
+    "grammar_point": "ことばの意味",
+    "question_ja": "けんこうは【だいじ】です。",
+    "choices": [
+      "importante",
+      "inútil",
+      "caro",
+      "barato"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「だいじな」significa「importante / valioso」.",
+    "answer_sentence_ja": "けんこうはだいじです。",
+    "answer_sentence_pt": "A saúde é importante."
+  },
+  {
+    "id": "vocab_n3_029",
+    "grammar_point": "ことばの意味",
+    "question_ja": "この問題は【なかなか】むずかしい。",
+    "choices": [
+      "bastante",
+      "nada",
+      "às vezes",
+      "de repente"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「なかなか」significa「bastante」(em frases afirmativas).",
+    "answer_sentence_ja": "この問題はなかなかむずかしい。",
+    "answer_sentence_pt": "Este problema é bastante difícil."
+  },
+  {
+    "id": "vocab_n3_030",
+    "grammar_point": "ことばの意味",
+    "question_ja": "【ようやく】仕事が終わりました。",
+    "choices": [
+      "finalmente",
+      "ainda",
+      "de repente",
+      "às vezes"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「ようやく」significa「finalmente / por fim」.",
+    "answer_sentence_ja": "ようやく仕事が終わりました。",
+    "answer_sentence_pt": "Finalmente terminei o trabalho."
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "orig_n3_001",
+    "grammar_point": "〜上がる",
+    "question_ja": "花火が夜空に（　　）上がった。",
+    "choices": [
+      "高く",
+      "高い",
+      "高くて",
+      "高さ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Ao expressar um estado antes de um verbo, o adjetivo -i vira forma adverbial (高く).",
+    "answer_sentence_ja": "花火が夜空に高く上がった。",
+    "answer_sentence_pt": "Os fogos de artifício subiram alto no céu noturno."
+  },
+  {
+    "id": "orig_n3_002",
+    "grammar_point": "〜一方",
+    "question_ja": "都会は便利な一方、人が多くて（　　）。",
+    "choices": [
+      "疲れる",
+      "疲れ",
+      "疲れて",
+      "疲れた"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜一方 contrasta dois aspectos de uma mesma coisa. A segunda cláusula continua na forma simples.",
+    "answer_sentence_ja": "都会は便利な一方、人が多くて疲れる。",
+    "answer_sentence_pt": "A cidade é conveniente, mas por outro lado, tem tanta gente que cansa."
+  },
+  {
+    "id": "orig_n3_003",
+    "grammar_point": "〜せいで",
+    "question_ja": "電車が遅れた（　　）、会議に遅刻した。",
+    "choices": [
+      "せいで",
+      "おかげで",
+      "ために",
+      "ものの"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜せいで culpa algo por um resultado negativo. おかげで seria usado para um resultado positivo.",
+    "answer_sentence_ja": "電車が遅れたせいで、会議に遅刻した。",
+    "answer_sentence_pt": "Por culpa do atraso do trem, cheguei atrasado à reunião."
+  },
+  {
+    "id": "orig_n3_004",
+    "grammar_point": "〜おきに",
+    "question_ja": "この薬は3時間（　　）に飲んでください。",
+    "choices": [
+      "おき",
+      "ごと",
+      "たび",
+      "あいだ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Número + おきに significa 'a cada X (intervalo)'. Aqui, a cada 3 horas.",
+    "answer_sentence_ja": "この薬は3時間おきに飲んでください。",
+    "answer_sentence_pt": "Por favor, tome este remédio a cada 3 horas."
+  },
+  {
+    "id": "orig_n3_005",
+    "grammar_point": "くらい・ぐらい",
+    "question_ja": "駅まで歩いて10分（　　）かかります。",
+    "choices": [
+      "くらい",
+      "しか",
+      "だけ",
+      "ばかり"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "くらい/ぐらい dá uma quantidade aproximada. しか/だけ implicariam uma limitação, não uma estimativa.",
+    "answer_sentence_ja": "駅まで歩いて10分くらいかかります。",
+    "answer_sentence_pt": "Andando até a estação, leva uns 10 minutos."
+  },
+  {
+    "id": "orig_n3_006",
+    "grammar_point": "〜だって",
+    "question_ja": "子供（　　）そのくらいのことは分かる。",
+    "choices": [
+      "だって",
+      "ばかり",
+      "こそ",
+      "さえ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜だって (＝でも) enfatiza um caso extremo ('até uma criança').",
+    "answer_sentence_ja": "子供だってそのくらいのことは分かる。",
+    "answer_sentence_pt": "Até uma criança entende algo assim."
+  },
+  {
+    "id": "orig_n3_007",
+    "grammar_point": "〜だろうか",
+    "question_ja": "彼は本当にこの話を知っているの（　　）。",
+    "choices": [
+      "だろうか",
+      "ものか",
+      "べきか",
+      "ことか"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜だろうか expressa uma dúvida que o falante se coloca a si mesmo.",
+    "answer_sentence_ja": "彼は本当にこの話を知っているのだろうか。",
+    "answer_sentence_pt": "Será que ele realmente sabe dessa história?"
+  },
+  {
+    "id": "orig_n3_008",
+    "grammar_point": "〜から見ると・見れば",
+    "question_ja": "医者から（　　）、この計画には問題が多い。",
+    "choices": [
+      "見ると",
+      "見せると",
+      "見られると",
+      "見えると"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜から見ると mostra um ponto de vista. Usa-se 見る na forma condicional: 見ると。",
+    "answer_sentence_ja": "医者から見ると、この計画には問題が多い。",
+    "answer_sentence_pt": "Visto pela perspectiva de um médico, este plano tem muitos problemas."
+  },
+  {
+    "id": "orig_n3_009",
+    "grammar_point": "〜とは・〜というのは",
+    "question_ja": "彼が仕事を辞めた（　　）、本当に意外だった。",
+    "choices": [
+      "とは",
+      "ので",
+      "から",
+      "のに"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜とは introduz algo surpreendente que se acabou de saber, com tom de espanto.",
+    "answer_sentence_ja": "彼が仕事を辞めたとは、本当に意外だった。",
+    "answer_sentence_pt": "O fato de ele ter deixado o emprego foi realmente uma surpresa."
+  },
+  {
+    "id": "orig_n3_010",
+    "grammar_point": "〜上に",
+    "question_ja": "この店は安い上に、味も（　　）。",
+    "choices": [
+      "いい",
+      "よくて",
+      "よければ",
+      "よかった"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜上に adiciona uma segunda característica na mesma direção ('além de'). O predicado final vai na forma simples.",
+    "answer_sentence_ja": "この店は安い上に、味もいい。",
+    "answer_sentence_pt": "Esta loja, além de barata, também tem bom sabor."
+  },
+  {
+    "id": "orig_n3_011",
+    "grammar_point": "〜と見える",
+    "question_ja": "彼は元気がない。何かあった（　　）見える。",
+    "choices": [
+      "と",
+      "を",
+      "が",
+      "に"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜と見える mostra uma conjectura baseada no que se observa. É marcado com と。",
+    "answer_sentence_ja": "彼は元気がない。何かあったと見える。",
+    "answer_sentence_pt": "Ele está sem energia. Parece que algo aconteceu."
+  },
+  {
+    "id": "orig_n3_012",
+    "grammar_point": "〜づらい",
+    "question_ja": "この字は小さくて読み（　　）。",
+    "choices": [
+      "づらい",
+      "やすい",
+      "すぎる",
+      "がち"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -masu do verbo + づらい significa que algo é incômodo ou difícil de fazer.",
+    "answer_sentence_ja": "この字は小さくて読みづらい。",
+    "answer_sentence_pt": "Esta letra é tão pequena que é difícil de ler."
+  },
+  {
+    "id": "orig_n3_013",
+    "grammar_point": "〜がたい",
+    "question_ja": "その　うわさは　信じ（　　）はなしだ。",
+    "choices": [
+      "がたい",
+      "やすい",
+      "にくい",
+      "すぎた"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -masu do verbo + がたい = 'difícil de aceitar/acreditar' (matiz emocional)。信じがたい é uma combinação fixa muito comum。",
+    "answer_sentence_ja": "そのうわさは信じがたいはなしだ。",
+    "answer_sentence_pt": "Esse rumor é uma história difícil de acreditar."
+  },
+  {
+    "id": "orig_n3_014",
+    "grammar_point": "〜きる",
+    "question_ja": "この　仕事は　今日中に　やり（　　）つもりだ。",
+    "choices": [
+      "きる",
+      "すぎる",
+      "きれる",
+      "だす"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Raiz da forma -masu + きる = 'terminar completamente de fazer algo'。",
+    "answer_sentence_ja": "この仕事は今日中にやりきるつもりだ。",
+    "answer_sentence_pt": "Pretendo terminar completamente este trabalho ainda hoje."
+  },
+  {
+    "id": "orig_n3_015",
+    "grammar_point": "〜ことにする",
+    "question_ja": "来年から、毎朝　走る（　　）にした。",
+    "choices": [
+      "こと",
+      "もの",
+      "はず",
+      "ため"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma de dicionário + ことにする = decisão pessoal ('decidi fazer...')。",
+    "answer_sentence_ja": "来年から、毎朝走ることにした。",
+    "answer_sentence_pt": "Decidi que, a partir do ano que vem, correrei todas as manhãs."
+  },
+  {
+    "id": "orig_n3_016",
+    "grammar_point": "〜わけではない",
+    "question_ja": "日本語が　じょうずだが、漢字が　全部　分かる（　　）。",
+    "choices": [
+      "わけではない",
+      "わけにはいかない",
+      "ものではない",
+      "はずではない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma simples + わけではない = 'não significa que...' (negar parcialmente uma conclusão geral)。",
+    "answer_sentence_ja": "日本語がじょうずだが、漢字が全部分かるわけではない。",
+    "answer_sentence_pt": "Ele é bom em japonês, mas isso não significa que entenda todos os kanjis."
+  },
+  {
+    "id": "orig_n3_017",
+    "grammar_point": "〜わけにはいかない",
+    "question_ja": "あした　大事な　試験が　あるから、あそびに　いく（　　）。",
+    "choices": [
+      "わけにはいかない",
+      "わけではない",
+      "ことはない",
+      "ものではない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma de dicionário + わけにはいかない = 'não posso me permitir fazer algo' (por razões sociais/morais)。",
+    "answer_sentence_ja": "あした大事な試験があるから、あそびにいくわけにはいかない。",
+    "answer_sentence_pt": "Como amanhã tenho uma prova importante, não posso me permitir ir me divertir."
+  },
+  {
+    "id": "orig_n3_018",
+    "grammar_point": "〜とおり",
+    "question_ja": "先生に　言われた（　　）に、問題を　といた。",
+    "choices": [
+      "とおり",
+      "まま",
+      "ように",
+      "はず"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -ta + とおりに = 'exatamente como' foi indicado。",
+    "answer_sentence_ja": "先生に言われたとおりに、問題をといた。",
+    "answer_sentence_pt": "Resolvi os problemas exatamente como o professor disse."
+  },
+  {
+    "id": "orig_n3_019",
+    "grammar_point": "〜おかげで",
+    "question_ja": "あなたが　てつだって　くれた（　　）、早く　終わった。",
+    "choices": [
+      "おかげで",
+      "せいで",
+      "ために",
+      "からには"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -ta + おかげで = 'graças a que...' (resultado positivo)。",
+    "answer_sentence_ja": "あなたがてつだってくれたおかげで、早く終わった。",
+    "answer_sentence_pt": "Graças à sua ajuda, terminei rápido."
+  },
+  {
+    "id": "orig_n3_020",
+    "grammar_point": "〜ほど〜ない（最高）",
+    "question_ja": "この　町ほど　住みやすい　所は（　　）。",
+    "choices": [
+      "ない",
+      "おおい",
+      "すくない",
+      "ある"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Substantivo + ほど〜ない = 'não há nada tão... quanto' (expressar o grau máximo)。",
+    "answer_sentence_ja": "この町ほど住みやすい所はない。",
+    "answer_sentence_pt": "Não há nenhum lugar tão confortável para viver quanto esta cidade."
+  },
+  {
+    "id": "orig_n3_021",
+    "grammar_point": "〜ば〜ほど",
+    "question_ja": "この　言葉は　つかえ（　　）使うほど、なれてくる。",
+    "choices": [
+      "ば",
+      "たら",
+      "なら",
+      "と"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -ba + ほど = 'quanto mais... mais...' (relação proporcional)。",
+    "answer_sentence_ja": "この言葉は使えば使うほど、なれてくる。",
+    "answer_sentence_pt": "Quanto mais uso esta palavra, mais me acostumo a ela."
+  },
+  {
+    "id": "orig_n3_022",
+    "grammar_point": "〜だけでなく",
+    "question_ja": "かのじょは　英語だけでなく、中国語（　　）はなせる。",
+    "choices": [
+      "も",
+      "が",
+      "を",
+      "は"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Substantivo + だけでなく〜も = 'não só... mas também...'。",
+    "answer_sentence_ja": "かのじょは英語だけでなく、中国語もはなせる。",
+    "answer_sentence_pt": "Ela fala não só inglês, mas também chinês."
+  },
+  {
+    "id": "orig_n3_023",
+    "grammar_point": "たとえ〜ても",
+    "question_ja": "たとえ　雨が（　　）、試合は　中止に　なりません。",
+    "choices": [
+      "ふっても",
+      "ふるので",
+      "ふれば",
+      "ふるなら"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "たとえ + forma -te + も = 'mesmo que aconteça X' (concessão hipotética forte)。",
+    "answer_sentence_ja": "たとえ雨がふっても、試合は中止になりません。",
+    "answer_sentence_pt": "Mesmo que chova, o jogo não será cancelado."
+  },
+  {
+    "id": "orig_n3_024",
+    "grammar_point": "〜べき",
+    "question_ja": "学生は　もっと　勉強する（　　）だ。",
+    "choices": [
+      "べき",
+      "はず",
+      "つもり",
+      "もの"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma de dicionário + べき = expressar uma obrigação moral/dever ('deveria...')。",
+    "answer_sentence_ja": "学生はもっと勉強するべきだ。",
+    "answer_sentence_pt": "Os estudantes deveriam estudar mais."
+  },
+  {
+    "id": "orig_n3_025",
+    "grammar_point": "〜てしようがない",
+    "question_ja": "しけんの　けっかが　気になって（　　）。",
+    "choices": [
+      "しようがない",
+      "しかたがある",
+      "しなくてもいい",
+      "するつもりだ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -te + しようがない = 'não consigo evitar sentir/fazer algo' (sentimento incontrolável)。",
+    "answer_sentence_ja": "しけんのけっかが気になってしようがない。",
+    "answer_sentence_pt": "Não consigo deixar de me preocupar com o resultado da prova."
+  },
+  {
+    "id": "orig_n3_026",
+    "grammar_point": "〜てよかった",
+    "question_ja": "あの　映画を　見て（　　）。とても　かんどうした。",
+    "choices": [
+      "よかった",
+      "いい",
+      "よさそう",
+      "よくない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -te + よかった = 'que bom que fiz/aconteceu algo' (alívio ou satisfação)。",
+    "answer_sentence_ja": "あの映画を見てよかった。とてもかんどうした。",
+    "answer_sentence_pt": "Que bom que vi aquele filme. Me emocionei muito."
+  },
+  {
+    "id": "orig_n3_027",
+    "grammar_point": "〜として",
+    "question_ja": "かのじょは　医者（　　）働いている。",
+    "choices": [
+      "として",
+      "にとって",
+      "にたいして",
+      "について"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Substantivo + として = 'na qualidade de/como' (papel ou posição)。",
+    "answer_sentence_ja": "かのじょは医者として働いている。",
+    "answer_sentence_pt": "Ela trabalha como médica."
+  },
+  {
+    "id": "orig_n3_028",
+    "grammar_point": "〜に対して",
+    "question_ja": "客の　質問（　　）、ていねいに　答えた。",
+    "choices": [
+      "に対して",
+      "について",
+      "にとって",
+      "によって"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Substantivo + に対して indica a direção de uma reação/atitude em relação a algo (diferente de について, que marca o tema)。",
+    "answer_sentence_ja": "客の質問に対して、ていねいに答えた。",
+    "answer_sentence_pt": "Respondi com cortesia à pergunta do cliente."
+  },
+  {
+    "id": "orig_n3_029",
+    "grammar_point": "〜によって・〜により",
+    "question_ja": "天気に（　　）、計画が　変わることが　ある。",
+    "choices": [
+      "よって",
+      "ついて",
+      "対して",
+      "とって"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Substantivo + によって = 'dependendo de/devido a' (causa ou fator variável)。",
+    "answer_sentence_ja": "天気によって、計画が変わることがある。",
+    "answer_sentence_pt": "Dependendo do clima, os planos às vezes mudam."
+  },
+  {
+    "id": "orig_n3_030",
+    "grammar_point": "〜につれて",
+    "question_ja": "きせつが　進む（　　）、寒く　なってきた。",
+    "choices": [
+      "につれて",
+      "にとって",
+      "によって",
+      "に対して"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma de dicionário + につれて = 'à medida que...' (mudança gradual e paralela)。",
+    "answer_sentence_ja": "きせつがすすむにつれて、寒くなってきた。",
+    "answer_sentence_pt": "À medida que a estação avança, foi ficando mais frio."
+  }
+]

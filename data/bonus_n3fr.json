@@ -1,0 +1,200 @@
+[
+  {
+    "id": "bonus_n3fr_001",
+    "grammar_point": "〜ばかりに",
+    "question_ja": "一言よけいなことを（　　）、けんかになってしまった。",
+    "choices": ["言ったばかりに", "言うばかりに", "言ったとたんに", "言うとしても"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜ばかりに exprime que seule cette chose a été la cause d'un mauvais résultat. Ici, 言ったばかりに est la bonne réponse, car avoir dit un mot de trop a entraîné une dispute. 言うばかりに n'est pas à la forme -ta attendue, 言ったとたんに signifie « à l'instant où », et 言うとしても exprime une hypothèse concessive, donc aucun ne convient ici.",
+    "answer_sentence_ja": "一言よけいなことを言ったばかりに、けんかになってしまった。",
+    "answer_sentence_fr": "Juste pour avoir dit un mot de trop, cela a fini en dispute."
+  },
+  {
+    "id": "bonus_n3fr_002",
+    "grammar_point": "〜わけがない",
+    "question_ja": "彼女がそんな失礼なことを（　　）。",
+    "choices": ["言うわけがない", "言うことはない", "言うとのことだ", "言うことになっている"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜わけがない exprime une forte conviction que quelque chose est impossible, fondée sur un raisonnement logique. Ici, 言うわけがない est la bonne réponse, car il y a une forte conviction qu'elle ne dirait jamais une chose aussi impolie. 言うことはない exprime que ce n'est pas nécessaire, 言うとのことだ exprime une information entendue, et 言うことになっている exprime une règle établie, donc aucun n'exprime cette forte conviction négative et ne convient ici.",
+    "answer_sentence_ja": "彼女がそんな失礼なことを言うわけがない。",
+    "answer_sentence_fr": "Il n'y a aucune chance qu'elle dise une chose aussi impolie."
+  },
+  {
+    "id": "bonus_n3fr_003",
+    "grammar_point": "〜ことにする",
+    "question_ja": "来月から、毎朝ジョギングを（　　）。",
+    "choices": ["することにした", "することになっている", "するところだった", "することがある"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜ことにする exprime que le locuteur décide quelque chose de sa propre volonté. Ici, することにした est la bonne réponse, car il a décidé par lui-même de faire du jogging chaque matin. することになっている appartient à une autre structure exprimant une règle déjà établie, pas une décision personnelle, するところだった signifie « j'étais juste sur le point de faire », et することがある exprime quelque chose qui arrive parfois, donc aucun ne convient ici.",
+    "answer_sentence_ja": "来月から、毎朝ジョギングをすることにした。",
+    "answer_sentence_fr": "À partir du mois prochain, j'ai décidé de faire du jogging chaque matin."
+  },
+  {
+    "id": "bonus_n3fr_004",
+    "grammar_point": "〜一方だ",
+    "question_ja": "都市の人口は、年々（　　）。",
+    "choices": ["増える一方だ", "増えたところだ", "増えるらしい", "増えてもいい"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜一方だ exprime qu'une situation continue d'évoluer de plus en plus dans une seule direction. Ici, 増える一方だ est la bonne réponse, car la population de la ville ne fait qu'augmenter année après année. 増えたところだ signifie « vient juste d'augmenter », 増えるらしい exprime une information entendue, et 増えてもいい exprime une permission, donc aucun ne convient ici.",
+    "answer_sentence_ja": "都市の人口は、年々増える一方だ。",
+    "answer_sentence_fr": "La population de la ville ne fait qu'augmenter d'année en année."
+  },
+  {
+    "id": "bonus_n3fr_005",
+    "grammar_point": "〜がたい",
+    "question_ja": "彼が言ったことは、とても（　　）話だ。",
+    "choices": ["信じがたい", "信じやすい", "信じそうな", "信じるべきな"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜がたい s'ajoute à la forme -masu d'un verbe (sans ます) pour exprimer qu'il est difficile de faire quelque chose sur le plan émotionnel. Ici, 信じがたい est la bonne réponse, car ce qu'il a dit est très difficile à croire. 信じやすい a le sens contraire (facile à croire), 信じそうな exprime une apparence, et 信じるべきな exprime une obligation, donc aucun ne convient ici.",
+    "answer_sentence_ja": "彼が言ったことは、とても信じがたい話だ。",
+    "answer_sentence_fr": "Ce qu'il a dit est une histoire très difficile à croire."
+  },
+  {
+    "id": "bonus_n3fr_006",
+    "grammar_point": "〜ようがない",
+    "question_ja": "連絡先を知らないので、彼に（　　）。",
+    "choices": ["連絡しようがない", "連絡しそうにない", "連絡するところだ", "連絡してはいけない"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜ようがない exprime qu'il n'y a aucun moyen de faire quelque chose. Ici, 連絡しようがない est la bonne réponse, car il n'y a aucun moyen de le contacter sans connaître ses coordonnées. 連絡しそうにない exprime une faible probabilité, 連絡するところだ signifie « être juste sur le point de », et 連絡してはいけない exprime une interdiction, donc aucun ne convient ici.",
+    "answer_sentence_ja": "連絡先を知らないので、彼に連絡しようがない。",
+    "answer_sentence_fr": "Comme je ne connais pas ses coordonnées, il n'y a aucun moyen de le contacter."
+  },
+  {
+    "id": "bonus_n3fr_007",
+    "grammar_point": "〜どころか",
+    "question_ja": "彼は謝る（　　）、もっと怒り出した。",
+    "choices": ["どころか", "ばかりに", "にしては", "わりに"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜どころか exprime un fort contraste, « loin de là, c'est même le contraire ». Ici, どころか est la bonne réponse, car loin de s'excuser, il s'est mis encore plus en colère. ばかりに exprime la cause d'un mauvais résultat, にしては exprime un écart avec ce qui était attendu, et わりに exprime une surprise liée à un degré, donc aucun n'exprime ce fort contraste et ne convient ici.",
+    "answer_sentence_ja": "彼は謝るどころか、もっと怒り出した。",
+    "answer_sentence_fr": "Loin de s'excuser, il s'est mis encore plus en colère."
+  },
+  {
+    "id": "bonus_n3fr_008",
+    "grammar_point": "〜わりに",
+    "question_ja": "この店は値段の（　　）、料理がとてもおいしい。",
+    "choices": ["わりに", "とおりに", "かわりに", "ぬきに"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜わりに exprime que quelque chose est surprenant si l'on considère un certain degré. Ici, わりに est la bonne réponse, car la nourriture est étonnamment bonne compte tenu du prix. とおりに signifie « tel que », かわりに exprime une substitution, et ぬきに signifie « sans ~ », donc aucun n'exprime cette surprise et ne convient ici.",
+    "answer_sentence_ja": "この店は値段のわりに、料理がとてもおいしい。",
+    "answer_sentence_fr": "Ce restaurant, pour le prix, a une nourriture très bonne."
+  },
+  {
+    "id": "bonus_n3fr_009",
+    "grammar_point": "〜につれて",
+    "question_ja": "時間が（　　）、だんだん落ち着いてきた。",
+    "choices": ["経つにつれて", "経つのに", "経つことに", "経つばかりに"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜につれて exprime qu'un changement se produit à mesure que quelque chose avance. Ici, 経つにつれて est la bonne réponse, car il s'est calmé progressivement à mesure que le temps passait. 経つのに exprime un contraste, 経つことに est l'introduction d'une émotion, et 経つばかりに exprime la cause d'un mauvais résultat, donc aucun n'exprime ce changement proportionnel et ne convient ici.",
+    "answer_sentence_ja": "時間が経つにつれて、だんだん落ち着いてきた。",
+    "answer_sentence_fr": "À mesure que le temps passait, il s'est progressivement calmé."
+  },
+  {
+    "id": "bonus_n3fr_010",
+    "grammar_point": "〜ことになっている",
+    "question_ja": "この会社では、スーツを（　　）。",
+    "choices": ["着ることになっている", "着ることにした", "着るところだ", "着ることはない"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜ことになっている exprime que quelque chose est établi comme règle ou habitude. Ici, 着ることになっている est la bonne réponse, car c'est une règle établie dans cette entreprise de porter un costume. 着ることにした exprime une décision personnelle, 着るところだ signifie « être juste sur le point de », et 着ることはない exprime que ce n'est pas nécessaire, donc aucun ne convient ici.",
+    "answer_sentence_ja": "この会社では、スーツを着ることになっている。",
+    "answer_sentence_fr": "Dans cette entreprise, il est établi qu'il faut porter un costume."
+  },
+  {
+    "id": "bonus_n3fr_011",
+    "grammar_point": "〜ば〜ほど",
+    "question_ja": "この地図は、見れば（　　）、分からなくなる。",
+    "choices": ["見るほど", "見るのに", "見るくせに", "見るところ"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜ば〜ほど exprime une relation proportionnelle : « plus on fait ~, plus... ». Ici, 見るほど est la bonne réponse, car plus on regarde cette carte, moins on la comprend. 見るのに exprime un contraste ou un usage, 見るくせに exprime un reproche, et 見るところ signifie « être en train de voir », donc aucun n'exprime cette proportion et ne convient ici.",
+    "answer_sentence_ja": "この地図は、見れば見るほど、分からなくなる。",
+    "answer_sentence_fr": "Plus on regarde cette carte, moins on la comprend."
+  },
+  {
+    "id": "bonus_n3fr_012",
+    "grammar_point": "〜からといって",
+    "question_ja": "日本語が話せる（　　）、日本の文化をすべて理解しているとは言えない。",
+    "choices": ["からといって", "としたら", "にしたら", "としても"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜からといって exprime qu'un motif ne garantit pas forcément quelque chose à lui seul. Ici, からといって est la bonne réponse, car savoir parler japonais ne garantit pas forcément de comprendre toute la culture japonaise. としたら exprime une hypothèse, にしたら exprime un point de vue, et としても exprime une hypothèse concessive, donc aucun n'exprime cette absence de garantie et ne convient ici.",
+    "answer_sentence_ja": "日本語が話せるからといって、日本の文化をすべて理解しているとは言えない。",
+    "answer_sentence_fr": "Ce n'est pas parce qu'on sait parler japonais qu'on peut dire qu'on comprend toute la culture japonaise."
+  },
+  {
+    "id": "bonus_n3fr_013",
+    "grammar_point": "〜おかげで",
+    "question_ja": "先生の（　　）、無事に卒業できました。",
+    "choices": ["おかげで", "せいで", "ことで", "だけで"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜おかげで exprime la cause d'un bon résultat avec une nuance de gratitude. Ici, おかげで est la bonne réponse, car il a pu obtenir son diplôme sans problème grâce au professeur. せいで exprime la cause d'un mauvais résultat, ことで exprime un moyen, et だけで exprime une limitation, donc aucun ne convient ici.",
+    "answer_sentence_ja": "先生のおかげで、無事に卒業できました。",
+    "answer_sentence_fr": "Grâce au professeur, j'ai pu obtenir mon diplôme sans problème."
+  },
+  {
+    "id": "bonus_n3fr_014",
+    "grammar_point": "〜て以来",
+    "question_ja": "日本に（　　）、ずっとこの町に住んでいる。",
+    "choices": ["来て以来", "来たところ", "来るうちに", "来るとおり"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜て以来 exprime « depuis que ~, sans interruption jusqu'à maintenant ». Ici, 来て以来 est la bonne réponse, car il habite dans cette ville sans interruption depuis qu'il est venu au Japon. 来たところ signifie « vient juste de venir », 来るうちに signifie « pendant que », et 来るとおり signifie « de la même manière que », donc aucun ne convient ici.",
+    "answer_sentence_ja": "日本に来て以来、ずっとこの町に住んでいる。",
+    "answer_sentence_fr": "Depuis qu'il est venu au Japon, il habite dans cette ville sans interruption."
+  },
+  {
+    "id": "bonus_n3fr_015",
+    "grammar_point": "〜べきだ",
+    "question_ja": "約束をしたら、必ず（　　）。",
+    "choices": ["守るべきだ", "守るものだ", "守るらしい", "守るおそれがある"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜べきだ exprime qu'une chose est un devoir ou une obligation naturelle. Ici, 守るべきだ est la bonne réponse, car tenir une promesse qu'on a faite est un devoir naturel. 守るものだ exprime une vérité générale, 守るらしい exprime une information entendue, et 守るおそれがある exprime le risque qu'une chose mauvaise se produise, donc aucun ne convient ici.",
+    "answer_sentence_ja": "約束をしたら、必ず守るべきだ。",
+    "answer_sentence_fr": "Si on fait une promesse, il faut absolument la tenir."
+  },
+  {
+    "id": "bonus_n3fr_016",
+    "grammar_point": "〜てからでないと",
+    "question_ja": "よく考えて（　　）、決められない。",
+    "choices": ["からでないと", "うちに", "とおり", "末に"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜てからでないと exprime que quelque chose ne peut pas se faire sans avoir d'abord fait autre chose. Ici, からでないと est la bonne réponse, car il ne peut pas décider sans y avoir d'abord bien réfléchi. うちに exprime « pendant que », とおり exprime « tel que », et 末に exprime « après longtemps », donc aucun ne convient ici.",
+    "answer_sentence_ja": "よく考えてからでないと、決められない。",
+    "answer_sentence_fr": "Je ne peux pas décider sans y avoir bien réfléchi d'abord."
+  },
+  {
+    "id": "bonus_n3fr_017",
+    "grammar_point": "〜たところだ",
+    "question_ja": "ちょうど今、仕事が終わった（　　）です。",
+    "choices": ["ところ", "とおり", "わけ", "はず"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜たところだ exprime que quelque chose vient juste de se terminer. Ici, ところ est la bonne réponse, car le travail vient juste de se terminer à l'instant. とおり signifie « de la même manière que », わけ exprime une conclusion logique, et はず exprime une conjecture fondée, donc aucun ne convient ici.",
+    "answer_sentence_ja": "ちょうど今、仕事が終わったところです。",
+    "answer_sentence_fr": "Le travail vient justement de se terminer à l'instant."
+  },
+  {
+    "id": "bonus_n3fr_018",
+    "grammar_point": "〜ぬきで",
+    "question_ja": "今日は冗談（　　）、まじめに話したい。",
+    "choices": ["ぬきで", "つきで", "がてら", "かけで"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜ぬきで signifie « sans ~ ». Ici, ぬきで est la bonne réponse, car il veut parler sérieusement sans plaisanter. つきで exprime que quelque chose est inclus, がてら exprime le fait de profiter de l'occasion pour faire autre chose, et かけで n'est pas une expression naturelle, donc aucun n'exprime « sans ~ » et ne convient ici.",
+    "answer_sentence_ja": "今日は冗談ぬきで、まじめに話したい。",
+    "answer_sentence_fr": "Aujourd'hui, je veux parler sérieusement, sans blaguer."
+  }
+]

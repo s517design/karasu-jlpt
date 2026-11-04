@@ -1,0 +1,200 @@
+[
+  {
+    "id": "bonus_n4fr_001",
+    "grammar_point": "〜そうだ（様態）",
+    "question_ja": "空が暗くなってきました。今にも雨が（　　）そうです。",
+    "choices": ["ふります", "ふって", "ふり", "ふる"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_fr": "〜そうだ（様態）se connecte au radical de la forme -masu du verbe (ふり), pas à la forme -masu elle-même ni à la forme dictionnaire.",
+    "answer_sentence_ja": "空が暗くなってきました。今にも雨がふりそうです。",
+    "answer_sentence_fr": "Le ciel s'est assombri. On dirait qu'il va pleuvoir d'un instant à l'autre."
+  },
+  {
+    "id": "bonus_n4fr_002",
+    "grammar_point": "〜ようだ（様態）",
+    "question_ja": "電気がついていないから、だれも（　　）ようです。",
+    "choices": ["いません", "いない", "いて", "いた"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "〜ようだ（様態）se connecte à la forme simple du verbe (いない), pas à la forme polie いません ni à la forme -te.",
+    "answer_sentence_ja": "電気がついていないから、だれもいないようです。",
+    "answer_sentence_fr": "Comme la lumière n'est pas allumée, il semble qu'il n'y ait personne."
+  },
+  {
+    "id": "bonus_n4fr_003",
+    "grammar_point": "〜らしい（推測）",
+    "question_ja": "このお店、いつも人が（　　）から、人気があるらしいです。",
+    "choices": ["ならんでいる", "ならんで", "ならび", "ならんだ"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "Avant らしい (推測), on utilise la forme simple du verbe : ici la forme -te iru ならんでいる (être en train de faire la queue), qui décrit un état observé continu.",
+    "answer_sentence_ja": "このお店、いつも人がならんでいるから、人気があるらしいです。",
+    "answer_sentence_fr": "Il y a toujours la queue dans ce magasin, alors il paraît qu'il est populaire."
+  },
+  {
+    "id": "bonus_n4fr_004",
+    "grammar_point": "〜てみる",
+    "question_ja": "このケーキ、おいしそうですね。ちょっと（　　）みます。",
+    "choices": ["食べて", "食べる", "食べた", "食べ"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜てみる se connecte à la forme -te du verbe (食べて), pas à la forme dictionnaire ni à la forme -ta.",
+    "answer_sentence_ja": "このケーキ、おいしそうですね。ちょっと食べてみます。",
+    "answer_sentence_fr": "Ce gâteau a l'air délicieux. Je vais le goûter."
+  },
+  {
+    "id": "bonus_n4fr_005",
+    "grammar_point": "〜てしまう",
+    "question_ja": "たいせつな本を、電車に（　　）しまいました。",
+    "choices": ["わすれて", "わすれる", "わすれた", "わすれ"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜てしまう se connecte à la forme -te du verbe (わすれて), pas à la forme dictionnaire ni à la forme -ta.",
+    "answer_sentence_ja": "たいせつな本を、電車にわすれてしまいました。",
+    "answer_sentence_fr": "J'ai oublié dans le train un livre précieux."
+  },
+  {
+    "id": "bonus_n4fr_006",
+    "grammar_point": "〜のに",
+    "question_ja": "一生けんめい練習した（　　）、試合に負けてしまいました。",
+    "choices": ["ので", "のに", "から", "まで"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "のに exprime un résultat contraire à ce qu'on attendait : on s'est entraîné de toutes ses forces, et pourtant on a perdu le match.",
+    "answer_sentence_ja": "一生けんめい練習したのに、試合に負けてしまいました。",
+    "answer_sentence_fr": "Je me suis entraîné de toutes mes forces, et pourtant j'ai perdu le match."
+  },
+  {
+    "id": "bonus_n4fr_007",
+    "grammar_point": "〜し",
+    "question_ja": "このレストランは、やすいし、おいしい（　　）、よく行きます。",
+    "choices": ["し", "て", "で", "と"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜し s'utilise pour énumérer plusieurs raisons mises côte à côte (ici, « pas chère » et « bonne »).",
+    "answer_sentence_ja": "このレストランは、やすいし、おいしいし、よく行きます。",
+    "answer_sentence_fr": "Ce restaurant est pas cher, et en plus il est bon, alors j'y vais souvent."
+  },
+  {
+    "id": "bonus_n4fr_008",
+    "grammar_point": "〜ほど〜ない",
+    "question_ja": "今年の夏は、去年（　　）暑くないです。",
+    "choices": ["ほど", "ぐらい", "まで", "だけ"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜ほど〜ない exprime une comparaison de degré moindre : « pas aussi chaud que l'année dernière ».",
+    "answer_sentence_ja": "今年の夏は、去年ほど暑くないです。",
+    "answer_sentence_fr": "Cet été n'est pas aussi chaud que l'année dernière."
+  },
+  {
+    "id": "bonus_n4fr_009",
+    "grammar_point": "〜と（仮定・条件）",
+    "question_ja": "このボタンを（　　）、ドアが開きます。",
+    "choices": ["おすと", "おして", "おした", "おせば"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜と（仮定・条件）exprime une loi naturelle, « quand on appuie, ça s'ouvre toujours », et se connecte à la forme dictionnaire (おす) suivie de と.",
+    "answer_sentence_ja": "このボタンをおすと、ドアが開きます。",
+    "answer_sentence_fr": "Quand on appuie sur ce bouton, la porte s'ouvre."
+  },
+  {
+    "id": "bonus_n4fr_010",
+    "grammar_point": "〜たら",
+    "question_ja": "もし時間が（　　）、いっしょに映画を見ませんか。",
+    "choices": ["あったら", "あって", "ある", "あれば"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜たら exprime une hypothèse et se connecte à la forme -ta du verbe (あった) suivie de ら.",
+    "answer_sentence_ja": "もし時間があったら、いっしょに映画を見ませんか。",
+    "answer_sentence_fr": "Si vous avez le temps, voulez-vous regarder un film ensemble ?"
+  },
+  {
+    "id": "bonus_n4fr_011",
+    "grammar_point": "疑問詞＋か",
+    "question_ja": "のどがかわいたので、（　　）飲みたいです。",
+    "choices": ["何か", "何が", "何も", "何と"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "疑問詞＋か exprime quelque chose d'indéterminé (« quelque chose »), utilisé dans une phrase affirmative.",
+    "answer_sentence_ja": "のどがかわいたので、何か飲みたいです。",
+    "answer_sentence_fr": "J'ai soif, alors j'aimerais boire quelque chose."
+  },
+  {
+    "id": "bonus_n4fr_012",
+    "grammar_point": "疑問詞＋も",
+    "question_ja": "へやには、（　　）いません。",
+    "choices": ["だれも", "だれか", "だれが", "だれと"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "疑問詞＋も＋否定 exprime une négation totale (« personne du tout »).",
+    "answer_sentence_ja": "へやには、だれもいません。",
+    "answer_sentence_fr": "Il n'y a personne dans la pièce."
+  },
+  {
+    "id": "bonus_n4fr_013",
+    "grammar_point": "〜がる",
+    "question_ja": "妹は、新しいくつを（　　）います。",
+    "choices": ["ほしがって", "ほしくて", "ほしいで", "ほしがる"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "Pour exprimer le souhait d'un tiers, on utilise 〜がる (ほしがる), et la forme -te ほしがって se connecte à います.",
+    "answer_sentence_ja": "妹は、新しいくつをほしがっています。",
+    "answer_sentence_fr": "Ma petite sœur a envie d'avoir de nouvelles chaussures."
+  },
+  {
+    "id": "bonus_n4fr_014",
+    "grammar_point": "〜たがる",
+    "question_ja": "弟は、いつも外で（　　）ます。",
+    "choices": ["あそびたがり", "あそびたくて", "あそびたい", "あそぶ"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "Pour exprimer le souhait d'un tiers, on utilise 〜たがる (あそびたがる), dont le radical de la forme -masu est あそびたがり.",
+    "answer_sentence_ja": "弟は、いつも外であそびたがります。",
+    "answer_sentence_fr": "Mon petit frère veut toujours jouer dehors."
+  },
+  {
+    "id": "bonus_n4fr_015",
+    "grammar_point": "〜かもしれない",
+    "question_ja": "あしたは、雪が（　　）かもしれません。",
+    "choices": ["ふる", "ふります", "ふって", "ふった"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜かもしれない se connecte à la forme simple du verbe (ふる), pas à la forme polie ni à la forme -te.",
+    "answer_sentence_ja": "あしたは、雪がふるかもしれません。",
+    "answer_sentence_fr": "Il se peut qu'il neige demain."
+  },
+  {
+    "id": "bonus_n4fr_016",
+    "grammar_point": "〜てもらえますか",
+    "question_ja": "すみませんが、まどを（　　）もらえますか。",
+    "choices": ["開けて", "開ける", "開けた", "開けます"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜てもらえますか se connecte à la forme -te du verbe (開けて), pas à la forme dictionnaire, -ta ni -masu.",
+    "answer_sentence_ja": "すみませんが、まどを開けてもらえますか。",
+    "answer_sentence_fr": "Excusez-moi, pourriez-vous ouvrir la fenêtre ?"
+  },
+  {
+    "id": "bonus_n4fr_017",
+    "grammar_point": "〜という",
+    "question_ja": "「もったいない」（　　）ことばを知っていますか。",
+    "choices": ["という", "とは", "との", "とも"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜という présente le nom ou le mot qu'on introduit (ici, « mottainai »), avant le nom qui le décrit (« mot »).",
+    "answer_sentence_ja": "「もったいない」ということばを知っていますか。",
+    "answer_sentence_fr": "Connaissez-vous le mot qu'on appelle « mottainai » ?"
+  },
+  {
+    "id": "bonus_n4fr_018",
+    "grammar_point": "〜場合",
+    "question_ja": "雨が（　　）場合は、えんそくはやめます。",
+    "choices": ["ふった", "ふる", "ふって", "ふり"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜場合 se connecte à la forme -ta pour poser une condition hypothétique complète : ふった場合 (dans le cas où il aurait plu).",
+    "answer_sentence_ja": "雨がふった場合は、えんそくはやめます。",
+    "answer_sentence_fr": "En cas de pluie, la sortie scolaire sera annulée."
+  }
+]

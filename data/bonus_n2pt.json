@@ -1,0 +1,200 @@
+[
+  {
+    "id": "bonus_n2pt_001",
+    "grammar_point": "〜からには",
+    "question_ja": "引き受けた（　　）、最後までやり遂げるべきだ。",
+    "choices": ["としても", "にしても", "からには", "ものの"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜からには expressa que, uma vez que algo foi decidido ou é um fato, segue-se naturalmente uma obrigação forte. Aqui, からには é a resposta correta, porque, tendo aceitado a tarefa, ele deve cumpri-la até o fim. としても expressa uma concessão hipotética, にしても expressa 'mesmo que seja', e ものの expressa um contraste concessivo, então nenhuma expressa essa obrigação decorrente de um fato e não se encaixam aqui.",
+    "answer_sentence_ja": "引き受けたからには、最後までやり遂げるべきだ。",
+    "answer_sentence_pt": "Já que aceitei essa responsabilidade, devo levá-la até o fim."
+  },
+  {
+    "id": "bonus_n2pt_002",
+    "grammar_point": "〜をおいて",
+    "question_ja": "この仕事ができるのは、彼（　　）いない。",
+    "choices": ["にかけて", "をおいて", "にとって", "について"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜をおいて (seguido de uma negação) expressa 'além de ~, não há'. Aqui, をおいて é a resposta correta, porque não há ninguém, além dele, capaz de fazer este trabalho. にかけて expressa um âmbito ou um ponto forte em alguma habilidade, にとって expressa um ponto de vista, e について expressa um tema, então nenhuma expressa essa exclusividade e não se encaixam aqui.",
+    "answer_sentence_ja": "この仕事ができるのは、彼をおいていない。",
+    "answer_sentence_pt": "Ninguém, além dele, é capaz de fazer este trabalho."
+  },
+  {
+    "id": "bonus_n2pt_003",
+    "grammar_point": "〜ことだから",
+    "question_ja": "まじめな彼女の（　　）、きっと時間どおりに来るだろう。",
+    "choices": ["ことには", "ことだから", "わけだから", "ものなら"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜ことだから expressa uma previsão baseada no caráter conhecido de alguém, algo como 'sendo ela do jeito que é, certamente...'. Aqui, ことだから é a resposta correta, porque, conhecendo a seriedade dela, é natural prever que chegará na hora. ことには é usado em estruturas como 〜ないことには, わけだから expressa uma conclusão lógica a partir de um motivo explícito, e ものなら expressa uma condição hipotética arriscada, então nenhuma expressa essa previsão baseada no caráter e não se encaixam aqui.",
+    "answer_sentence_ja": "まじめな彼女のことだから、きっと時間どおりに来るだろう。",
+    "answer_sentence_pt": "Conhecendo-a, sendo ela tão responsável, certamente virá na hora certa."
+  },
+  {
+    "id": "bonus_n2pt_004",
+    "grammar_point": "〜（よ）うが",
+    "question_ja": "彼は、人がどう言（　　）、自分の意見を変えない。",
+    "choices": ["ったので", "いながら", "おうが", "えば"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜（よ）うが expressa 'não importa se/como', indicando que o resultado não muda independentemente da ação hipotética. Aqui, おうが é a resposta correta, porque, não importa o que as pessoas digam, ele não muda de opinião. ったので expressa um motivo, いながら expressa uma ação simultânea, e えば é uma condição comum que fica incompleta sem uma segunda metade correspondente, então nenhuma expressa esse 'não importa o quê' e não se encaixam aqui.",
+    "answer_sentence_ja": "彼は、人がどう言おうが、自分の意見を変えない。",
+    "answer_sentence_pt": "Não importa o que as pessoas digam, ele não muda de opinião."
+  },
+  {
+    "id": "bonus_n2pt_005",
+    "grammar_point": "〜ともなく",
+    "question_ja": "彼は、どこへ行く（　　）、ふらふらと歩き続けた。",
+    "choices": ["ことなく", "ともなく", "までもなく", "ばかりでなく"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜ともなく expressa fazer algo de forma vaga, sem um objetivo ou destino claro, frequentemente junto com palavras interrogativas como どこ, 誰, いつ. Aqui, ともなく é a resposta correta, porque ele andava sem saber bem para onde ia. ことなく expressa 'sem fazer algo' de forma direta, não vaga, までもなく expressa 'não há necessidade de chegar a esse ponto', e ばかりでなく expressa 'não só ~, mas também', então nenhuma expressa essa vagueza e não se encaixam aqui.",
+    "answer_sentence_ja": "彼は、どこへ行くともなく、ふらふらと歩き続けた。",
+    "answer_sentence_pt": "Ele continuou andando sem rumo, sem saber bem para onde ia."
+  },
+  {
+    "id": "bonus_n2pt_006",
+    "grammar_point": "〜ずにはすまない",
+    "question_ja": "こんな大きな問題を起こしたのだから、社長に説明（　　）。",
+    "choices": ["してもかまわない", "するまでもない", "せずにはすまない", "しなくてもいい"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜ずにはすまない expressa que, devido às circunstâncias, não é possível evitar fazer algo; é praticamente obrigatório por responsabilidade moral ou social. Aqui, せずにはすまない é a resposta correta, porque, tendo causado um problema tão grande, é inevitável ter que explicar à diretoria. してもかまわない expressa permissão para fazer algo, するまでもない expressa que não há necessidade de chegar a esse ponto, e しなくてもいい expressa que não é necessário fazer, então todas elas expressam o oposto dessa obrigação inevitável e não se encaixam aqui.",
+    "answer_sentence_ja": "こんな大きな問題を起こしたのだから、社長に説明せずにはすまない。",
+    "answer_sentence_pt": "Já que causou um problema tão grande, não há como deixar de explicar à diretoria."
+  },
+  {
+    "id": "bonus_n2pt_007",
+    "grammar_point": "〜べくもない",
+    "question_ja": "こんな状況では、成功は望む（　　）。",
+    "choices": ["わけでもない", "べくもない", "にすぎない", "ともかぎらない"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜べくもない expressa que, dadas as circunstâncias, é impossível ou inútil até mesmo esperar algo. Aqui, べくもない é a resposta correta, porque, nessa situação, não há nenhuma chance de esperar sucesso. わけでもない expressa uma negação parcial, にすぎない expressa 'não passa de', e ともかぎらない expressa 'não se pode dizer que sempre', então nenhuma expressa essa impossibilidade total de esperar algo e não se encaixam aqui.",
+    "answer_sentence_ja": "こんな状況では、成功は望むべくもない。",
+    "answer_sentence_pt": "Nessa situação, não há como esperar sucesso."
+  },
+  {
+    "id": "bonus_n2pt_008",
+    "grammar_point": "〜をよそに",
+    "question_ja": "周囲の心配（　　）、彼は一人で旅に出た。",
+    "choices": ["をこめて", "にそって", "をよそに", "をもとに"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜をよそに expressa ignorar ou agir sem levar em conta as preocupações, expectativas ou opiniões dos outros. Aqui, をよそに é a resposta correta, porque ele partiu em viagem sozinho sem se importar com a preocupação das pessoas à sua volta. をこめて expressa colocar um sentimento em algo, にそって expressa seguir algo como uma diretriz, e をもとに expressa 'com base em', então nenhuma expressa esse desrespeito às preocupações alheias e não se encaixam aqui.",
+    "answer_sentence_ja": "周囲の心配をよそに、彼は一人で旅に出た。",
+    "answer_sentence_pt": "Ignorando a preocupação das pessoas ao redor, ele partiu em viagem sozinho."
+  },
+  {
+    "id": "bonus_n2pt_009",
+    "grammar_point": "〜ならでは",
+    "question_ja": "この味は、老舗（　　）のものだ。",
+    "choices": ["なりに", "ばかり", "ならでは", "ぐるみ"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜ならでは expressa que algo só é possível, ou é especialmente característico, justamente por se tratar daquilo e não de outra coisa; é uma qualidade exclusiva. Aqui, ならでは é a resposta correta, porque esse sabor é algo exclusivo de um estabelecimento tradicional e antigo. なりに expressa 'à sua própria maneira', ばかり expressa 'só, apenas', e ぐるみ expressa 'incluindo tudo/todos em conjunto', então nenhuma expressa essa exclusividade característica e não se encaixam aqui.",
+    "answer_sentence_ja": "この味は、老舗ならではのものだ。",
+    "answer_sentence_pt": "Esse sabor é algo típico, exclusivo de uma casa tradicional e antiga."
+  },
+  {
+    "id": "bonus_n2pt_010",
+    "grammar_point": "〜に即して",
+    "question_ja": "現実（　　）、計画を立て直す必要がある。",
+    "choices": ["にこたえて", "に即して", "にかけて", "につけて"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜に即して expressa agir de acordo com algo concreto e real, como a realidade, uma regra ou um fato. Aqui, に即して é a resposta correta, porque é necessário refazer o plano de acordo com a realidade concreta. にこたえて expressa responder a algo como uma expectativa ou pedido, にかけて expressa um âmbito aproximado, e につけて expressa 'cada vez que', então nenhuma expressa esse 'de acordo com algo real e concreto' e não se encaixam aqui.",
+    "answer_sentence_ja": "現実に即して、計画を立て直す必要がある。",
+    "answer_sentence_pt": "É necessário refazer o plano de acordo com a realidade."
+  },
+  {
+    "id": "bonus_n2pt_011",
+    "grammar_point": "〜に先立って",
+    "question_ja": "開会式（　　）、関係者による記者会見が行われた。",
+    "choices": ["にもとづいて", "に先立って", "にひきかえ", "にかわって"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜に先立って expressa que algo acontece antes de um evento importante, geralmente como preparação. Aqui, に先立って é a resposta correta, porque a conferência de imprensa ocorreu antes da cerimônia de abertura. にもとづいて expressa 'com base em', にひきかえ expressa um forte contraste, e にかわって expressa 'em lugar de', então nenhuma expressa essa relação temporal de anterioridade e não se encaixam aqui.",
+    "answer_sentence_ja": "開会式に先立って、関係者による記者会見が行われた。",
+    "answer_sentence_pt": "Antes da cerimônia de abertura, foi realizada uma conferência de imprensa com os responsáveis."
+  },
+  {
+    "id": "bonus_n2pt_012",
+    "grammar_point": "〜を皮切りに",
+    "question_ja": "東京公演（　　）、全国ツアーが始まった。",
+    "choices": ["をもとに", "をはじめ", "にかけて", "を皮切りに"],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_pt": "〜を皮切りに expressa o início de uma série de eventos semelhantes, 'começando com ~'. Aqui, を皮切りに é a resposta correta, porque a turnê nacional começou tendo a apresentação em Tóquio como o primeiro show de uma sequência. をもとに expressa 'com base em', をはじめ expressa 'incluindo, começando por' mas sem a ideia de uma série sequencial, e にかけて expressa um âmbito aproximado, então nenhuma expressa exatamente esse início de uma sequência e não se encaixam tão bem aqui.",
+    "answer_sentence_ja": "東京公演を皮切りに、全国ツアーが始まった。",
+    "answer_sentence_pt": "Começando pela apresentação em Tóquio, deu-se início à turnê nacional."
+  },
+  {
+    "id": "bonus_n2pt_013",
+    "grammar_point": "〜てこそ",
+    "question_ja": "苦労し（　　）、本当の喜びが分かるものだ。",
+    "choices": ["てさえ", "てまで", "てこそ", "てすら"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜てこそ expressa que é somente por meio de uma determinada ação que se alcança um resultado verdadeiro ou significativo. Aqui, てこそ é a resposta correta, porque é somente passando por dificuldades que se compreende a verdadeira alegria. てさえ e てすら expressam 'até mesmo fazendo ~', e てまで expressa 'a ponto de fazer ~', então nenhuma expressa esse 'somente através de' e não se encaixam aqui.",
+    "answer_sentence_ja": "苦労してこそ、本当の喜びが分かるものだ。",
+    "answer_sentence_pt": "Só passando por dificuldades é que se entende a verdadeira alegria."
+  },
+  {
+    "id": "bonus_n2pt_014",
+    "grammar_point": "〜ばこそ",
+    "question_ja": "あなたのことを思（　　）、厳しく言っているのだ。",
+    "choices": ["ったとて", "えばこそ", "ったばかりに", "ったところで"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜ばこそ expressa uma razão enfatizada, 'é exatamente porque ~ que'. Aqui, えばこそ é a resposta correta, porque é exatamente por pensar no bem da outra pessoa que fala com rigor. ったとて expressa 'mesmo que', ったばかりに expressa um motivo que levou a um resultado lamentável, e ったところで expressa 'mesmo que se faça, não vale a pena', então nenhuma expressa esse motivo enfático e positivo e não se encaixam aqui.",
+    "answer_sentence_ja": "あなたのことを思えばこそ、厳しく言っているのだ。",
+    "answer_sentence_pt": "É justamente porque penso em você que estou falando com rigor."
+  },
+  {
+    "id": "bonus_n2pt_015",
+    "grammar_point": "〜すら",
+    "question_ja": "忙しすぎて、昼食を取る時間（　　）なかった。",
+    "choices": ["だけ", "しか", "すら", "ばかり"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜すら expressa 'até mesmo ~', enfatizando um caso extremo dentro de uma afirmação negativa. Aqui, すら é a resposta correta, porque estava tão ocupado que nem mesmo o tempo para almoçar havia. だけ expressa 'somente', しか (seguido de negativo) expressa 'só, nada mais que', e ばかり expressa 'só, apenas' com um matiz de repetição, então nenhuma enfatiza esse caso extremo da mesma forma e não se encaixam tão bem aqui.",
+    "answer_sentence_ja": "忙しすぎて、昼食を取る時間すらなかった。",
+    "answer_sentence_pt": "Estava tão ocupado que não tinha nem tempo para almoçar."
+  },
+  {
+    "id": "bonus_n2pt_016",
+    "grammar_point": "〜だに",
+    "question_ja": "その事故のことは、想像する（　　）恐ろしい。",
+    "choices": ["ことに", "だに", "のみ", "まで"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜だに expressa que apenas fazer algo minimamente, como imaginar ou pensar, já basta para causar um sentimento forte. Aqui, だに é a resposta correta, porque só de imaginar o acidente já é assustador. ことに é usado para formar outras expressões fixas, のみ expressa 'somente', e まで expressa 'até', então nenhuma expressa esse 'só de fazer isso, já é suficiente' e não se encaixam aqui.",
+    "answer_sentence_ja": "その事故のことは、想像するだに恐ろしい。",
+    "answer_sentence_pt": "Só de imaginar aquele acidente, já é assustador."
+  },
+  {
+    "id": "bonus_n2pt_017",
+    "grammar_point": "〜はさておき",
+    "question_ja": "冗談（　　）、本題に入りましょう。",
+    "choices": ["にかわって", "はさておき", "にひきかえ", "をめぐって"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_pt": "〜はさておき expressa deixar algo de lado por enquanto para tratar de outro assunto mais importante. Aqui, はさておき é a resposta correta, porque, deixando de lado as brincadeiras, passam ao assunto principal. にかわって expressa 'em lugar de', にひきかえ expressa um forte contraste, e をめぐって expressa 'em torno de, sobre' um tema de discussão, então nenhuma expressa esse 'deixar de lado por enquanto' e não se encaixam aqui.",
+    "answer_sentence_ja": "冗談はさておき、本題に入りましょう。",
+    "answer_sentence_pt": "Brincadeiras de lado, vamos entrar no assunto principal."
+  },
+  {
+    "id": "bonus_n2pt_018",
+    "grammar_point": "〜んばかりに",
+    "question_ja": "彼女は、（　　）顔でこちらを見た。",
+    "choices": ["泣き出しがちな", "泣き出したらしい", "泣き出さんばかりの", "泣き出しそうな"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_pt": "〜んばかりに（の）expressa um estado quase no limite de acontecer algo, de forma vívida e um pouco exagerada, como se estivesse a ponto de fazer aquilo. Aqui, 泣き出さんばかりの é a resposta correta, porque o rosto dela parecia que ia começar a chorar a qualquer momento, de forma muito expressiva. 泣き出しがちな expressa uma tendência frequente, 泣き出したらしい expressa uma suposição baseada em informação, e 泣き出しそうな expressa apenas uma aparência simples, então nenhuma expressa esse estado iminente e vívido da mesma forma e não se encaixam aqui.",
+    "answer_sentence_ja": "彼女は、泣き出さんばかりの顔でこちらを見た。",
+    "answer_sentence_pt": "Ela olhou para mim com um rosto que parecia que ia explodir em lágrimas a qualquer momento."
+  }
+]

@@ -116,6 +116,12 @@
     n3en: "JLPT N3 Grammar and Practice",
     n5pt: "Gramática e Prática JLPT N5",
     n4pt: "Gramática e Prática JLPT N4",
+    n3pt: "Gramática e Prática JLPT N3",
+    n2pt: "Gramática e Prática JLPT N2",
+    n5fr: "Grammaire et Pratique JLPT N5",
+    n4fr: "Grammaire et Pratique JLPT N4",
+    n3fr: "Grammaire et Pratique JLPT N3",
+    n2fr: "Grammaire et Pratique JLPT N2",
   };
   // Cada idioma no-español tiene su propio juego de textos de la página.
   // Añadir un idioma nuevo es solo agregar una entrada aquí, sin tocar la
@@ -147,6 +153,19 @@
       error: "Esse código não é válido. Verifique a página de Créditos do livro e tente novamente.",
       checking: "Verificando...",
     },
+    fr: {
+      htmlLang: "fr",
+      pageTitle: (baseLevel) => `Examen blanc bonus pour les lecteurs (${baseLevel}) — Karasu`,
+      heading: "Examen blanc bonus pour les lecteurs",
+      introHTML: (title) =>
+        `Si vous avez acheté <strong id="book-title">${title}</strong>, ` +
+        "trouvez le code à la fin du livre (sur la page Crédits) et entrez-le " +
+        "ici pour débloquer un examen blanc bonus, exclusif aux lecteurs.",
+      placeholder: "Code du livre",
+      submit: "Débloquer l'examen blanc",
+      error: "Ce code n'est pas valide. Vérifiez la page Crédits du livre et réessayez.",
+      checking: "Vérification...",
+    },
   };
 
   function getLevelFromUrl() {
@@ -156,8 +175,14 @@
   }
 
   const level = getLevelFromUrl();
-  const baseLevel = level.replace(/(en|pt)$/, "").toUpperCase();
-  const strings = level.endsWith("en") ? STRINGS.en : level.endsWith("pt") ? STRINGS.pt : null;
+  const baseLevel = level.replace(/(en|pt|fr)$/, "").toUpperCase();
+  const strings = level.endsWith("en")
+    ? STRINGS.en
+    : level.endsWith("pt")
+      ? STRINGS.pt
+      : level.endsWith("fr")
+        ? STRINGS.fr
+        : null;
 
   document.getElementById("book-title").textContent = BOOK_TITLES[level];
 

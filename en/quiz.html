@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title id="page-title">JLPT Practice — Karasu</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#14181c" />
+<meta name="description" content="Practice JLPT grammar for free, with bilingual Japanese-English explanations." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" />
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" /></noscript>
+<link rel="stylesheet" href="/css/style.css" />
+<link rel="canonical" href="https://karasu.page/en/quiz" />
+<link rel="alternate" hreflang="es" href="https://karasu.page/quiz" />
+<link rel="alternate" hreflang="pt" href="https://karasu.page/pt/quiz" />
+<link rel="alternate" hreflang="en" href="https://karasu.page/en/quiz" />
+<link rel="alternate" hreflang="x-default" href="https://karasu.page/quiz" />
+
+<!-- SNSでシェアされた時のプレビュー（OGP）。 -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content="Practice JLPT for free — Karasu" />
+<meta property="og:description" content="JLPT practice questions in English, with bilingual Japanese-English explanations." />
+<meta property="og:image" content="https://karasu.page/assets/og-image.jpg" />
+<meta property="og:url" content="https://karasu.page/en/quiz" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Practice JLPT for free — Karasu" />
+<meta name="twitter:description" content="JLPT practice questions in English, with bilingual Japanese-English explanations." />
+<meta name="twitter:image" content="https://karasu.page/assets/og-image.jpg" />
+</head>
+<body>
+
+<noscript>
+  <div style="background: var(--color-accent-soft); color: var(--color-ink); text-align: center; padding: 14px 20px;">
+    This site needs JavaScript enabled to show the practice questions.
+  </div>
+</noscript>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/en/">
+      <picture>
+        <source srcset="/assets/logo-display.webp" type="image/webp" />
+        <img src="/assets/logo-display.png" alt="" class="brand-logo" width="616" height="420" />
+      </picture>
+      Karasu
+    </a>
+    <nav class="site-nav">
+      <a href="/en/#levels">Practice</a>
+      <a href="/en/#books">Books</a>
+      <a class="lang-switch" href="/" hreflang="es" lang="es">🌐 Español</a>
+      <a class="lang-switch" href="/pt/" hreflang="pt" lang="pt">🌐 Português</a>
+    </nav>
+  </div>
+</header>
+
+<main class="quiz-shell" id="error-shell" hidden>
+  <div class="question-card result-card">
+    <h2>Couldn't load the questions 😕</h2>
+    <p>
+      This might be a temporary connection issue. Please refresh the
+      page. If the problem continues, write to us at
+      <a href="mailto:info@karasu.page">info@karasu.page</a>.
+    </p>
+    <button type="button" class="btn btn-primary" onclick="location.reload()">
+      Refresh the page
+    </button>
+  </div>
+</main>
+
+<main class="quiz-shell" id="quiz-shell">
+  <div class="quiz-progress">
+    <span id="progress-text">Question 1 / 12</span>
+    <div class="bar" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-wrap"><span id="progress-bar" style="width: 0%;"></span></div>
+  </div>
+
+  <div class="question-card" id="question-card">
+    <span class="grammar-tag" id="grammar-tag" lang="ja"></span>
+    <p class="question-text" id="question-text" lang="ja"></p>
+
+    <div class="choices" id="choices"></div>
+
+    <div class="explanation-box" id="explanation-box" aria-live="polite">
+      <p class="answer-sentence">
+        <span id="answer-sentence-ja" lang="ja"></span>
+        <span class="es" id="answer-sentence-es"></span>
+      </p>
+      <p class="explanation-es" id="explanation-es"></p>
+    </div>
+
+    <div class="quiz-actions">
+      <button type="button" class="btn btn-primary" id="next-btn" disabled>
+        Next question →
+      </button>
+    </div>
+  </div>
+</main>
+
+<main class="quiz-shell" id="result-shell" hidden>
+  <div class="question-card result-card">
+    <h2 id="result-title">You finished <span data-level-label></span>!</h2>
+    <div class="result-score" id="result-score">0 / 12</div>
+    <p class="result-rank" id="result-rank"></p>
+    <p id="result-message"></p>
+
+    <div class="cta" id="review-box" hidden>
+      <p id="review-message"></p>
+      <button type="button" class="btn btn-outline" id="review-btn">
+        Review my mistakes
+      </button>
+    </div>
+
+    <div class="cta" id="placement-result" hidden>
+      <p id="placement-message"></p>
+      <a class="btn btn-primary" id="placement-btn" href="#"></a>
+    </div>
+
+    <div class="cta" id="buy-cta">
+      <p id="buy-cta-text">
+        This was just a sample. The book covers the full
+        <strong data-level-label></strong> level: every grammar point
+        explained in depth, in both formal and casual speech, with 3
+        full mock exams included.
+      </p>
+      <a class="btn btn-accent" id="result-buy-btn" href="#">
+        View the full book on Amazon
+      </a>
+    </div>
+
+    <div class="cta" id="next-level-box" hidden>
+      <p>
+        Want to keep leveling up?
+      </p>
+      <a class="btn btn-outline" id="next-level-btn" href="#"></a>
+    </div>
+
+    <div class="cta" id="share-cta">
+      <button type="button" class="btn btn-outline" id="share-btn">
+        Share my result
+      </button>
+      <p style="margin-top: 18px;">
+        <a href="/en/#levels" id="try-another-level-link">← Try another level</a>
+      </p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© <span id="year"></span> Karasu · <a href="mailto:info@karasu.page">info@karasu.page</a></p>
+    <p>
+      "JLPT" is a trademark of the Japan Foundation and JEES. This site
+      is independent and not affiliated with those organizations. The
+      questions on this page are original material, not real exam
+      questions.
+    </p>
+    <p>
+      As an Amazon Associate, I earn from qualifying purchases.
+    </p>
+  </div>
+</footer>
+
+<script src="/js/amazon-links.js"></script>
+<script src="/js/progress.js"></script>
+<script src="/js/quiz.js"></script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "62372531ec18437da19a956475157b62"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -29,6 +29,80 @@ const BOOKS = {
     asin: "B0HKML3NMJ",
     title: "Gramática y Práctica JLPT N2",
   },
+  // ポルトガル語版（Gramática e Prática JLPT）。スペイン語版とは別のKindle
+  // 商品（別のASIN）なので、別のキーで管理する。
+  n5pt: {
+    asin: "B0HPMVYPH3",
+    title: "Gramática e Prática JLPT N5",
+    lang: "pt",
+  },
+  n4pt: {
+    asin: "B0HPNFR1DX",
+    title: "Gramática e Prática JLPT N4",
+    lang: "pt",
+  },
+  n3pt: {
+    asin: "B0HQ5QYF2Z",
+    title: "Gramática e Prática JLPT N3",
+    lang: "pt",
+  },
+  n2pt: {
+    asin: "B0HQ8GFDNH",
+    title: "Gramática e Prática JLPT N2",
+    lang: "pt",
+  },
+  // 英語版（Grammar and Practice JLPT）。スペイン語版・ポルトガル語版とは
+  // 別のKindle商品（別のASIN）なので、別のキーで管理する。
+  n5en: {
+    asin: "B0HLTTBBS6",
+    title: "JLPT N5 Grammar and Practice: Formal and Casual Examples, 3 Full Mock Exams, and Essential Vocabulary",
+    lang: "en",
+  },
+  n4en: {
+    asin: "B0HLV74N1P",
+    title: "JLPT N4 Grammar and Practice: Formal and Casual Examples, 3 Full Mock Exams, and Essential Vocabulary",
+    lang: "en",
+  },
+  n3en: {
+    asin: "B0HM26J1BH",
+    title: "JLPT N3 Grammar and Practice: Formal and Casual Examples, 3 Full Mock Exams, and Essential Vocabulary",
+    lang: "en",
+  },
+  n2en: {
+    asin: "B0HLZPKNYL",
+    title: "JLPT N2 Grammar and Practice: Formal and Casual Examples, 3 Full Mock Exams, and Essential Vocabulary",
+    lang: "en",
+  },
+  ejercicios_n3en: {
+    asin: "B0H2M63JQ4",
+    title: "Japanese Grammar Blueprint 4: Constructing JLPT N3",
+    lang: "en",
+  },
+  curso1en: {
+    asin: "B0H1T6RC2X",
+    title: "Japanese Grammar Blueprint 1: JLPT N5, N4",
+    lang: "en",
+  },
+  curso2en: {
+    asin: "B0H1DPK7Y2",
+    title: "Japanese Grammar Blueprint 2: JLPT N5, N4",
+    lang: "en",
+  },
+  curso3en: {
+    asin: "B0H2G9SX3S",
+    title: "Japanese Grammar Blueprint 3: JLPT N4, N3 - Keigo",
+    lang: "en",
+  },
+  cuentosen: {
+    asin: "B0H9QY2DCG",
+    title: "Japanese Folktales Annotated: Original Japanese, English Translation, Cultural Explanations",
+    lang: "en",
+  },
+  viaja1en: {
+    asin: "B0C4J46L5M",
+    title: "Unlocked Japan I: Insider's Japan Travel Tips",
+    lang: "en",
+  },
   ejercicios_n3: {
     asin: "B0BSDW9CMS",
     title: "Ejercicios de Examen Japonés JLPT N3",
@@ -60,6 +134,47 @@ const BOOKS = {
   viaja2: {
     asin: "B09Q336MCC",
     title: "Viaja Fácil a Japón II",
+  },
+  // ポルトガル語版の「基礎／教養」シリーズ。スペイン語版とは別のKindle商品。
+  ejercicios_n3pt: {
+    asin: "B0GZN1JK87",
+    title: "Objetivo JLPT N3: Gramática e Compreensão Escrita",
+    lang: "pt",
+  },
+  curso1pt: {
+    asin: "B0989LWVD7",
+    title: "Primeiro Curso de Japonês Real (N5, N4)",
+    lang: "pt",
+  },
+  curso2pt: {
+    asin: "B0BL78LSMC",
+    title: "Segundo Curso de Japonês Real (N5, N4)",
+    lang: "pt",
+  },
+  curso3pt: {
+    asin: "B0DFW864PK",
+    title: "Terceiro Curso de Japonês Real - Keigo (N4, N3)",
+    lang: "pt",
+  },
+  cuentospt: {
+    asin: "B0D9BFVHF8",
+    title: "Contos Japoneses Tradicionais (N4, N3)",
+    lang: "pt",
+  },
+  culinariapt: {
+    asin: "B0BVXMJ8BJ",
+    title: "Guia de Cozinha Regional para Viajar pelo Japão",
+    lang: "pt",
+  },
+  viaja1pt: {
+    asin: "B09NGRSDVR",
+    title: "Viaje para o Japão I",
+    lang: "pt",
+  },
+  viaja2pt: {
+    asin: "B0GHL2X9C1",
+    title: "Viaje para o Japão II",
+    lang: "pt",
   },
 };
 
@@ -197,6 +312,14 @@ function wireUpBookLinks(root) {
   });
 }
 
+// 本の表紙alt属性に使う「表紙」という言葉。本の言語ごとに違う単語になる
+// （スペイン語版サイトではes、ポルトガル語版サイトではptのbookが出てくる）。
+const COVER_ALT_LABEL = {
+  es: "Portada del libro",
+  pt: "Capa do livro",
+  en: "Book cover",
+};
+
 // ページ内の <h3 data-book-title="n2"></h3> のような要素に、
 // 上のBOOKSに書かれているタイトルを自動的に流し込む。
 // タイトルの正解はBOOKSオブジェクトの1箇所だけ、というルールを守るための仕組み。
@@ -213,7 +336,8 @@ function wireUpBookTitles(root) {
       const card = el.closest(".book-card");
       const cover = card && card.querySelector(".book-cover");
       if (cover) {
-        cover.setAttribute("alt", `Portada del libro: ${book.title}`);
+        const label = COVER_ALT_LABEL[book.lang || "es"];
+        cover.setAttribute("alt", `${label}: ${book.title}`);
       }
     }
   });
@@ -239,7 +363,7 @@ function injectBookStructuredData() {
         "author": { "@type": "Person", "name": "BABEROU" },
         "publisher": { "@type": "Organization", "name": "BABEROU" },
         "bookFormat": "https://schema.org/EBook",
-        "inLanguage": "es",
+        "inLanguage": book.lang || "es",
       });
     }
   });

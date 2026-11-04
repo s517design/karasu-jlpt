@@ -1,0 +1,482 @@
+[
+  {
+    "id": "vocab_n4_001",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "しょうらいについて【考えます】。",
+    "choices": [
+      "かんがえます",
+      "おもえます",
+      "かんじます",
+      "しらべます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「考える」se lê「かんがえる」.",
+    "answer_sentence_ja": "しょうらいについて考えます。",
+    "answer_sentence_pt": "Penso sobre o futuro."
+  },
+  {
+    "id": "vocab_n4_002",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "けっかを【知らせます】。",
+    "choices": [
+      "しらせます",
+      "しりせます",
+      "ちらせます",
+      "しられます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「知らせる」se lê「しらせる」(avisar).",
+    "answer_sentence_ja": "けっかを知らせます。",
+    "answer_sentence_pt": "Aviso o resultado."
+  },
+  {
+    "id": "vocab_n4_003",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "計画が【進んで】います。",
+    "choices": [
+      "すすんで",
+      "しんんで",
+      "すんで",
+      "すいんで"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「進む」se lê「すすむ」(avançar).",
+    "answer_sentence_ja": "計画が進んでいます。",
+    "answer_sentence_pt": "O plano está avançando."
+  },
+  {
+    "id": "vocab_n4_004",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "つくえを【動かします】。",
+    "choices": [
+      "うごかします",
+      "どうかします",
+      "うごきます",
+      "どうきます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「動かす」se lê「うごかす」(mover algo).",
+    "answer_sentence_ja": "つくえを動かします。",
+    "answer_sentence_pt": "Movo a escrivaninha."
+  },
+  {
+    "id": "vocab_n4_005",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "学校に【通って】います。",
+    "choices": [
+      "かよって",
+      "つうって",
+      "とおって",
+      "かって"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「通う」se lê「かよう」(frequentar regularmente). Não confundir com「とおる」(通る, passar).",
+    "answer_sentence_ja": "学校に通っています。",
+    "answer_sentence_pt": "Frequento a escola regularmente."
+  },
+  {
+    "id": "vocab_n4_006",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "【急な】よていができました。",
+    "choices": [
+      "きゅうな",
+      "いそぎな",
+      "はやいな",
+      "すぐな"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「急な」se lê「きゅうな」(repentino).",
+    "answer_sentence_ja": "急なよていができました。",
+    "answer_sentence_pt": "Surgiu um compromisso repentino."
+  },
+  {
+    "id": "vocab_n4_007",
+    "grammar_point": "ことばの意味",
+    "question_ja": "子どものことを【しんぱいします】。",
+    "choices": [
+      "preocupar-se",
+      "alegrar-se",
+      "irritar-se",
+      "rir"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「しんぱいする」significa「preocupar-se」.",
+    "answer_sentence_ja": "子どものことをしんぱいします。",
+    "answer_sentence_pt": "Me preocupo com meu filho."
+  },
+  {
+    "id": "vocab_n4_008",
+    "grammar_point": "ことばの意味",
+    "question_ja": "友だちを【たすけます】。",
+    "choices": [
+      "ajudar",
+      "incomodar",
+      "enganar",
+      "ignorar"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「たすける」significa「ajudar」.",
+    "answer_sentence_ja": "友だちをたすけます。",
+    "answer_sentence_pt": "Ajudo meu amigo."
+  },
+  {
+    "id": "vocab_n4_009",
+    "grammar_point": "ことばの意味",
+    "question_ja": "この道は【きけん】です。",
+    "choices": [
+      "perigoso",
+      "seguro",
+      "confortável",
+      "conveniente"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「きけんな」significa「perigoso」.",
+    "answer_sentence_ja": "この道はきけんです。",
+    "answer_sentence_pt": "Este caminho é perigoso."
+  },
+  {
+    "id": "vocab_n4_010",
+    "grammar_point": "ことばの意味",
+    "question_ja": "そとが【うるさい】です。",
+    "choices": [
+      "ruidoso",
+      "tranquilo",
+      "escuro",
+      "claro"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「うるさい」significa「ruidoso / incômodo」.",
+    "answer_sentence_ja": "そとがうるさいです。",
+    "answer_sentence_pt": "Está muito ruidoso lá fora."
+  },
+  {
+    "id": "vocab_n4_011",
+    "grammar_point": "ことばの意味",
+    "question_ja": "【すばらしい】けしきですね。",
+    "choices": [
+      "maravilhoso",
+      "entediante",
+      "normal",
+      "feio"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「すばらしい」significa「maravilhoso」.",
+    "answer_sentence_ja": "すばらしいけしきですね。",
+    "answer_sentence_pt": "Que paisagem maravilhosa, não é?"
+  },
+  {
+    "id": "vocab_n4_012",
+    "grammar_point": "ことばの意味",
+    "question_ja": "【なるべく】早くきてください。",
+    "choices": [
+      "na medida do possível",
+      "definitivamente não",
+      "de vez em quando",
+      "por acaso"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「なるべく」significa「na medida do possível」.",
+    "answer_sentence_ja": "なるべく早くきてください。",
+    "answer_sentence_pt": "Por favor, venha o mais rápido possível."
+  },
+  {
+    "id": "vocab_n4_013",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "おとが【聞こえます】。",
+    "choices": [
+      "きこえます",
+      "きけます",
+      "きえます",
+      "きかせます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「聞こえる」se lê「きこえる」(poder ser ouvido).",
+    "answer_sentence_ja": "おとが聞こえます。",
+    "answer_sentence_pt": "Dá para ouvir um som."
+  },
+  {
+    "id": "vocab_n4_014",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "山が【見えます】。",
+    "choices": [
+      "みえます",
+      "みます",
+      "みられます",
+      "みせます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「見える」se lê「みえる」(poder ser visto).",
+    "answer_sentence_ja": "山が見えます。",
+    "answer_sentence_pt": "Dá para ver a montanha."
+  },
+  {
+    "id": "vocab_n4_015",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "質問に【答えます】。",
+    "choices": [
+      "こたえます",
+      "といます",
+      "こたいます",
+      "とうえます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「答える」se lê「こたえる」(responder).",
+    "answer_sentence_ja": "質問に答えます。",
+    "answer_sentence_pt": "Respondo à pergunta."
+  },
+  {
+    "id": "vocab_n4_016",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "道で【転びました】。",
+    "choices": [
+      "ころびました",
+      "てんびました",
+      "まろびました",
+      "ころこびました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「転ぶ」se lê「ころぶ」(cair).",
+    "answer_sentence_ja": "道で転びました。",
+    "answer_sentence_pt": "Caí no caminho."
+  },
+  {
+    "id": "vocab_n4_017",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "これと【同じ】ものをください。",
+    "choices": [
+      "おなじ",
+      "どうじ",
+      "どうしゃ",
+      "おなし"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「同じ」se lê「おなじ」(igual).",
+    "answer_sentence_ja": "これと同じものをください。",
+    "answer_sentence_pt": "Me dê um igual a este."
+  },
+  {
+    "id": "vocab_n4_018",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "大切な【事】をわすれないで。",
+    "choices": [
+      "こと",
+      "じ",
+      "ごと",
+      "ことう"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「事」se lê「こと」(coisa, assunto).",
+    "answer_sentence_ja": "大切な事をわすれないで。",
+    "answer_sentence_pt": "Não esqueça de algo importante."
+  },
+  {
+    "id": "vocab_n4_019",
+    "grammar_point": "ことばの意味",
+    "question_ja": "友だちにプレゼントを【あげます】。",
+    "choices": [
+      "dar (a alguém)",
+      "receber",
+      "pedir",
+      "devolver"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「あげる」significa「dar (a alguém)」.",
+    "answer_sentence_ja": "友だちにプレゼントをあげます。",
+    "answer_sentence_pt": "Dou um presente ao meu amigo."
+  },
+  {
+    "id": "vocab_n4_020",
+    "grammar_point": "ことばの意味",
+    "question_ja": "たんじょうびにプレゼントを【もらいました】。",
+    "choices": [
+      "receber",
+      "dar",
+      "comprar",
+      "vender"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「もらう」significa「receber」.",
+    "answer_sentence_ja": "たんじょうびにプレゼントをもらいました。",
+    "answer_sentence_pt": "Recebi um presente no meu aniversário."
+  },
+  {
+    "id": "vocab_n4_021",
+    "grammar_point": "ことばの意味",
+    "question_ja": "友だちが本を【くれました】。",
+    "choices": [
+      "dar (a mim)",
+      "receber",
+      "emprestar",
+      "pedir emprestado"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「くれる」significa「dar (a mim)」.",
+    "answer_sentence_ja": "友だちが本をくれました。",
+    "answer_sentence_pt": "Meu amigo me deu um livro."
+  },
+  {
+    "id": "vocab_n4_022",
+    "grammar_point": "ことばの意味",
+    "question_ja": "あした会う【やくそくをしました】。",
+    "choices": [
+      "prometer",
+      "esquecer",
+      "cancelar",
+      "lembrar"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「やくそくする」significa「prometer」.",
+    "answer_sentence_ja": "あした会うやくそくをしました。",
+    "answer_sentence_pt": "Prometemos que nos encontraríamos amanhã."
+  },
+  {
+    "id": "vocab_n4_023",
+    "grammar_point": "ことばの意味",
+    "question_ja": "来年【けっこんします】。",
+    "choices": [
+      "casar-se",
+      "divorciar-se",
+      "mudar-se",
+      "viajar"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「けっこんする」significa「casar-se」.",
+    "answer_sentence_ja": "来年けっこんします。",
+    "answer_sentence_pt": "No ano que vem eu me caso."
+  },
+  {
+    "id": "vocab_n4_024",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かぎを【さがしています】。",
+    "choices": [
+      "procurar",
+      "encontrar",
+      "perder",
+      "quebrar"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「さがす」significa「procurar」.",
+    "answer_sentence_ja": "かぎをさがしています。",
+    "answer_sentence_pt": "Estou procurando a chave."
+  },
+  {
+    "id": "vocab_n4_025",
+    "grammar_point": "ことばの意味",
+    "question_ja": "コップを【こわしました】。",
+    "choices": [
+      "quebrar (algo)",
+      "consertar",
+      "lavar",
+      "comprar"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「こわす」significa「quebrar (algo)」.",
+    "answer_sentence_ja": "コップをこわしました。",
+    "answer_sentence_pt": "Quebrei um copo."
+  },
+  {
+    "id": "vocab_n4_026",
+    "grammar_point": "ことばの意味",
+    "question_ja": "そのニュースに【おどろきました】。",
+    "choices": [
+      "surpreender-se",
+      "alegrar-se",
+      "irritar-se",
+      "entediar-se"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「おどろく」significa「surpreender-se」.",
+    "answer_sentence_ja": "そのニュースにおどろきました。",
+    "answer_sentence_pt": "Fiquei surpreso com essa notícia."
+  },
+  {
+    "id": "vocab_n4_027",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このケーキは【あまい】です。",
+    "choices": [
+      "doce",
+      "amargo",
+      "azedo",
+      "picante"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「あまい」significa「doce」.",
+    "answer_sentence_ja": "このケーキはあまいです。",
+    "answer_sentence_pt": "Este bolo é doce."
+  },
+  {
+    "id": "vocab_n4_028",
+    "grammar_point": "ことばの意味",
+    "question_ja": "あの先生は【きびしい】です。",
+    "choices": [
+      "estrito",
+      "amável",
+      "divertido",
+      "tranquilo"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「きびしい」significa「estrito」.",
+    "answer_sentence_ja": "あの先生はきびしいです。",
+    "answer_sentence_pt": "Aquele professor é estrito."
+  },
+  {
+    "id": "vocab_n4_029",
+    "grammar_point": "ことばの意味",
+    "question_ja": "この映画は【たいくつ】です。",
+    "choices": [
+      "entediante",
+      "interessante",
+      "divertido",
+      "curto"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「たいくつな」significa「entediante」.",
+    "answer_sentence_ja": "この映画はたいくつです。",
+    "answer_sentence_pt": "Este filme é entediante."
+  },
+  {
+    "id": "vocab_n4_030",
+    "grammar_point": "ことばの意味",
+    "question_ja": "けんこうは【じゅうよう】です。",
+    "choices": [
+      "importante",
+      "inútil",
+      "fácil",
+      "difícil"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「じゅうような」significa「importante」.",
+    "answer_sentence_ja": "けんこうはじゅうようです。",
+    "answer_sentence_pt": "A saúde é importante."
+  }
+]

@@ -126,6 +126,25 @@ img {
 .site-nav a {
   color: var(--color-ink-soft);
 }
+/* 言語切り替えリンク。他のナビ項目と違い、押せるボタンだと一目で
+   分かるように枠と背景を付ける（押すと本の一覧も含めてサイト全体が
+   その言語のページに切り替わる）。 */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface-soft);
+  color: var(--color-ink) !important;
+  font-weight: 600;
+}
+.lang-switch:hover {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+  text-decoration: none;
+}
 
 /* ----- ヒーロー ----- */
 .hero {

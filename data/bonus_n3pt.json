@@ -1,0 +1,200 @@
+[
+  {
+    "id": "bonus_n3pt_001",
+    "grammar_point": "〜において",
+    "question_ja": "日本の文化（　　）、茶道は特に有名だ。",
+    "choices": ["において", "にとって", "に対して", "について"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜において é uma forma formal para expressar um âmbito ou campo. Aqui, において é a resposta correta, porque fala do âmbito da cultura japonesa. にとって expressa a posição a partir da qual se julga algo, に対して expressa uma atitude em relação a algo, e について expressa um tema, mas において é o mais natural neste contexto de âmbito formal.",
+    "answer_sentence_ja": "日本の文化において、茶道は特に有名だ。",
+    "answer_sentence_pt": "No âmbito da cultura japonesa, a cerimônia do chá é especialmente famosa."
+  },
+  {
+    "id": "bonus_n3pt_002",
+    "grammar_point": "〜に関して",
+    "question_ja": "その事故（　　）、くわしい報告があった。",
+    "choices": ["に関して", "にとって", "において", "を込めて"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜に関して expressa 'em relação a ~' ou 'sobre ~'. Aqui, に関して é a resposta correta, porque houve um relatório detalhado sobre o acidente. にとって expressa a posição a partir da qual se julga algo, において expressa um âmbito, e を込めて expressa colocar um sentimento em algo, então nenhuma se encaixa aqui.",
+    "answer_sentence_ja": "その事故に関して、くわしい報告があった。",
+    "answer_sentence_pt": "Em relação a esse acidente, houve um relatório detalhado."
+  },
+  {
+    "id": "bonus_n3pt_003",
+    "grammar_point": "〜半面",
+    "question_ja": "この仕事は給料が高い（　　）、せきにんも重い。",
+    "choices": ["半面", "かわりに", "とおりに", "わりに"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜半面 expressa o contraste entre um lado bom e um lado mau de uma mesma coisa. Aqui, 半面 é a resposta correta, porque contrasta o salário alto com a responsabilidade pesada. かわりに expressa substituição, とおりに significa 'tal como', e わりに expressa surpresa considerando um grau, então nenhuma se encaixa aqui.",
+    "answer_sentence_ja": "この仕事は給料が高い半面、せきにんも重い。",
+    "answer_sentence_pt": "Este trabalho tem um salário alto, mas por outro lado a responsabilidade também é grande."
+  },
+  {
+    "id": "bonus_n3pt_004",
+    "grammar_point": "〜おそれがある",
+    "question_ja": "この道は、大雨で土砂が崩れる（　　）。",
+    "choices": ["恐れがある", "に違いない", "わけがない", "ばかりだ"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜おそれがある expressa o risco de que algo mau aconteça. Aqui, 恐れがある é a resposta correta, porque há o risco de a terra desmoronar com a forte chuva. に違いない expressa uma forte convicção, わけがない expressa uma forte negação, e ばかりだ expressa uma mudança que avança cada vez mais, então nenhuma expressa esse risco e não se encaixam aqui.",
+    "answer_sentence_ja": "この道は、大雨で土砂が崩れる恐れがある。",
+    "answer_sentence_pt": "Nesta estrada, há o risco de a terra desmoronar com a forte chuva."
+  },
+  {
+    "id": "bonus_n3pt_005",
+    "grammar_point": "〜にしては",
+    "question_ja": "彼は経験が浅い（　　）、よく仕事ができる。",
+    "choices": ["にしては", "にとって", "について", "において"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜にしては expressa uma discrepância com o esperado. Aqui, にしては é a resposta correta, porque ele trabalha bem para ter pouca experiência. にとって expressa a posição a partir da qual se julga algo, について expressa um tema, e において expressa um âmbito, então nenhuma expressa essa discrepância e não se encaixam aqui.",
+    "answer_sentence_ja": "彼は経験が浅いにしては、よく仕事ができる。",
+    "answer_sentence_pt": "Para ter pouca experiência, ele trabalha muito bem."
+  },
+  {
+    "id": "bonus_n3pt_006",
+    "grammar_point": "〜にしても",
+    "question_ja": "行く（　　）、もう少し準備が必要だ。",
+    "choices": ["にしても", "について", "において", "にとって"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜にしても expressa 'mesmo que seja ~'. Aqui, にしても é a resposta correta, porque mesmo decidindo ir, ainda é preciso um pouco mais de preparação. について expressa um tema, において expressa um âmbito, e にとって expressa a posição a partir da qual se julga algo, então nenhuma se encaixa aqui.",
+    "answer_sentence_ja": "行くにしても、もう少し準備が必要だ。",
+    "answer_sentence_pt": "Mesmo que decida ir, é preciso um pouco mais de preparação."
+  },
+  {
+    "id": "bonus_n3pt_007",
+    "grammar_point": "〜ことなしに",
+    "question_ja": "練習する（　　）、上手にはならない。",
+    "choices": ["ことなしに", "ばかりに", "わりに", "かのように"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ことなしに significa 'sem fazer ~'. Aqui, ことなしに é a resposta correta, porque sem praticar não se melhora. ばかりに expressa a causa de um resultado mau, わりに expressa surpresa considerando um grau, e かのように expressa uma comparação, então nenhuma expressa 'sem fazer' e não se encaixam aqui.",
+    "answer_sentence_ja": "練習することなしに、上手にはならない。",
+    "answer_sentence_pt": "Sem praticar, não se consegue melhorar."
+  },
+  {
+    "id": "bonus_n3pt_008",
+    "grammar_point": "〜がち",
+    "question_ja": "最近、彼は会議を休み（　　）だ。",
+    "choices": ["がち", "っぽい", "らしい", "そう"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜がち expressa que uma tendência ocorre com frequência. Aqui, がち é a resposta correta, porque ele tende a faltar às reuniões com frequência. っぽい expressa uma qualidade, らしい expressa uma suposição, e そう expressa aparência, então nenhuma expressa essa tendência frequente e não se encaixam aqui.",
+    "answer_sentence_ja": "最近、彼は会議を休みがちだ。",
+    "answer_sentence_pt": "Ultimamente, ele tem tendência a faltar às reuniões com frequência."
+  },
+  {
+    "id": "bonus_n3pt_009",
+    "grammar_point": "〜ようがない",
+    "question_ja": "道具がなければ、修理（　　）。",
+    "choices": ["しようがない", "したがる", "するところだ", "するつもりだ"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ようがない expressa que não há maneira ou método de fazer algo. Aqui, しようがない é a resposta correta, porque sem ferramentas não há como fazer o reparo. したがる expressa o desejo de uma terceira pessoa, するところだ significa 'estar justo prestes a', e するつもりだ expressa intenção, então nenhuma expressa essa falta de método e não se encaixam aqui.",
+    "answer_sentence_ja": "道具がなければ、修理しようがない。",
+    "answer_sentence_pt": "Sem ferramentas, não há como fazer o reparo."
+  },
+  {
+    "id": "bonus_n3pt_010",
+    "grammar_point": "〜てはじめて",
+    "question_ja": "外国で暮らし（　　）、自分の国のよさが分かった。",
+    "choices": ["てはじめて", "てからでないと", "てまもない", "てしかたがない"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜てはじめて expressa que só ao fazer algo se chega a entender ou notar. Aqui, てはじめて é a resposta correta, porque só ao viver no exterior entendeu o valor do próprio país. てからでないと significa 'não sem antes fazer algo', てまもない expressa pouco tempo transcorrido, e てしかたがない expressa intensidade de sentimento, então nenhuma expressa isso e não se encaixam aqui.",
+    "answer_sentence_ja": "外国で暮らしてはじめて、自分の国のよさが分かった。",
+    "answer_sentence_pt": "Só depois de morar no exterior foi que entendi o valor do meu próprio país."
+  },
+  {
+    "id": "bonus_n3pt_011",
+    "grammar_point": "〜つつある",
+    "question_ja": "この町の人口は年々減り（　　）。",
+    "choices": ["つつある", "がちだ", "きりだ", "っぱなしだ"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜つつある expressa que uma mudança está ocorrendo justo agora. Aqui, つつある é a resposta correta, porque a população está diminuindo neste momento. がちだ expressa uma tendência, きりだ expressa ficar assim depois de fazer algo, e っぱなしだ expressa um estado deixado assim, então nenhuma expressa essa mudança em curso e não se encaixam aqui.",
+    "answer_sentence_ja": "この町の人口は年々減りつつある。",
+    "answer_sentence_pt": "A população desta cidade está diminuindo a cada ano."
+  },
+  {
+    "id": "bonus_n3pt_012",
+    "grammar_point": "〜わけにはいかない",
+    "question_ja": "みんなが働いているのに、私だけ休む（　　）。",
+    "choices": ["わけにはいかない", "わけではない", "わけがない", "ことはない"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜わけにはいかない expressa que, por razões sociais, não se pode fazer algo. Aqui, わけにはいかない é a resposta correta, porque não pode descansar sozinho enquanto todos trabalham. わけではない expressa uma negação parcial, わけがない expressa uma forte negação, e ことはない expressa que algo não é necessário, então nenhuma expressa essa impossibilidade social e não se encaixam aqui.",
+    "answer_sentence_ja": "みんなが働いているのに、私だけ休むわけにはいかない。",
+    "answer_sentence_pt": "Mesmo que todos estejam trabalhando, não posso descansar sozinho."
+  },
+  {
+    "id": "bonus_n3pt_013",
+    "grammar_point": "〜ことになっている",
+    "question_ja": "この会社では、スーツを着る（　　）。",
+    "choices": ["ことになっている", "ことにした", "ことはない", "ものだ"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ことになっている expressa que algo está estabelecido como regra. Aqui, ことになっている é a resposta correta, porque é uma regra da empresa usar terno. ことにした expressa uma decisão própria, ことはない expressa que algo não é necessário, e ものだ expressa uma verdade geral, então nenhuma expressa essa regra e não se encaixam aqui.",
+    "answer_sentence_ja": "この会社では、スーツを着ることになっている。",
+    "answer_sentence_pt": "Nesta empresa, está estabelecido que se deve usar terno."
+  },
+  {
+    "id": "bonus_n3pt_014",
+    "grammar_point": "〜ば〜ほど",
+    "question_ja": "話せば（　　）、友達になれる。",
+    "choices": ["話すほど", "話すのに", "話すことに", "話すくらい"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ば〜ほど expressa uma relação proporcional, 'quanto mais se faz ~, mais...'. Aqui, 話すほど é a resposta correta, porque quanto mais conversam, mais podem se tornar amigos. 話すのに expressa uso ou contraste, 話すことに é o prefácio de uma emoção, e 話すくらい expressa um grau aproximado, então nenhuma expressa essa proporção e não se encaixam aqui.",
+    "answer_sentence_ja": "話せば話すほど、友達になれる。",
+    "answer_sentence_pt": "Quanto mais vocês conversarem, mais poderão ficar amigos."
+  },
+  {
+    "id": "bonus_n3pt_015",
+    "grammar_point": "〜きる",
+    "question_ja": "1時間で、この本を読み（　　）。",
+    "choices": ["きった", "すぎた", "かけた", "だした"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜きる expressa que algo é feito completamente, até o fim. Aqui, きった é a resposta correta, porque terminou de ler o livro todo em uma hora. すぎた expressa excesso, かけた expressa que algo está no meio do caminho, e だした expressa o início de uma ação, então nenhuma expressa terminar completamente e não se encaixam aqui.",
+    "answer_sentence_ja": "1時間で、この本を読みきった。",
+    "answer_sentence_pt": "Terminei de ler este livro todo em uma hora."
+  },
+  {
+    "id": "bonus_n3pt_016",
+    "grammar_point": "〜がたい",
+    "question_ja": "彼の話は信じ（　　）。",
+    "choices": ["がたい", "やすい", "そうだ", "っぽい"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜がたい expressa que algo é difícil de aceitar em um sentido emocional. Aqui, がたい é a resposta correta, porque é difícil acreditar na história dele. やすい tem o significado contrário, そうだ pertence a outra estrutura (aparência ou ouvir dizer), e っぽい significa 'com tendência a', então nenhuma se encaixa aqui.",
+    "answer_sentence_ja": "彼の話は信じがたい。",
+    "answer_sentence_pt": "É difícil acreditar na história dele."
+  },
+  {
+    "id": "bonus_n3pt_017",
+    "grammar_point": "〜どころか",
+    "question_ja": "手伝ってくれる（　　）、じゃまをされた。",
+    "choices": ["どころか", "かわりに", "ばかりに", "あまり"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜どころか expressa um forte contraste, 'nem se fala disso, pelo contrário'. Aqui, どころか é a resposta correta, porque em vez de ajudar, acabou sendo um estorvo. かわりに expressa substituição, ばかりに expressa a causa de um resultado mau, e あまり expressa um grau alto, então nenhuma expressa esse forte contraste e não se encaixam aqui.",
+    "answer_sentence_ja": "手伝ってくれるどころか、じゃまをされた。",
+    "answer_sentence_pt": "Em vez de me ajudar, ele acabou sendo um estorvo."
+  },
+  {
+    "id": "bonus_n3pt_018",
+    "grammar_point": "〜からといって",
+    "question_ja": "日本に住んでいる（　　）、日本語が上手だとは限らない。",
+    "choices": ["からといって", "としたら", "としても", "にしては"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜からといって expressa que um motivo por si só não garante necessariamente algo. Aqui, からといって é a resposta correta, porque morar no Japão não garante necessariamente falar bem japonês. としたら expressa uma hipótese, としても expressa uma hipótese concessiva, e にしては expressa uma discrepância com o esperado, então nenhuma expressa isso e não se encaixam aqui.",
+    "answer_sentence_ja": "日本に住んでいるからといって、日本語が上手だとは限らない。",
+    "answer_sentence_pt": "Só porque mora no Japão, não significa necessariamente que fale bem japonês."
+  }
+]

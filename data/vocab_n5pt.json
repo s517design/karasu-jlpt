@@ -1,0 +1,482 @@
+[
+  {
+    "id": "vocab_n5_001",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "のどがかわいたので、水を【飲みました】。",
+    "choices": [
+      "のみました",
+      "のりました",
+      "よみました",
+      "たのみました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「飲む」se lê「のむ」. Não confundir com「乗る(のる)」ou「読む(よむ)」.",
+    "answer_sentence_ja": "のどがかわいたので、水を飲みました。",
+    "answer_sentence_pt": "Como estava com sede, bebi água."
+  },
+  {
+    "id": "vocab_n5_002",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "駅まで【車】でいきます。",
+    "choices": [
+      "くるま",
+      "でんしゃ",
+      "じどうしゃ",
+      "じてんしゃ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "A leitura kun de「車」é「くるま」.",
+    "answer_sentence_ja": "駅まで車でいきます。",
+    "answer_sentence_pt": "Vou até a estação de carro."
+  },
+  {
+    "id": "vocab_n5_003",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "これは【大きい】いえです。",
+    "choices": [
+      "おおきい",
+      "だいきい",
+      "おおいきい",
+      "たいきい"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「大きい」se lê「おおきい」.",
+    "answer_sentence_ja": "これは大きいいえです。",
+    "answer_sentence_pt": "Esta é uma casa grande."
+  },
+  {
+    "id": "vocab_n5_004",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "【白い】ねこがいます。",
+    "choices": [
+      "しろい",
+      "はくい",
+      "しらい",
+      "びゃくい"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「白い」se lê「しろい」. Não confundir com a leitura on「ハク」.",
+    "answer_sentence_ja": "白いねこがいます。",
+    "answer_sentence_pt": "Há um gato branco."
+  },
+  {
+    "id": "vocab_n5_005",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "この山はとても【高い】です。",
+    "choices": [
+      "たかい",
+      "こうい",
+      "たけい",
+      "たかかい"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「高い」se lê「たかい」.",
+    "answer_sentence_ja": "この山はとても高いです。",
+    "answer_sentence_pt": "Esta montanha é muito alta."
+  },
+  {
+    "id": "vocab_n5_006",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "これは【古い】本です。",
+    "choices": [
+      "ふるい",
+      "こい",
+      "ふうるい",
+      "こきゅうい"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「古い」se lê「ふるい」.",
+    "answer_sentence_ja": "これは古い本です。",
+    "answer_sentence_pt": "Este é um livro antigo."
+  },
+  {
+    "id": "vocab_n5_007",
+    "grammar_point": "ことばの意味",
+    "question_ja": "たばこを【すいます】。",
+    "choices": [
+      "fumar",
+      "beber",
+      "comer",
+      "cortar"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「すう」significa「fumar / inalar」.",
+    "answer_sentence_ja": "たばこをすいます。",
+    "answer_sentence_pt": "Fumo cigarro."
+  },
+  {
+    "id": "vocab_n5_008",
+    "grammar_point": "ことばの意味",
+    "question_ja": "車をここに【とめます】。",
+    "choices": [
+      "estacionar",
+      "conduzir",
+      "lavar",
+      "comprar"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「とめる」significa「parar / estacionar」.",
+    "answer_sentence_ja": "車をここにとめます。",
+    "answer_sentence_pt": "Estaciono o carro aqui."
+  },
+  {
+    "id": "vocab_n5_009",
+    "grammar_point": "ことばの意味",
+    "question_ja": "今日は【いそがしい】です。",
+    "choices": [
+      "ocupado",
+      "livre",
+      "triste",
+      "feliz"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「いそがしい」significa「ocupado」.",
+    "answer_sentence_ja": "今日はいそがしいです。",
+    "answer_sentence_pt": "Hoje estou ocupado."
+  },
+  {
+    "id": "vocab_n5_010",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このへやは【しずか】です。",
+    "choices": [
+      "tranquilo",
+      "ruidoso",
+      "sujo",
+      "limpo"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「しずかな」significa「tranquilo / silencioso」.",
+    "answer_sentence_ja": "このへやはしずかです。",
+    "answer_sentence_pt": "Este quarto é tranquilo."
+  },
+  {
+    "id": "vocab_n5_011",
+    "grammar_point": "ことばの意味",
+    "question_ja": "そこは【あぶない】ですよ。",
+    "choices": [
+      "perigoso",
+      "seguro",
+      "confortável",
+      "entediante"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「あぶない」significa「perigoso」.",
+    "answer_sentence_ja": "そこはあぶないですよ。",
+    "answer_sentence_pt": "Aquilo é perigoso, sabia?"
+  },
+  {
+    "id": "vocab_n5_012",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このみせは【べんり】です。",
+    "choices": [
+      "conveniente",
+      "incômodo",
+      "caro",
+      "barato"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「べんりな」significa「conveniente / prático」.",
+    "answer_sentence_ja": "このみせはべんりです。",
+    "answer_sentence_pt": "Esta loja é conveniente."
+  },
+  {
+    "id": "vocab_n5_013",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "あさごはんを【食べます】。",
+    "choices": [
+      "たべます",
+      "たてます",
+      "たへます",
+      "たいべます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「食べる」se lê「たべる」.",
+    "answer_sentence_ja": "あさごはんを食べます。",
+    "answer_sentence_pt": "Tomo o café da manhã."
+  },
+  {
+    "id": "vocab_n5_014",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "ともだちに【会います】。",
+    "choices": [
+      "あいます",
+      "かいます",
+      "あります",
+      "あわます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「会う」se lê「あう」. Não confundir com「買う(かう)」.",
+    "answer_sentence_ja": "ともだちに会います。",
+    "answer_sentence_pt": "Vou me encontrar com meu amigo."
+  },
+  {
+    "id": "vocab_n5_015",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "名前を【言って】ください。",
+    "choices": [
+      "いって",
+      "ゆって",
+      "こって",
+      "げんって"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「言う」se lê「いう」.",
+    "answer_sentence_ja": "名前を言ってください。",
+    "answer_sentence_pt": "Por favor, diga seu nome."
+  },
+  {
+    "id": "vocab_n5_016",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "学校に【行きます】。",
+    "choices": [
+      "いきます",
+      "おこないます",
+      "こうきます",
+      "ぎょうきます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「行く」se lê「いく」. O mesmo kanji em「行う(おこなう)」tem outro significado.",
+    "answer_sentence_ja": "学校に行きます。",
+    "answer_sentence_pt": "Vou para a escola."
+  },
+  {
+    "id": "vocab_n5_017",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "本を【買います】。",
+    "choices": [
+      "かいます",
+      "うります",
+      "かります",
+      "かえます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「買う」se lê「かう」(comprar).",
+    "answer_sentence_ja": "本を買います。",
+    "answer_sentence_pt": "Compro um livro."
+  },
+  {
+    "id": "vocab_n5_018",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "てがみを【書きます】。",
+    "choices": [
+      "かきます",
+      "よみます",
+      "かえます",
+      "かします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「書く」se lê「かく」(escrever).",
+    "answer_sentence_ja": "てがみを書きます。",
+    "answer_sentence_pt": "Escrevo uma carta."
+  },
+  {
+    "id": "vocab_n5_019",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "おんがくを【聞きます】。",
+    "choices": [
+      "ききます",
+      "きこえます",
+      "きえます",
+      "きかます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「聞く」se lê「きく」(escutar).",
+    "answer_sentence_ja": "おんがくを聞きます。",
+    "answer_sentence_pt": "Escuto música."
+  },
+  {
+    "id": "vocab_n5_020",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "いえを【出ます】。",
+    "choices": [
+      "でます",
+      "だします",
+      "ではます",
+      "しゅつます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「出る」se lê「でる」(sair).",
+    "answer_sentence_ja": "いえを出ます。",
+    "answer_sentence_pt": "Saio de casa."
+  },
+  {
+    "id": "vocab_n5_021",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "今日、会社を【休みます】。",
+    "choices": [
+      "やすみます",
+      "やすいます",
+      "きゅうみます",
+      "はやみます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「休む」se lê「やすむ」(descansar/faltar).",
+    "answer_sentence_ja": "今日、会社を休みます。",
+    "answer_sentence_pt": "Hoje vou faltar ao trabalho."
+  },
+  {
+    "id": "vocab_n5_022",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このへやは【あかるい】です。",
+    "choices": [
+      "luminoso",
+      "escuro",
+      "pequeno",
+      "grande"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「あかるい」significa「luminoso / claro」.",
+    "answer_sentence_ja": "このへやはあかるいです。",
+    "answer_sentence_pt": "Este quarto é luminoso."
+  },
+  {
+    "id": "vocab_n5_023",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このりょうりは【おいしい】です。",
+    "choices": [
+      "saboroso",
+      "feio",
+      "caro",
+      "barato"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「おいしい」significa「saboroso / gostoso」.",
+    "answer_sentence_ja": "このりょうりはおいしいです。",
+    "answer_sentence_pt": "Esta comida é saborosa."
+  },
+  {
+    "id": "vocab_n5_024",
+    "grammar_point": "ことばの意味",
+    "question_ja": "てが【きたない】です。",
+    "choices": [
+      "sujo",
+      "limpo",
+      "molhado",
+      "seco"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「きたない」significa「sujo」.",
+    "answer_sentence_ja": "てがきたないです。",
+    "answer_sentence_pt": "Estou com as mãos sujas."
+  },
+  {
+    "id": "vocab_n5_025",
+    "grammar_point": "ことばの意味",
+    "question_ja": "今日は【たのしかった】です。",
+    "choices": [
+      "divertido",
+      "entediante",
+      "triste",
+      "difícil"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「たのしい」significa「divertido」.",
+    "answer_sentence_ja": "今日はたのしかったです。",
+    "answer_sentence_pt": "Hoje foi divertido."
+  },
+  {
+    "id": "vocab_n5_026",
+    "grammar_point": "ことばの意味",
+    "question_ja": "えきは【ちかい】です。",
+    "choices": [
+      "perto",
+      "longe",
+      "grande",
+      "pequeno"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「ちかい」significa「perto」.",
+    "answer_sentence_ja": "えきはちかいです。",
+    "answer_sentence_pt": "A estação é perto."
+  },
+  {
+    "id": "vocab_n5_027",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かのじょは【わかい】です。",
+    "choices": [
+      "jovem",
+      "velho",
+      "alto",
+      "baixo"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「わかい」significa「jovem」.",
+    "answer_sentence_ja": "かのじょはわかいです。",
+    "answer_sentence_pt": "Ela é jovem."
+  },
+  {
+    "id": "vocab_n5_028",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かれはうたが【じょうず】です。",
+    "choices": [
+      "habilidoso",
+      "ruim",
+      "famoso",
+      "estranho"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「じょうずな」significa「habilidoso / bom em algo」.",
+    "answer_sentence_ja": "かれはうたがじょうずです。",
+    "answer_sentence_pt": "Ele canta bem."
+  },
+  {
+    "id": "vocab_n5_029",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このまちは【にぎやか】です。",
+    "choices": [
+      "animado",
+      "tranquilo",
+      "perigoso",
+      "sujo"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「にぎやかな」significa「animado / movimentado」.",
+    "answer_sentence_ja": "このまちはにぎやかです。",
+    "answer_sentence_pt": "Esta cidade é animada."
+  },
+  {
+    "id": "vocab_n5_030",
+    "grammar_point": "ことばの意味",
+    "question_ja": "パスポートが【ひつよう】です。",
+    "choices": [
+      "necessário",
+      "desnecessário",
+      "caro",
+      "barato"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "「ひつような」significa「necessário」.",
+    "answer_sentence_ja": "パスポートがひつようです。",
+    "answer_sentence_pt": "O passaporte é necessário."
+  }
+]

@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Karasu — Pratique o JLPT em português</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#14181c" />
+<meta name="description" content="Pratique gratuitamente para o JLPT N5, N4, N3 e N2 em português, com explicações bilíngues japonês-português, e conheça os livros de gramática de BABEROU." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" />
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" /></noscript>
+<link rel="stylesheet" href="/css/style.css" />
+<link rel="canonical" href="https://karasu.page/pt/" />
+<link rel="alternate" hreflang="es" href="https://karasu.page/" />
+<link rel="alternate" hreflang="pt" href="https://karasu.page/pt/" />
+<link rel="alternate" hreflang="en" href="https://karasu.page/en/" />
+<link rel="alternate" hreflang="x-default" href="https://karasu.page/" />
+
+<!-- SNSでシェアされた時のプレビュー（OGP）。 -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:title" content="Karasu — Pratique gramática do JLPT gratuitamente" />
+<meta property="og:description" content="Questões de prática do JLPT N5, N4, N3 e N2 em português, com explicações bilíngues japonês-português." />
+<meta property="og:image" content="https://karasu.page/assets/og-image.jpg" />
+<meta property="og:url" content="https://karasu.page/pt/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Karasu — Pratique gramática do JLPT gratuitamente" />
+<meta name="twitter:description" content="Questões de prática do JLPT N5, N4, N3 e N2 em português, com explicações bilíngues japonês-português." />
+<meta name="twitter:image" content="https://karasu.page/assets/og-image.jpg" />
+
+<!-- 構造化データ（JSON-LD） -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Karasu",
+  "url": "https://karasu.page/pt/",
+  "description": "Pratique gratuitamente para o JLPT N5, N4, N3 e N2 em português, com explicações bilíngues japonês-português."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O que é o JLPT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O JLPT (Japanese-Language Proficiency Test) é o exame oficial de nível de japonês, organizado pela Japan Foundation e pela JEES. É dividido em cinco níveis, do N5 (básico) ao N1 (avançado), e na maioria dos países é realizado duas vezes por ano, em julho e dezembro."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<noscript>
+  <div style="background: var(--color-accent-soft); color: var(--color-ink); text-align: center; padding: 14px 20px;">
+    Este site precisa do JavaScript ativado para mostrar corretamente os títulos dos livros, os links para a Amazon e as questões de prática.
+  </div>
+</noscript>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/pt/">
+      <picture>
+        <source srcset="/assets/logo-display.webp" type="image/webp" />
+        <img src="/assets/logo-display.png" alt="" class="brand-logo" width="616" height="420" />
+      </picture>
+      Karasu
+    </a>
+    <nav class="site-nav">
+      <a href="#niveis">Praticar</a>
+      <a href="#livros">Livros</a>
+      <a href="#baberou">Sobre a Karasu</a>
+      <a class="lang-switch" href="/" hreflang="es" lang="es">🌐 Español</a>
+      <a class="lang-switch" href="/en/" hreflang="en" lang="en">🌐 English</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>Pratique gramática do JLPT, de graça e em português</h1>
+      <p class="lead">
+        Questões de prática no estilo da prova real, com explicações
+        bilíngues japonês-português para cada resposta. Escolha seu nível
+        e comece agora mesmo, sem&nbsp;cadastro.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#niveis">Escolher meu nível</a>
+        <a class="btn btn-outline" href="#livros">Ver os livros</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <picture>
+        <source srcset="/assets/logo-display.webp" type="image/webp" />
+        <img src="/assets/logo-display.png" alt="Karasu" class="hero-logo" width="616" height="420" />
+      </picture>
+    </div>
+  </div>
+</section>
+
+<section id="jlpt-info" style="padding-block: 32px 40px;">
+  <div class="wrap" style="max-width: 680px;">
+    <h2 class="section-title" style="font-size: 1.3rem;">O que é o JLPT?</h2>
+    <p class="section-sub" style="margin-bottom: 0;">
+      O JLPT (Japanese-Language Proficiency Test) é o exame oficial de
+      nível de japonês, organizado pela Japan Foundation e pela JEES. É
+      dividido em cinco níveis, do N5 (básico) ao N1 (avançado), e na
+      maioria dos países é realizado duas vezes por ano, em julho
+      e&nbsp;dezembro.
+    </p>
+  </div>
+</section>
+
+<section id="niveis">
+  <div class="wrap">
+    <h2 class="section-title">Em qual nível você está?</h2>
+    <p class="section-sub">
+      Cada nível tem um mini-teste de gramática com correção imediata e
+      explicação em japonês e português.
+      <br /><br />
+      Não tem certeza de qual escolher?
+      <a href="/pt/quiz?placement=1">Faça este diagnóstico rápido de 8 perguntas →</a>
+    </p>
+    <div class="level-grid">
+      <div class="level-card">
+        <span class="level-tag">N5</span>
+        <p>O básico: verbos, adjetivos e frases simples.</p>
+        <p class="level-best" data-level-best="n5pt" hidden></p>
+        <a class="btn btn-primary btn-block" href="/pt/quiz?level=n5pt" aria-label="Começar o nível N5 de gramática">Começar</a>
+      </div>
+      <div class="level-card">
+        <span class="level-tag">N4</span>
+        <p>Conectivos e formas um pouco mais elaboradas.</p>
+        <p class="level-best" data-level-best="n4pt" hidden></p>
+        <a class="btn btn-primary btn-block" href="/pt/quiz?level=n4pt" aria-label="Começar o nível N4 de gramática">Começar</a>
+      </div>
+      <div class="level-card">
+        <span class="level-tag">N3</span>
+        <p>Gramática intermediária, a mais usada no dia a dia.</p>
+        <p class="level-best" data-level-best="n3pt" hidden></p>
+        <a class="btn btn-primary btn-block" href="/pt/quiz?level=n3pt" aria-label="Começar o nível N3 de gramática">Começar</a>
+      </div>
+      <div class="level-card">
+        <span class="level-tag">N2</span>
+        <p>Gramática avançada, a base para ler e trabalhar em japonês.</p>
+        <p class="level-best" data-level-best="n2pt" hidden></p>
+        <a class="btn btn-primary btn-block" href="/pt/quiz?level=n2pt" aria-label="Começar o nível N2 de gramática">Começar</a>
+      </div>
+    </div>
+
+    <h3 style="margin-top: 56px; font-size: 1.1rem;">Vocabulário e Kanji</h3>
+    <p class="section-sub" style="margin-bottom: 1.6em;">
+      Pratique o significado e a leitura de palavras e kanjis de cada
+      nível, com&nbsp;explicação em japonês e português.
+    </p>
+    <div class="level-grid">
+      <div class="level-card">
+        <span class="level-tag">N5</span>
+        <p>Palavras e kanjis básicos do dia a dia.</p>
+        <p class="level-best" data-level-best="n5pt-vocab" hidden></p>
+        <a class="btn btn-outline btn-block" href="/pt/quiz?level=n5pt&type=vocab" aria-label="Começar o nível N5 de vocabulário e kanji">Começar</a>
+      </div>
+      <div class="level-card">
+        <span class="level-tag">N4</span>
+        <p>Verbos e adjetivos um pouco mais variados.</p>
+        <p class="level-best" data-level-best="n4pt-vocab" hidden></p>
+        <a class="btn btn-outline btn-block" href="/pt/quiz?level=n4pt&type=vocab" aria-label="Começar o nível N4 de vocabulário e kanji">Começar</a>
+      </div>
+      <div class="level-card">
+        <span class="level-tag">N3</span>
+        <p>Vocabulário intermediário, mais próximo do uso cotidiano real.</p>
+        <p class="level-best" data-level-best="n3pt-vocab" hidden></p>
+        <a class="btn btn-outline btn-block" href="/pt/quiz?level=n3pt&type=vocab" aria-label="Começar o nível N3 de vocabulário e kanji">Começar</a>
+      </div>
+      <div class="level-card">
+        <span class="level-tag">N2</span>
+        <p>Vocabulário mais abstrato, típico de notícias e artigos.</p>
+        <p class="level-best" data-level-best="n2pt-vocab" hidden></p>
+        <a class="btn btn-outline btn-block" href="/pt/quiz?level=n2pt&type=vocab" aria-label="Começar o nível N2 de vocabulário e kanji">Começar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="livros" style="background: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+  <div class="wrap">
+    <h2 class="section-title">Os livros de BABEROU</h2>
+    <p class="section-sub">
+      A série <strong>Gramática e Prática JLPT</strong> cobre do nível
+      N5 ao N2: cada volume explica a gramática do nível a fundo, em
+      linguagem formal e informal, com 3 simulados completos incluídos.
+    </p>
+
+    <div class="book-category">
+      <span class="book-category-eyebrow"><span lang="ja">文法</span> — Bunpō</span>
+      <h3 class="book-category-title">Gramática e Prática JLPT</h3>
+      <p class="book-category-sub">
+        Para aprender gramática do zero, nível a nível, com explicações
+        claras e exemplos reais.
+      </p>
+      <div class="book-grid">
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/n5pt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/n5pt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">JLPT N5</span>
+          <h3 data-book-title="n5pt"></h3>
+          <p>Explicações, simulados e vocabulário para o nível inicial.</p>
+          <a class="btn btn-accent" data-book="n5pt" href="#">Ver na Amazon</a>
+        </article>
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/n4pt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/n4pt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">JLPT N4</span>
+          <h3 data-book-title="n4pt"></h3>
+          <p>Explicações, simulados e vocabulário para o segundo nível.</p>
+          <a class="btn btn-accent" data-book="n4pt" href="#">Ver na Amazon</a>
+        </article>
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/n3pt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/n3pt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">JLPT N3</span>
+          <h3 data-book-title="n3pt"></h3>
+          <p>Explicações, simulados e vocabulário para o nível intermediário.</p>
+          <a class="btn btn-accent" data-book="n3pt" href="#">Ver na Amazon</a>
+        </article>
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/n2pt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/n2pt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">JLPT N2</span>
+          <h3 data-book-title="n2pt"></h3>
+          <p>Explicações, simulados e vocabulário para o nível avançado.</p>
+          <a class="btn btn-accent" data-book="n2pt" href="#">Ver na Amazon</a>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="book-category">
+      <span class="book-category-eyebrow"><span lang="ja">基礎</span> — Kiso</span>
+      <h3 class="book-category-title">Curso de Japonês Real</h3>
+      <p class="book-category-sub">
+        Para aprender gramática do zero, com japonês real, não&nbsp;apenas
+        para a prova.
+      </p>
+      <div class="book-grid">
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/curso1pt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/curso1pt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">N5 · N4</span>
+          <h3 data-book-title="curso1pt"></h3>
+          <p>Japonês como é&nbsp;falado de&nbsp;verdade, para os primeiros níveis.</p>
+          <a class="btn btn-accent" data-book="curso1pt" href="#">Ver na Amazon</a>
+        </article>
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/curso2pt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/curso2pt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">N5 · N4</span>
+          <h3 data-book-title="curso2pt"></h3>
+          <p>A continuação do japonês real, com mais situações do dia a dia.</p>
+          <a class="btn btn-accent" data-book="curso2pt" href="#">Ver na Amazon</a>
+        </article>
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/curso3pt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/curso3pt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">N4 · N3</span>
+          <h3 data-book-title="curso3pt"></h3>
+          <p><span lang="ja">敬語, 尊敬語, 謙譲語, 丁寧語</span> — a linguagem formal explicada com calma.</p>
+          <a class="btn btn-accent" data-book="curso3pt" href="#">Ver na Amazon</a>
+        </article>
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/ejercicios_n3pt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/ejercicios_n3pt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">JLPT N3</span>
+          <h3 data-book-title="ejercicios_n3pt"></h3>
+          <p>Gramática e compreensão de leitura, prática extra no estilo da prova.</p>
+          <a class="btn btn-accent" data-book="ejercicios_n3pt" href="#">Ver na Amazon</a>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="book-category">
+      <span class="book-category-eyebrow"><span lang="ja">教養</span> — Kyōyō</span>
+      <h3 class="book-category-title">Outros livros</h3>
+      <p class="book-category-sub">
+        Cultura, leitura e viagens para o seu aprendizado de japonês.
+      </p>
+      <div class="book-grid">
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/cuentospt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/cuentospt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">N4 · N3</span>
+          <h3 data-book-title="cuentospt"></h3>
+          <p>Relato original em japonês para praticar leitura com uma história.</p>
+          <a class="btn btn-accent" data-book="cuentospt" href="#">Ver na Amazon</a>
+        </article>
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/culinariapt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/culinariapt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">Cultura</span>
+          <h3 data-book-title="culinariapt"></h3>
+          <p>Pratos tradicionais de cada província, além&nbsp;das modas passageiras.</p>
+          <a class="btn btn-accent" data-book="culinariapt" href="#">Ver na Amazon</a>
+        </article>
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/viaja1pt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/viaja1pt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">Viagens</span>
+          <h3 data-book-title="viaja1pt"></h3>
+          <p>Tudo o que você precisa saber para se divertir na sua viagem.</p>
+          <a class="btn btn-accent" data-book="viaja1pt" href="#">Ver na Amazon</a>
+        </article>
+
+        <article class="book-card">
+          <picture>
+
+            <source srcset="/assets/covers/viaja2pt.webp" type="image/webp" />
+
+            <img class="book-cover" loading="lazy" src="/assets/covers/viaja2pt.jpg" alt="" />
+
+          </picture>
+          <span class="book-level">Viagens</span>
+          <h3 data-book-title="viaja2pt"></h3>
+          <p>A segunda parte do guia de viagem para o Japão.</p>
+          <a class="btn btn-accent" data-book="viaja2pt" href="#">Ver na Amazon</a>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="baberou" style="background: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+  <div class="wrap" style="max-width: 680px;">
+    <picture>
+      <source srcset="/assets/logo-display.webp" type="image/webp" />
+      <img src="/assets/logo-display.png" alt="" width="616" height="420" style="height: 56px; width: auto; margin-bottom: 18px;" />
+    </picture>
+    <h2 class="section-title">Sobre a Karasu</h2>
+    <p>
+      O nome vem do yatagarasu (<span lang="ja">八咫烏</span>), o corvo de
+      três patas da mitologia japonesa que guiou o primeiro imperador em
+      seu caminho. Esse corvo não percorria o caminho por ele — apenas o
+      acompanhava, passo a passo, até onde ele precisava chegar. A Karasu
+      nasce com a mesma ideia: um projeto que não memoriza a prova por
+      você, mas te acompanha nível a nível, desde os primeiros passos
+      (N5) até um nível avançado (N2), com explicações claras e exemplos
+      baseados em situações reais.
+    </p>
+    <p>
+      Os livros desta primeira etapa da Karasu são publicados sob o nome
+      BABEROU, e vão desde a gramática do JLPT até a cultura e viagens
+      pelo&nbsp;Japão.
+    </p>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap" style="max-width: 680px;">
+    <h2 class="section-title">Sobre este site</h2>
+    <p>
+      Este site oferece questões de prática originais, escritas para
+      familiarizar você com o formato e o estilo da prova do JLPT. Não
+      são questões reais da&nbsp;prova, e este site não é afiliado nem
+      endossado pela Japan Foundation nem pela Japan Educational Exchanges
+      and Services (JEES), organizações responsáveis pelo JLPT oficial.
+    </p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© <span id="year"></span> Karasu · <a href="mailto:info@karasu.page">info@karasu.page</a></p>
+    <p>
+      "JLPT" é uma marca da Japan Foundation e da JEES. Este site é
+      independente e não é afiliado a essas organizações.
+    </p>
+    <p>
+      Como Afiliado da Amazon, recebo uma renda proveniente de compras
+      qualificadas.
+    </p>
+  </div>
+</footer>
+
+<script src="/js/amazon-links.js"></script>
+<script src="/js/progress.js"></script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "62372531ec18437da19a956475157b62"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

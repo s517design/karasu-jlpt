@@ -1,0 +1,10 @@
+# Cloudflare Workers Static Assets が website/ 以下を丸ごとスキャンして
+# 配信対象にするため、Gitやエディタの管理ファイルなど公開してはいけない
+# ものを明示的に除外する（.gitignoreとは別に、こちらも必要）。
+.git
+.gitignore
+.assetsignore
+.DS_Store
+.wrangler
+README.md
+wrangler.jsonc

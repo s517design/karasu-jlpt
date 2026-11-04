@@ -1,0 +1,200 @@
+[
+  {
+    "id": "bonus_n5fr_001",
+    "grammar_point": "〜ことができる",
+    "question_ja": "わたしはギターを少し（　　）ことができます。",
+    "choices": ["弾きます", "弾いた", "弾いて", "弾く"],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_fr": "「ことができます」(pouvoir faire quelque chose) se place après la forme dictionnaire du verbe (弾く), pas après la forme -masu.",
+    "answer_sentence_ja": "わたしはギターを少し弾くことができます。",
+    "answer_sentence_fr": "Je sais jouer un peu de guitare."
+  },
+  {
+    "id": "bonus_n5fr_002",
+    "grammar_point": "〜とおもう",
+    "question_ja": "この映画はとても（　　）とおもいます。",
+    "choices": ["おもしろいです", "おもしろくて", "おもしろい", "おもしろかった"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_fr": "Avant とおもいます (je pense que), on utilise la forme simple de l'adjectif (おもしろい), pas la forme polie.",
+    "answer_sentence_ja": "この映画はとてもおもしろいとおもいます。",
+    "answer_sentence_fr": "Je pense que ce film est très intéressant."
+  },
+  {
+    "id": "bonus_n5fr_003",
+    "grammar_point": "〜ので",
+    "question_ja": "電車がおくれている（　　）、会議にちこくします。",
+    "choices": ["のに", "ので", "けど", "でも"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "ので exprime une raison de façon plus douce et objective que から.",
+    "answer_sentence_ja": "電車がおくれているので、会議にちこくします。",
+    "answer_sentence_fr": "Comme le train est en retard, je vais arriver en retard à la réunion."
+  },
+  {
+    "id": "bonus_n5fr_004",
+    "grammar_point": "〜のに",
+    "question_ja": "まどをしめた（　　）、まだへやがさむいです。",
+    "choices": ["と", "のに", "ので", "から"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "のに exprime un résultat inattendu ou contraire à ce qu'on attendait : la fenêtre a été fermée, mais la pièce est encore froide.",
+    "answer_sentence_ja": "まどをしめたのに、まだへやがさむいです。",
+    "answer_sentence_fr": "Même si j'ai fermé la fenêtre, la pièce est encore froide."
+  },
+  {
+    "id": "bonus_n5fr_005",
+    "grammar_point": "〜すぎる",
+    "question_ja": "きのうのパーティーで（　　）すぎて、今日はつかれています。",
+    "choices": ["食べた", "食べて", "食べ", "食べる"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_fr": "〜すぎる se connecte au radical de la forme -masu du verbe (食べ), pas à la forme dictionnaire ni à la forme -ta.",
+    "answer_sentence_ja": "きのうのパーティーで食べすぎて、今日はつかれています。",
+    "answer_sentence_fr": "J'ai trop mangé à la fête d'hier, alors aujourd'hui je suis fatigué."
+  },
+  {
+    "id": "bonus_n5fr_006",
+    "grammar_point": "〜かた",
+    "question_ja": "すみません、この漢字の（　　）がわかりません。",
+    "choices": ["読みかた", "読むかた", "読んでかた", "読んだかた"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜かた (la façon de faire quelque chose) se connecte au radical de la forme -masu du verbe (読み), formant un nom.",
+    "answer_sentence_ja": "すみません、この漢字の読みかたがわかりません。",
+    "answer_sentence_fr": "Excusez-moi, je ne sais pas comment se lit ce kanji."
+  },
+  {
+    "id": "bonus_n5fr_007",
+    "grammar_point": "〜くなる",
+    "question_ja": "夏になると、（　　）なります。",
+    "choices": ["あつかった", "あつい", "あつくて", "あつく"],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_fr": "Avant なります (devenir), un adjectif en -i change à la forme 〜く (あつく).",
+    "answer_sentence_ja": "夏になると、あつくなります。",
+    "answer_sentence_fr": "Quand l'été arrive, il fait chaud."
+  },
+  {
+    "id": "bonus_n5fr_008",
+    "grammar_point": "〜つもり",
+    "question_ja": "来年、大学を（　　）つもりです。",
+    "choices": ["やめて", "やめる", "やめた", "やめます"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "〜つもりです (avoir l'intention de) se place après la forme dictionnaire du verbe (やめる).",
+    "answer_sentence_ja": "来年、大学をやめるつもりです。",
+    "answer_sentence_fr": "L'année prochaine, j'ai l'intention de quitter l'université."
+  },
+  {
+    "id": "bonus_n5fr_009",
+    "grammar_point": "〜たことがある",
+    "question_ja": "わたしはいちど、らくだに（　　）ことがあります。",
+    "choices": ["のります", "のる", "のった", "のって"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_fr": "〜たことがあります (avoir déjà fait quelque chose) se connecte à la forme -ta du verbe (のった).",
+    "answer_sentence_ja": "わたしはいちど、らくだにのったことがあります。",
+    "answer_sentence_fr": "Je suis déjà monté sur un chameau une fois."
+  },
+  {
+    "id": "bonus_n5fr_010",
+    "grammar_point": "〜てみる",
+    "question_ja": "この新しいレストランに（　　）みたいです。",
+    "choices": ["行く", "行って", "行きます", "行った"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "〜てみる (essayer de faire, faire pour voir) se connecte à la forme -te du verbe (行って).",
+    "answer_sentence_ja": "この新しいレストランに行ってみたいです。",
+    "answer_sentence_fr": "J'ai envie d'essayer d'aller à ce nouveau restaurant."
+  },
+  {
+    "id": "bonus_n5fr_011",
+    "grammar_point": "〜ておく",
+    "question_ja": "お客さんが来る前に、へやを（　　）おきます。",
+    "choices": ["そうじします", "そうじした", "そうじして", "そうじする"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_fr": "〜ておく (faire quelque chose à l'avance, laisser prêt) se connecte à la forme -te du verbe (そうじして).",
+    "answer_sentence_ja": "お客さんが来る前に、へやをそうじしておきます。",
+    "answer_sentence_fr": "Je vais nettoyer la pièce à l'avance, avant que les invités arrivent."
+  },
+  {
+    "id": "bonus_n5fr_012",
+    "grammar_point": "〜てしまう",
+    "question_ja": "たいせつなかびんを（　　）しまいました。",
+    "choices": ["わった", "わります", "わって", "わる"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_fr": "〜てしまう (finir par faire quelque chose, souvent avec regret) se connecte à la forme -te du verbe (わって).",
+    "answer_sentence_ja": "たいせつなかびんをわってしまいました。",
+    "answer_sentence_fr": "J'ai fini par casser un vase précieux."
+  },
+  {
+    "id": "bonus_n5fr_013",
+    "grammar_point": "〜やすい",
+    "question_ja": "このアプリはボタンが大きくて、とても（　　）です。",
+    "choices": ["使ったやすい", "使いやすい", "使うやすい", "使ってやすい"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "〜やすい (facile à faire) se connecte au radical de la forme -masu du verbe (使い).",
+    "answer_sentence_ja": "このアプリはボタンが大きくて、とても使いやすいです。",
+    "answer_sentence_fr": "Cette application a de grands boutons, et elle est très facile à utiliser."
+  },
+  {
+    "id": "bonus_n5fr_014",
+    "grammar_point": "〜という",
+    "question_ja": "「さくら」（　　）花をしっていますか。",
+    "choices": ["とも", "との", "とは", "という"],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_fr": "〜という (appelé, qui s'appelle) présente le nom de quelque chose avant le nom qui le décrit.",
+    "answer_sentence_ja": "「さくら」という花をしっていますか。",
+    "answer_sentence_fr": "Connais-tu une fleur qui s'appelle « sakura » ?"
+  },
+  {
+    "id": "bonus_n5fr_015",
+    "grammar_point": "〜かもしれない",
+    "question_ja": "あしたは、ゆきが（　　）かもしれません。",
+    "choices": ["ふる", "ふります", "ふって", "ふった"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜かもしれない (il se peut que) se connecte à la forme simple du verbe (ふる), pas à la forme -masu.",
+    "answer_sentence_ja": "あしたは、ゆきがふるかもしれません。",
+    "answer_sentence_fr": "Il se peut qu'il neige demain."
+  },
+  {
+    "id": "bonus_n5fr_016",
+    "grammar_point": "あげる・くれる・もらう",
+    "question_ja": "父はわたしに時計を（　　）。",
+    "choices": ["あげました", "くれました", "もらいました", "くれます"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "くれました (donner, vers moi) s'utilise quand une autre personne donne quelque chose au locuteur ; あげました serait utilisé si le locuteur donnait quelque chose à quelqu'un d'autre.",
+    "answer_sentence_ja": "父はわたしに時計をくれました。",
+    "answer_sentence_fr": "Mon père m'a donné une montre."
+  },
+  {
+    "id": "bonus_n5fr_017",
+    "grammar_point": "〜ほうがいい",
+    "question_ja": "熱がある時は、はやく（　　）ほうがいいです。",
+    "choices": ["ねた", "ねる", "ねます", "ねて"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜ほうがいい (il est préférable de) se connecte à la forme -ta du verbe (ねた) en donnant un conseil.",
+    "answer_sentence_ja": "熱がある時は、はやくねたほうがいいです。",
+    "answer_sentence_fr": "Quand on a de la fièvre, il est préférable de se coucher tôt."
+  },
+  {
+    "id": "bonus_n5fr_018",
+    "grammar_point": "〜とき",
+    "question_ja": "日本に（　　）とき、おみやげをたくさん買いました。",
+    "choices": ["行く", "行きます", "行った", "行って"],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_fr": "Comme l'achat des souvenirs a eu lieu après être arrivé au Japon (l'action est déjà accomplie au moment de とき), on utilise la forme -ta 行った, pas la forme dictionnaire 行く.",
+    "answer_sentence_ja": "日本に行ったとき、おみやげをたくさん買いました。",
+    "answer_sentence_fr": "Quand je suis allé au Japon, j'ai acheté beaucoup de souvenirs."
+  }
+]

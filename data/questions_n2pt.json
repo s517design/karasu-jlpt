@@ -1,0 +1,482 @@
+[
+  {
+    "id": "orig_n2_001",
+    "grammar_point": "〜あげく（に）",
+    "question_ja": "何時間も悩んだ（　　）、結局元の案に戻した。",
+    "choices": [
+      "あげく",
+      "末に",
+      "ところ",
+      "ばかりに"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜あげく mostra que, depois de muito tempo, chega-se a um resultado não muito positivo. 末に é mais neutro.",
+    "answer_sentence_ja": "何時間も悩んだあげく、結局元の案に戻した。",
+    "answer_sentence_pt": "Depois de ficar horas pensando, acabei voltando ao plano original."
+  },
+  {
+    "id": "orig_n2_002",
+    "grammar_point": "〜ずにはいられない",
+    "question_ja": "この話を聞くと、いつもわらわ（　　）。",
+    "choices": [
+      "ずにはいられない",
+      "ないこともない",
+      "ないわけではない",
+      "ずにすまない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ずにはいられない expressa um impulso que não se pode conter.",
+    "answer_sentence_ja": "この話を聞くと、いつもわらわずにはいられない。",
+    "answer_sentence_pt": "Toda vez que ouço essa história, não consigo deixar de rir."
+  },
+  {
+    "id": "orig_n2_003",
+    "grammar_point": "〜あっての",
+    "question_ja": "お客様（　　）この店だということを忘れてはいけない。",
+    "choices": [
+      "あっての",
+      "のもとで",
+      "のための",
+      "といった"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜あっての significa 'que existe graças a', mostrando que A é indispensável para B.",
+    "answer_sentence_ja": "お客様あってのこの店だということを忘れてはいけない。",
+    "answer_sentence_pt": "Não se deve esquecer que esta loja existe graças aos clientes."
+  },
+  {
+    "id": "orig_n2_004",
+    "grammar_point": "〜まじき",
+    "question_ja": "それは医者として許す（　　）ことだ。",
+    "choices": [
+      "まじき",
+      "べからざる",
+      "かねない",
+      "がたい"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜まじき (forma de dicionário+まじき) diz que algo não deveria ser feito, dado um papel ou posição.",
+    "answer_sentence_ja": "それは医者として許すまじきことだ。",
+    "answer_sentence_pt": "Isso é algo imperdoável para um médico."
+  },
+  {
+    "id": "orig_n2_005",
+    "grammar_point": "〜ざるを得ない",
+    "question_ja": "会社の指示なので、そう（　　）。",
+    "choices": [
+      "せざるを得ない",
+      "しないでもない",
+      "せずにはおかない",
+      "しないとも限らない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ざるを得ない diz que, embora não se queira, não há outra opção.",
+    "answer_sentence_ja": "会社の指示なので、そうせざるを得ない。",
+    "answer_sentence_pt": "Como é uma ordem da empresa, não tenho outra opção senão fazer assim."
+  },
+  {
+    "id": "orig_n2_006",
+    "grammar_point": "〜きらいがある",
+    "question_ja": "彼は仕事を一人で抱え込む（　　）がある。",
+    "choices": [
+      "きらい",
+      "おそれ",
+      "はず",
+      "ふし"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜きらいがある aponta uma tendência negativa que alguém costuma ter.",
+    "answer_sentence_ja": "彼は仕事を一人で抱え込むきらいがある。",
+    "answer_sentence_pt": "Ele tem a tendência de assumir o trabalho sozinho."
+  },
+  {
+    "id": "orig_n2_007",
+    "grammar_point": "〜を皮切りに",
+    "question_ja": "この店の開店（　　）皮切りに、近くに新しい店が増えた。",
+    "choices": [
+      "を",
+      "に",
+      "と",
+      "で"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜を皮切りに marca o ponto de partida de uma série de eventos.",
+    "answer_sentence_ja": "この店の開店を皮切りに、近くに新しい店が増えた。",
+    "answer_sentence_pt": "A partir da abertura desta loja, novas lojas aumentaram nas proximidades."
+  },
+  {
+    "id": "orig_n2_008",
+    "grammar_point": "〜と思いきや",
+    "question_ja": "簡単に終わる（　　）思いきや、意外と時間がかかった。",
+    "choices": [
+      "かと",
+      "ものと",
+      "ことと",
+      "のかと"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜（か）と思いきや mostra que a realidade foi diferente do esperado.",
+    "answer_sentence_ja": "簡単に終わるかと思いきや、意外と時間がかかった。",
+    "answer_sentence_pt": "Pensei que terminaria fácil, mas surpreendentemente levou bastante tempo."
+  },
+  {
+    "id": "orig_n2_009",
+    "grammar_point": "〜をふまえて",
+    "question_ja": "これまでの結果（　　）ふまえて、計画を見直した。",
+    "choices": [
+      "を",
+      "に",
+      "で",
+      "が"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜をふまえて significa 'tomando como base'. É marcado com を。",
+    "answer_sentence_ja": "これまでの結果をふまえて、計画を見直した。",
+    "answer_sentence_pt": "Levando em conta os resultados até agora, revisamos o plano."
+  },
+  {
+    "id": "orig_n2_010",
+    "grammar_point": "〜ないとも限らない",
+    "question_ja": "今は元気でも、いつか病気になら（　　）。",
+    "choices": [
+      "ないとも限らない",
+      "ないに違いない",
+      "ないではおかない",
+      "ずにはいられない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ないとも限らない deixa aberta a possibilidade de algo, mesmo que improvável.",
+    "answer_sentence_ja": "今は元気でも、いつか病気にならないとも限らない。",
+    "answer_sentence_pt": "Embora esteja saudável agora, não se pode descartar que um dia ele adoeça."
+  },
+  {
+    "id": "orig_n2_011",
+    "grammar_point": "ろくに〜ない",
+    "question_ja": "彼は忙しくて、ろくに食事も（　　）。",
+    "choices": [
+      "していない",
+      "する",
+      "した",
+      "している"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "ろくに〜ない diz que algo não é feito de forma adequada ou suficiente.",
+    "answer_sentence_ja": "彼は忙しくて、ろくに食事もしていない。",
+    "answer_sentence_pt": "Ele está tão ocupado que quase não tem comido direito."
+  },
+  {
+    "id": "orig_n2_012",
+    "grammar_point": "〜ことだし",
+    "question_ja": "もう食べた（　　）、少し歩こう。",
+    "choices": [
+      "ことだし",
+      "ものだし",
+      "はずだし",
+      "わけだし"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ことだし dá uma razão suave e natural para uma decisão.",
+    "answer_sentence_ja": "もう食べたことだし、少し歩こう。",
+    "answer_sentence_pt": "Já que comemos, vamos caminhar um pouco."
+  },
+  {
+    "id": "orig_n2_013",
+    "grammar_point": "〜末に（すえに）",
+    "question_ja": "長い　あいだ　悩んだ（　　）、りゅうがくを　きめた。",
+    "choices": [
+      "末に",
+      "あげく",
+      "ところ",
+      "かぎり"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -ta + 末に = 'depois de muito... finalmente' (processo longo antes de um resultado, tom neutro, diferente de あげく que implica um resultado negativo)。",
+    "answer_sentence_ja": "長いあいだ悩んだ末に、りゅうがくをきめた。",
+    "answer_sentence_pt": "Depois de muito tempo de dúvida, finalmente decidi estudar no exterior."
+  },
+  {
+    "id": "orig_n2_014",
+    "grammar_point": "〜ないことには",
+    "question_ja": "実際に　やってみ（　　）、結果は　わからない。",
+    "choices": [
+      "ないことには",
+      "なくても",
+      "ないとしても",
+      "ないうちに"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -nai + ことには = 'se não se fizer X, não se pode Y' (condição necessária negativa)。",
+    "answer_sentence_ja": "実際にやってみないことには、結果はわからない。",
+    "answer_sentence_pt": "Se você não tentar de verdade, não saberá o resultado."
+  },
+  {
+    "id": "orig_n2_015",
+    "grammar_point": "〜にもかかわらず",
+    "question_ja": "台風が　近づいている（　　）、かれは　出発した。",
+    "choices": [
+      "にもかかわらず",
+      "をとわず",
+      "にかぎらず",
+      "にひきかえ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma simples + にもかかわらず = 'apesar de que...' (contraste forte com o esperado)。",
+    "answer_sentence_ja": "台風が近づいているにもかかわらず、かれは出発した。",
+    "answer_sentence_pt": "Apesar de um tufão estar se aproximando, ele partiu assim mesmo."
+  },
+  {
+    "id": "orig_n2_016",
+    "grammar_point": "〜ものの",
+    "question_ja": "計画は　立てた（　　）、実行する　時間が　ない。",
+    "choices": [
+      "ものの",
+      "ものなら",
+      "もので",
+      "ものだから"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma simples + ものの = 'embora..., mas...' (reconhecer um fato e depois contrastá-lo)。",
+    "answer_sentence_ja": "計画は立てたものの、実行する時間がない。",
+    "answer_sentence_pt": "Embora tenha feito o plano, não tenho tempo para executá-lo."
+  },
+  {
+    "id": "orig_n2_017",
+    "grammar_point": "〜わりに（は）",
+    "question_ja": "この　レストランは　やすい（　　）、りょうりが　おいしい。",
+    "choices": [
+      "わりに",
+      "かわりに",
+      "わりでは",
+      "わりも"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma simples + わりに = 'para o que se esperaria, surpreendentemente...' (contraste com a expectativa)。",
+    "answer_sentence_ja": "このレストランはやすいわりに、りょうりがおいしい。",
+    "answer_sentence_pt": "Este restaurante é barato, mas (surpreendentemente) a comida é gostosa."
+  },
+  {
+    "id": "orig_n2_018",
+    "grammar_point": "〜だけに",
+    "question_ja": "長い　じかん　準備した（　　）、失敗は　許されない。",
+    "choices": [
+      "だけに",
+      "だけでなく",
+      "だけあって",
+      "だけの"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma simples + だけに = 'justamente porque...' (enfatiza que o motivo torna a consequência mais intensa; usado mais com consequências sérias, diferente de だけあって, que costuma acompanhar uma avaliação positiva)。",
+    "answer_sentence_ja": "長いじかん準備しただけに、失敗は許されない。",
+    "answer_sentence_pt": "Justamente porque me preparei durante muito tempo, não posso falhar."
+  },
+  {
+    "id": "orig_n2_019",
+    "grammar_point": "〜にすぎない",
+    "question_ja": "かれの　意見は　一　意見（　　）。",
+    "choices": [
+      "にすぎない",
+      "にほかならない",
+      "にかぎらない",
+      "にとどまらない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Substantivo + にすぎない = 'não é nada mais que...' (minimizar a importância de algo)。",
+    "answer_sentence_ja": "かれの意見はいちいけんにすぎない。",
+    "answer_sentence_pt": "A opinião dele não é nada mais que uma opinião entre outras."
+  },
+  {
+    "id": "orig_n2_020",
+    "grammar_point": "〜にほかならない",
+    "question_ja": "この　成功は　努力の　結果（　　）。",
+    "choices": [
+      "にほかならない",
+      "にすぎない",
+      "にかかわらず",
+      "にもとづく"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Substantivo + にほかならない = 'não é outra coisa senão...' (afirmar com força a única razão/causa)。",
+    "answer_sentence_ja": "この成功は努力のけっかにほかならない。",
+    "answer_sentence_pt": "Este sucesso não é outra coisa senão o resultado do esforço."
+  },
+  {
+    "id": "orig_n2_021",
+    "grammar_point": "〜かねない",
+    "question_ja": "そんな　無理な　運転は　事故を　起こし（　　）。",
+    "choices": [
+      "かねない",
+      "かねる",
+      "がたい",
+      "っこない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Raiz da forma -masu + かねない = 'poderia acabar acontecendo algo ruim' (possibilidade negativa)。",
+    "answer_sentence_ja": "そんな無理な運転は事故を起こしかねない。",
+    "answer_sentence_pt": "Dirigir de forma tão imprudente poderia causar um acidente."
+  },
+  {
+    "id": "orig_n2_022",
+    "grammar_point": "〜たびに",
+    "question_ja": "かのじょに　あう（　　）、元気を　もらう。",
+    "choices": [
+      "たびに",
+      "につけ",
+      "につれて",
+      "かわりに"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma de dicionário + たびに = 'toda vez que...' (repetição constante)。",
+    "answer_sentence_ja": "かのじょにあうたびに、元気をもらう。",
+    "answer_sentence_pt": "Toda vez que a encontro, ganho ânimo."
+  },
+  {
+    "id": "orig_n2_023",
+    "grammar_point": "〜っぱなし",
+    "question_ja": "窓を　あけ（　　）で　出かけて　しまった。",
+    "choices": [
+      "っぱなし",
+      "ながら",
+      "つつ",
+      "がち"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Raiz da forma -masu + っぱなし = deixar algo em um estado sem cuidar dele (frequentemente com matiz negativo de descuido)。",
+    "answer_sentence_ja": "窓をあけっぱなしで出かけてしまった。",
+    "answer_sentence_pt": "Saí deixando a janela aberta (sem fechar)."
+  },
+  {
+    "id": "orig_n2_024",
+    "grammar_point": "〜を問わず",
+    "question_ja": "この　仕事は　経験の　有無（　　）、応募できる。",
+    "choices": [
+      "を問わず",
+      "にかかわらず",
+      "はもとより",
+      "をよそに"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Substantivo (como 有無／男女 etc.) + を問わず = 'independentemente de' (usado tipicamente com pares como 有無, 男女, 年齢)。",
+    "answer_sentence_ja": "この仕事は経験の有無を問わず、応募できる。",
+    "answer_sentence_pt": "Pode-se candidatar a este trabalho independentemente de ter experiência ou não."
+  },
+  {
+    "id": "orig_n2_025",
+    "grammar_point": "〜ながらも",
+    "question_ja": "体が　小さい（　　）、力は　とても　強い。",
+    "choices": [
+      "ながらも",
+      "ものの",
+      "としても",
+      "にしても"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma simples (conexão específica de ながら) + ながらも = 'apesar de ser/estar...' (concessão sobre o mesmo sujeito/estado)。",
+    "answer_sentence_ja": "体が小さいながらも、力はとても強い。",
+    "answer_sentence_pt": "Apesar de ter um corpo pequeno, tem muita força."
+  },
+  {
+    "id": "orig_n2_026",
+    "grammar_point": "〜べく",
+    "question_ja": "ゆめを　実現す（　　）、毎日　努力している。",
+    "choices": [
+      "べく",
+      "べき",
+      "べきだ",
+      "べからず"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma de dicionário + べく = 'com o objetivo de/para' (propósito, estilo formal escrito)。",
+    "answer_sentence_ja": "ゆめを実現すべく、毎日努力している。",
+    "answer_sentence_pt": "Com o objetivo de realizar seu sonho, ele se esforça todos os dias."
+  },
+  {
+    "id": "orig_n2_027",
+    "grammar_point": "〜さえ",
+    "question_ja": "いそがしくて、寝る　時間（　　）ない。",
+    "choices": [
+      "さえ",
+      "でも",
+      "こそ",
+      "まで"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Substantivo + さえ + forma negativa = 'nem mesmo...' (enfatizar o caso extremo)。",
+    "answer_sentence_ja": "いそがしくて、ねるじかんさえない。",
+    "answer_sentence_pt": "Estou tão ocupado que não tenho nem tempo para dormir."
+  },
+  {
+    "id": "orig_n2_028",
+    "grammar_point": "〜とはいえ",
+    "question_ja": "便利に　なった（　　）、危険が　なくなった　わけではない。",
+    "choices": [
+      "とはいえ",
+      "といっても",
+      "というより",
+      "というものの"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma simples + とはいえ = 'embora se diga que...' (concessão formal, mais literária que といっても)。",
+    "answer_sentence_ja": "便利になったとはいえ、危険がなくなったわけではない。",
+    "answer_sentence_pt": "Embora tenha se tornado mais conveniente, isso não significa que o perigo tenha desaparecido."
+  },
+  {
+    "id": "orig_n2_029",
+    "grammar_point": "〜にひきかえ",
+    "question_ja": "兄が　まじめな（　　）、弟は　遊んでばかりいる。",
+    "choices": [
+      "のにひきかえ",
+      "にかわって",
+      "にこたえて",
+      "にさきだち"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Substantivo + にひきかえ = 'em contraste com...' (comparar duas coisas opostas)。",
+    "answer_sentence_ja": "兄がまじめなのにひきかえ、弟は遊んでばかりいる。",
+    "answer_sentence_pt": "Em contraste com o irmão mais velho, que é sério, o irmão mais novo só brinca."
+  },
+  {
+    "id": "orig_n2_030",
+    "grammar_point": "〜からといって",
+    "question_ja": "日本に　住んでいる（　　）、みんなが　日本語を　上手に　話せるわけではない。",
+    "choices": [
+      "からといって",
+      "からこそ",
+      "からには",
+      "からすると"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma simples + からといって = 'não é porque... (necessariamente)' (negar uma conclusão automática a partir de um motivo)。",
+    "answer_sentence_ja": "日本に住んでいるからといって、みんなが日本語を上手に話せるわけではない。",
+    "answer_sentence_pt": "Não é porque alguém vive no Japão que necessariamente fala japonês bem."
+  }
+]

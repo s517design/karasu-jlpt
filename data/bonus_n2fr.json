@@ -1,0 +1,200 @@
+[
+  {
+    "id": "bonus_n2fr_001",
+    "grammar_point": "〜あげく（に）",
+    "question_ja": "彼は長い間転職を考えた（　　）、結局今の会社に残ることにした。",
+    "choices": ["あげく", "末に", "ところ", "とたんに"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜あげく se construit sur la forme -ta d'un verbe et exprime que, après avoir continué longtemps une action, on arrive à un résultat souvent indésirable ou décevant. Ici, le ton hésitant de « 結局 » (finalement) convient à cette nuance. 末に est plus neutre et peut aussi désigner un bon résultat ; ところ exprimerait une découverte fortuite ; とたんに signifie « juste après » et ne convient pas à une longue réflexion.",
+    "answer_sentence_ja": "彼は長い間転職を考えたあげく、結局今の会社に残ることにした。",
+    "answer_sentence_fr": "Après avoir longtemps envisagé de changer de travail, il a finalement décidé de rester dans son entreprise actuelle."
+  },
+  {
+    "id": "bonus_n2fr_002",
+    "grammar_point": "〜末に（すえに）",
+    "question_ja": "何度も実験を重ねた（　　）、新しい方法が見つかった。",
+    "choices": ["あげく", "末に", "ものの", "だけに"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "〜末に exprime que, après un long processus, on arrive finalement à un résultat ; contrairement à あげく, ce résultat peut être positif. Ici, trouver une nouvelle méthode est un résultat positif, donc 末に convient. ものの et だけに n'expriment pas un aboutissement après un long processus.",
+    "answer_sentence_ja": "何度も実験を重ねた末に、新しい方法が見つかった。",
+    "answer_sentence_fr": "Après avoir répété l'expérience de nombreuses fois, une nouvelle méthode a été trouvée."
+  },
+  {
+    "id": "bonus_n2fr_003",
+    "grammar_point": "〜わけがない",
+    "question_ja": "彼女は毎日10時間も練習しているのだから、大会で負ける（　　）。",
+    "choices": ["わけがない", "にすぎない", "おそれがある", "かねない"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜わけがない exprime une négation forte fondée sur un raisonnement logique : s'entraîner 10 heures par jour est un fondement solide pour exclure l'échec. にすぎない signifie « n'est rien de plus que X » ; おそれがある et かねない expriment une possibilité négative, le sens contraire de ce qui est voulu ici.",
+    "answer_sentence_ja": "彼女は毎日10時間も練習しているのだから、大会で負けるわけがない。",
+    "answer_sentence_fr": "Puisqu'elle s'entraîne dix heures par jour, il n'y a aucune chance qu'elle perde en compétition."
+  },
+  {
+    "id": "bonus_n2fr_004",
+    "grammar_point": "〜にすぎない",
+    "question_ja": "彼の話はただの想像（　　）、実際に起こったことではない。",
+    "choices": ["わけがない", "にすぎない", "とは限らない", "だけに"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "〜にすぎない exprime une évaluation modeste : « ce n'est rien de plus que X ». Ici, son histoire n'est rien de plus qu'une pure imagination. わけがない nie une possibilité ; とは限らない exprime une exception à une règle générale ; だけに exige une cause positive, aucun ne convient ici.",
+    "answer_sentence_ja": "彼の話はただの想像にすぎない、実際に起こったことではない。",
+    "answer_sentence_fr": "Son histoire n'est rien de plus qu'une pure imagination, pas quelque chose qui est réellement arrivé."
+  },
+  {
+    "id": "bonus_n2fr_005",
+    "grammar_point": "〜ずにはいられない",
+    "question_ja": "あの映画のラストを見て、感動して涙を流さ（　　）。",
+    "choices": ["ずにはいられなかった", "ざるを得なかった", "わけにはいかなかった", "ないでもなかった"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜ずにはいられない exprime qu'un sentiment fort surgissant de l'intérieur du locuteur l'empêche de résister, et pousse naturellement à agir. Ici, l'émotion ressentie en regardant le film l'a poussé à pleurer sans pouvoir se retenir. ざるを得ない exprime une obligation imposée par les circonstances extérieures ; わけにはいかない exprime une impossibilité sociale ; ないでもない exprime une affirmation réservée ; aucun ne convient à cette pulsion intérieure.",
+    "answer_sentence_ja": "あの映画のラストを見て、感動して涙を流さずにはいられなかった。",
+    "answer_sentence_fr": "En voyant la fin de ce film, j'ai été si émue que je n'ai pas pu m'empêcher de pleurer."
+  },
+  {
+    "id": "bonus_n2fr_006",
+    "grammar_point": "〜わけにはいかない",
+    "question_ja": "大事な会議があるので、今日は休む（　　）。",
+    "choices": ["ずにはいられない", "わけにはいかない", "にすぎない", "おそれがある"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "〜わけにはいかない exprime que, en raison d'une circonstance ou d'une responsabilité sociale, une certaine action n'est pas permise. Ici, l'importance de la réunion rend impossible de s'absenter. ずにはいられない exprime une pulsion intérieure incontrôlable, le sens presque opposé ; にすぎない et おそれがある ne conviennent pas non plus.",
+    "answer_sentence_ja": "大事な会議があるので、今日は休むわけにはいかない。",
+    "answer_sentence_fr": "Comme j'ai une réunion importante, je ne peux pas me permettre de prendre congé aujourd'hui."
+  },
+  {
+    "id": "bonus_n2fr_007",
+    "grammar_point": "〜おそれがある",
+    "question_ja": "この橋は古くなっており、地震で壊れる（　　）。",
+    "choices": ["わけがない", "おそれがある", "にすぎない", "だけに"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "〜おそれがある est une expression formelle et objective qui exprime la possibilité qu'un événement malheureux se produise, souvent utilisée pour des risques objectifs comme ici (un pont vieillissant). わけがない exprime une négation forte, le sens contraire ; にすぎない et だけに ne conviennent pas à ce contexte de risque.",
+    "answer_sentence_ja": "この橋は古くなっており、地震で壊れるおそれがある。",
+    "answer_sentence_fr": "Ce pont est vieux, et il existe un risque qu'il s'effondre en cas de tremblement de terre."
+  },
+  {
+    "id": "bonus_n2fr_008",
+    "grammar_point": "〜かねない",
+    "question_ja": "そんな危険な運転をしていると、大きな事故を起こし（　　）。",
+    "choices": ["かねない", "わけがない", "にすぎない", "とは限らない"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜かねない exprime qu'il existe une possibilité qu'une personne cause un événement malheureux par son propre comportement. Ici, cette façon de conduire dangereusement pourrait entraîner un grave accident. わけがない exprime une négation forte, le sens contraire ; にすぎない et とは限らない ne conviennent pas à ce contexte de mise en garde.",
+    "answer_sentence_ja": "そんな危険な運転をしていると、大きな事故を起こしかねない。",
+    "answer_sentence_fr": "Si tu conduis de façon aussi dangereuse, tu pourrais causer un grave accident."
+  },
+  {
+    "id": "bonus_n2fr_009",
+    "grammar_point": "〜を問わず",
+    "question_ja": "このコンサートは、年齢（　　）、誰でも入場できる。",
+    "choices": ["にかかわらず", "を問わず", "はおろか", "にひきかえ"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "〜を問わず signifie « sans rapport avec X », et se rattache directement à un seul nom comme l'âge, le sexe ou la nationalité, de façon fixe et naturelle. にかかわらず s'utilise plus souvent avec deux éléments opposés ou une forme interrogative ; はおろか et にひきかえ ne conviennent pas ici.",
+    "answer_sentence_ja": "このコンサートは、年齢を問わず、誰でも入場できる。",
+    "answer_sentence_fr": "N'importe qui peut entrer à ce concert, sans distinction d'âge."
+  },
+  {
+    "id": "bonus_n2fr_010",
+    "grammar_point": "〜ものの",
+    "question_ja": "新しいアパートは駅から近い（　　）、部屋がかなり狭い。",
+    "choices": ["ものの", "にもかかわらず", "とあれば", "ながらも"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜ものの reconnaît un fait (ici, être proche de la gare) pour poursuivre par quelque chose qui le contredit (être étroit) ; c'est plus subjectif et personnel que にもかかわらず, qui convient mieux à un contexte objectif et formel. とあれば exprime une condition, et ながらも s'utilise typiquement avec un adjectif ou verbe suivi directement, pas après une forme en い comme ici de façon aussi naturelle.",
+    "answer_sentence_ja": "新しいアパートは駅から近いものの、部屋がかなり狭い。",
+    "answer_sentence_fr": "Le nouvel appartement est certes proche de la gare, mais les pièces sont assez étroites."
+  },
+  {
+    "id": "bonus_n2fr_011",
+    "grammar_point": "〜わりに（は）",
+    "question_ja": "この店は値段が高い（　　）、料理の量が少ない。",
+    "choices": ["わりに", "だけに", "ものの", "とばかりに"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜わりに exprime que, comparé à ce que l'on attendrait d'un critère donné (ici, un prix élevé qui ferait espérer de grandes portions), la réalité est surprenamment différente (des portions en réalité petites). だけに exprimerait un résultat attendu et cohérent avec le prix élevé, le sens contraire ; ものの et とばかりに ne conviennent pas.",
+    "answer_sentence_ja": "この店は値段が高いわりに、料理の量が少ない。",
+    "answer_sentence_fr": "Ce restaurant, malgré son prix élevé, sert des portions étonnamment petites."
+  },
+  {
+    "id": "bonus_n2fr_012",
+    "grammar_point": "〜だけに",
+    "question_ja": "彼は長年この分野を研究してきた（　　）、説明がとても分かりやすい。",
+    "choices": ["わりに", "だけに", "とはいえ", "はおろか"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "〜だけに exprime que, précisément pour la raison mentionnée (de longues années de recherche), le résultat attendu et naturel se produit (des explications claires). わりに exprimerait un écart surprenant avec ce qui était attendu, le sens contraire ; とはいえ et はおろか ne conviennent pas ici.",
+    "answer_sentence_ja": "彼は長年この分野を研究してきただけに、説明がとても分かりやすい。",
+    "answer_sentence_fr": "Précisément parce qu'il étudie ce domaine depuis de longues années, ses explications sont très claires."
+  },
+  {
+    "id": "bonus_n2fr_013",
+    "grammar_point": "〜てもかまわない",
+    "question_ja": "今日は特に予定がないので、少し遅く来（　　）。",
+    "choices": ["てもかまわない", "てもさしつかえない", "ないではすまない", "ずにはおかない"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜てもかまわない est une expression courante qui donne la permission ('pas de problème même si l'on fait X'). Ici, le ton décontracté ('今日は特に予定がない') convient bien à cette expression plutôt que てもさしつかえない, plus formelle. ないではすまない exprime une obligation, et ずにはおかない un résultat qui surgit naturellement ; aucun des deux ne convient à ce contexte de permission.",
+    "answer_sentence_ja": "今日は特に予定がないので、少し遅く来てもかまわない。",
+    "answer_sentence_fr": "Comme je n'ai rien de prévu de particulier aujourd'hui, tu peux arriver un peu en retard, ça ne pose pas de problème."
+  },
+  {
+    "id": "bonus_n2fr_014",
+    "grammar_point": "〜ざるを得ない",
+    "question_ja": "規則で決まっているので、この書類は提出（　　）。",
+    "choices": ["せざるを得ない", "するわけにはいかない", "するにすぎない", "しないではおかない"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜ざるを得ない exprime que, en raison des circonstances et non par sa propre volonté, on se voit obligé d'agir ainsi. Ici, c'est le règlement qui impose de soumettre ce document. するわけにはいかない signifie « on ne peut pas faire X », un sens presque opposé ; するにすぎない et しないではおかない ne conviennent pas à cette obligation.",
+    "answer_sentence_ja": "規則で決まっているので、この書類は提出せざるを得ない。",
+    "answer_sentence_fr": "Comme c'est fixé par le règlement, je n'ai pas d'autre choix que de soumettre ce document."
+  },
+  {
+    "id": "bonus_n2fr_015",
+    "grammar_point": "〜からといって",
+    "question_ja": "日本に住んでいる（　　）、日本語が上手に話せるとは限らない。",
+    "choices": ["からといって", "というだけで", "だけに", "わりに"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜からといって reconnaît une raison (habiter au Japon) tout en avertissant qu'elle ne suffit pas comme fondement pour en tirer une conclusion hâtive, souvent suivi d'une négation partielle comme 〜とは限らない. というだけで est plus neutre et direct ; だけに et わりに ne s'accordent pas avec cette négation partielle qui suit.",
+    "answer_sentence_ja": "日本に住んでいるからといって、日本語が上手に話せるとは限らない。",
+    "answer_sentence_fr": "Ce n'est pas parce qu'on habite au Japon qu'on parle forcément bien japonais."
+  },
+  {
+    "id": "bonus_n2fr_016",
+    "grammar_point": "〜とは限らない",
+    "question_ja": "値段が高い物が、必ずしも品質がいい（　　）。",
+    "choices": ["にすぎない", "とは限らない", "わけがない", "からといって"],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_fr": "〜とは限らない signifie « il n'est pas toujours vrai que X », exprimant qu'une affirmation générale a des exceptions. Ici, un prix élevé ne garantit pas toujours une bonne qualité. にすぎない signifie « n'est rien de plus que X » ; わけがない exprime une négation forte ; からといって exige une suite grammaticalement différente ; aucun ne convient ici.",
+    "answer_sentence_ja": "値段が高い物が、必ずしも品質がいいとは限らない。",
+    "answer_sentence_fr": "Il n'est pas toujours vrai que les objets chers soient de bonne qualité."
+  },
+  {
+    "id": "bonus_n2fr_017",
+    "grammar_point": "〜わけではない",
+    "question_ja": "彼は静かな人だが、人と話すのが嫌いな（　　）。",
+    "choices": ["わけではない", "とは限らない", "にすぎない", "かねない"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜わけではない s'utilise pour corriger un malentendu précis que l'interlocuteur pourrait se former à partir d'un propos antérieur (ici, que son calme signifierait qu'il n'aime pas parler aux autres). とは限らない exprime une exception à une règle générale, pas la correction d'un malentendu précis sur une personne ; にすぎない et かねない ne conviennent pas ici.",
+    "answer_sentence_ja": "彼は静かな人だが、人と話すのが嫌いなわけではない。",
+    "answer_sentence_fr": "Il est quelqu'un de calme, mais ce n'est pas qu'il n'aime pas parler aux gens."
+  },
+  {
+    "id": "bonus_n2fr_018",
+    "grammar_point": "〜にもほどがある",
+    "question_ja": "人前でそんなことを言うなんて、失礼（　　）。",
+    "choices": ["にもほどがある", "にすぎない", "とは限らない", "わけがない"],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "〜にもほどがある exprime une forte critique ou exaspération envers quelque chose qui dépasse toute limite acceptable. Ici, dire une telle chose en public est jugé beaucoup trop impoli. にすぎない, とは限らない et わけがない n'expriment pas ce dépassement d'une limite avec exaspération.",
+    "answer_sentence_ja": "人前でそんなことを言うなんて、失礼にもほどがある。",
+    "answer_sentence_fr": "Dire une chose pareille en public, c'est d'une impolitesse qui dépasse toute limite acceptable."
+  }
+]

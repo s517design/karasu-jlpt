@@ -15,17 +15,37 @@ const LEVEL_LABELS = {
   n5en: "N5",
   n4en: "N4",
   n3en: "N3",
+  n2en: "N2",
   n5pt: "N5",
   n4pt: "N4",
+  n3pt: "N3",
+  n2pt: "N2",
+  n5fr: "N5",
+  n4fr: "N4",
+  n3fr: "N3",
+  n2fr: "N2",
 };
-// "n5en"/"n4en"/"n3en" are the English-language bonus sets, "n5pt"/"n4pt"
-// are the Portuguese ones (data/bonus_{level}.json, answer_sentence_{lang}/
-// explanation_{lang} fields) - every other level/type is Spanish-only.
-// Mapping each bonus level to its language here, rather than adding a
-// per-question language field, keeps adding a future language to a single
-// line: a new LEVEL_LABELS entry plus a new LANG_BY_LEVEL entry plus a new
-// UI_STRINGS entry below.
-const LANG_BY_LEVEL = { n5en: "en", n4en: "en", n3en: "en", n5pt: "pt", n4pt: "pt" };
+// "n5en"/"n4en"/"n3en" are the English-language bonus sets, "n5pt"/"n4pt"/"n2pt"
+// are the Portuguese ones and "n5fr"/"n4fr"/"n3fr"/"n2fr" are the French ones (data/bonus_{level}.json,
+// answer_sentence_{lang}/explanation_{lang} fields) - every other level/type
+// is Spanish-only. Mapping each bonus level to its language here, rather
+// than adding a per-question language field, keeps adding a future language
+// to a single line: a new LEVEL_LABELS entry plus a new LANG_BY_LEVEL entry
+// plus a new UI_STRINGS entry below.
+const LANG_BY_LEVEL = {
+  n5en: "en",
+  n4en: "en",
+  n3en: "en",
+  n2en: "en",
+  n5pt: "pt",
+  n4pt: "pt",
+  n3pt: "pt",
+  n2pt: "pt",
+  n5fr: "fr",
+  n4fr: "fr",
+  n3fr: "fr",
+  n2fr: "fr",
+};
 
 // All the UI text that varies by language, keyed the same way as
 // LANG_BY_LEVEL's values ("es" is the default and reached by falling back
@@ -55,6 +75,35 @@ const UI_STRINGS = {
     copyFailedText: "No se pudo copiar, cópialo manualmente",
     tryAnotherLevel: "← Probar otro nivel",
     bonusDocTitle: (label) => `Simulacro extra ${label} — Karasu`,
+    // 以下は type==="vocab"/"grammar"（本のあるレベルの無料クイズ）専用の文言。
+    // 今日これを使うのはes（スペイン語）だが、pt（ポルトガル語）が同じ構造の
+    // クイズを追加したので、同じキー名で両言語に用意している。
+    resultTitleHTML: {
+      vocab: '¡Terminaste el vocabulario de <span data-level-label></span>!',
+      grammar: '¡Terminaste el nivel <span data-level-label></span>!',
+    },
+    buyCtaTextHTML: {
+      vocab: 'Esto fue solo una muestra. El libro cubre el nivel <strong data-level-label></strong> completo: vocabulario, kanji y gramática explicados a fondo, con 3 simulacros de examen incluidos.',
+      grammar: 'Esto fue solo una muestra. El libro cubre el nivel <strong data-level-label></strong> completo: cada punto de gramática explicado a fondo, en formal e informal, con 3 simulacros de examen incluidos.',
+    },
+    practiceShareText: (score, total, label, type) => {
+      const topic = type === "vocab" ? "vocabulario" : "gramática";
+      return `Hice ${score}/${total} en la práctica de ${topic} JLPT ${label} de Karasu. ¡Pruébalo tú también!`;
+    },
+    nextLevelBtn: (label) => `Probar el nivel ${label} →`,
+    docTitle: {
+      vocab: (label) => `Vocabulario y Kanji ${label} — Karasu`,
+      grammar: (label) => `Práctica JLPT ${label} — Karasu`,
+    },
+    courseTopic: { vocab: "Vocabulario y Kanji", grammar: "Práctica de gramática" },
+    courseDescription: (topic, label) =>
+      `Cuestionario gratuito de ${topic.toLowerCase()} para el nivel ${label} del JLPT, con explicaciones bilingües en japonés y español.`,
+    placementDocTitle: "Diagnóstico de nivel — Karasu",
+    placementResultTitle: "Resultado de tu diagnóstico",
+    placementAllPerfectMessage:
+      "¡Respondiste todo correctamente! Prueba el nivel N2 para ponerte a prueba de verdad.",
+    placementRecommendMessage: (label) => `Te recomendamos empezar por el nivel ${label}.`,
+    placementStartBtn: (label) => `Empezar en el nivel ${label} →`,
   },
   en: {
     progress: (n, total) => `Question ${n} / ${total}`,
@@ -77,6 +126,32 @@ const UI_STRINGS = {
     copyFailedText: "Couldn't copy it, copy it manually",
     tryAnotherLevel: "← Try another level",
     bonusDocTitle: (label) => `${label} Bonus Mock Exam — Karasu`,
+    resultTitleHTML: {
+      vocab: 'You finished the <span data-level-label></span> vocabulary!',
+      grammar: 'You finished <span data-level-label></span>!',
+    },
+    buyCtaTextHTML: {
+      vocab: 'This was just a sample. The book covers the full <strong data-level-label></strong> level: vocabulary, kanji, and grammar explained in depth, with 3 full mock exams included.',
+      grammar: 'This was just a sample. The book covers the full <strong data-level-label></strong> level: every grammar point explained in depth, in both formal and casual speech, with 3 full mock exams included.',
+    },
+    practiceShareText: (score, total, label, type) => {
+      const topic = type === "vocab" ? "vocabulary" : "grammar";
+      return `I scored ${score}/${total} on the JLPT ${label} ${topic} practice from Karasu. Try it yourself!`;
+    },
+    nextLevelBtn: (label) => `Try level ${label} →`,
+    docTitle: {
+      vocab: (label) => `${label} Vocabulary and Kanji — Karasu`,
+      grammar: (label) => `JLPT ${label} Practice — Karasu`,
+    },
+    courseTopic: { vocab: "Vocabulary and Kanji", grammar: "Grammar practice" },
+    courseDescription: (topic, label) =>
+      `Free ${topic.toLowerCase()} quiz for JLPT level ${label}, with bilingual Japanese-English explanations.`,
+    placementDocTitle: "Level diagnostic — Karasu",
+    placementResultTitle: "Your diagnostic result",
+    placementAllPerfectMessage:
+      "You answered everything correctly! Try level N2 to really put yourself to the test.",
+    placementRecommendMessage: (label) => `We recommend starting at level ${label}.`,
+    placementStartBtn: (label) => `Start at level ${label} →`,
   },
   pt: {
     progress: (n, total) => `Pergunta ${n} / ${total}`,
@@ -99,12 +174,85 @@ const UI_STRINGS = {
     copyFailedText: "Não foi possível copiar, copie manualmente",
     tryAnotherLevel: "← Experimentar outro nível",
     bonusDocTitle: (label) => `Simulado extra ${label} — Karasu`,
+    resultTitleHTML: {
+      vocab: 'Você terminou o vocabulário de <span data-level-label></span>!',
+      grammar: 'Você terminou o nível <span data-level-label></span>!',
+    },
+    buyCtaTextHTML: {
+      vocab: 'Isto foi apenas uma amostra. O livro cobre o nível <strong data-level-label></strong> completo: vocabulário, kanji e gramática explicados em detalhes, com 3 simulados completos incluídos.',
+      grammar: 'Isto foi apenas uma amostra. O livro cobre o nível <strong data-level-label></strong> completo: cada ponto de gramática explicado em detalhes, em linguagem formal e informal, com 3 simulados completos incluídos.',
+    },
+    practiceShareText: (score, total, label, type) => {
+      const topic = type === "vocab" ? "vocabulário" : "gramática";
+      return `Fiz ${score}/${total} na prática de ${topic} JLPT ${label} da Karasu. Experimente você também!`;
+    },
+    nextLevelBtn: (label) => `Testar o nível ${label} →`,
+    docTitle: {
+      vocab: (label) => `Vocabulário e Kanji ${label} — Karasu`,
+      grammar: (label) => `Prática JLPT ${label} — Karasu`,
+    },
+    courseTopic: { vocab: "Vocabulário e Kanji", grammar: "Prática de gramática" },
+    courseDescription: (topic, label) =>
+      `Questionário gratuito de ${topic.toLowerCase()} para o nível ${label} do JLPT, com explicações bilíngues em japonês e português.`,
+    placementDocTitle: "Diagnóstico de nível — Karasu",
+    placementResultTitle: "Resultado do seu diagnóstico",
+    placementAllPerfectMessage:
+      "Você respondeu tudo corretamente! Experimente o nível N2 para se testar de verdade.",
+    placementRecommendMessage: (label) => `Recomendamos que você comece pelo nível ${label}.`,
+    placementStartBtn: (label) => `Começar no nível ${label} →`,
+  },
+  fr: {
+    progress: (n, total) => `Question ${n} / ${total}`,
+    nextBtn: (isLast) => (isLast ? "Voir le résultat" : "Question suivante →"),
+    reviewCompleteTitle: "Révision terminée !",
+    reviewCompleteMessage: (total) =>
+      `Tu as révisé ${total} question${total === 1 ? "" : "s"} où tu avais fait une erreur. Continue comme ça !`,
+    bonusCompleteTitleHTML: "Tu as terminé l'examen blanc bonus de <span data-level-label></span> !",
+    ranks: [
+      { min: 0.8, label: "🐦‍⬛ Corbeau vétéran", message: "Tu voles haut : tu maîtrises la plus grande partie de ce tronçon du chemin. Continue comme ça, et le niveau suivant sera encore plus à toi." },
+      { min: 0.5, label: "Corbeau en vol", message: "Bon rythme de vol. Avec un peu plus de pratique, ce niveau ne te testera plus." },
+      { min: 0, label: "Corbeau au nid", message: "Il reste encore du terrain à parcourir. Comme tout bon vol, on commence pas à pas — renforçons les bases ensemble." },
+    ],
+    reviewBoxMessage: (count) =>
+      `Tu as raté ${count} question${count === 1 ? "" : "s"}. Les réviser t'aide à mieux les retenir.`,
+    reviewBtn: (count) => (count === 1 ? "Réviser mon erreur" : `Réviser mes ${count} erreurs`),
+    bonusShareText: (score, total, label) => `J'ai obtenu ${score}/${total} à l'examen blanc bonus JLPT ${label} de Karasu.`,
+    copiedText: "Copié ! Colle-le où tu veux le partager",
+    shareBtnDefault: "Partager mon résultat",
+    copyFailedText: "Impossible de copier, copie-le manuellement",
+    tryAnotherLevel: "← Essayer un autre niveau",
+    bonusDocTitle: (label) => `Examen blanc bonus ${label} — Karasu`,
   },
 };
 // レベルアップの順番（N5が一番やさしく、N2が一番むずかしい）
-const NEXT_LEVEL = { n5: "n4", n4: "n3", n3: "n2", n2: null };
-const PLACEMENT_LEVELS = ["n5", "n4", "n3", "n2"];
+const NEXT_LEVEL = {
+  n5: "n4",
+  n4: "n3",
+  n3: "n2",
+  n2: null,
+  n5pt: "n4pt",
+  n4pt: "n3pt",
+  n3pt: "n2pt",
+  n2pt: null,
+  n5en: "n4en",
+  n4en: "n3en",
+  n3en: "n2en",
+  n2en: null,
+};
+// 診断モード（?placement=1）は本のある言語ごとに別々の4レベルを使う。
+// URLにlevelパラメータが無いので、パス（/pt/ や /en/ 配下かどうか）で言語を判定する。
+const PLACEMENT_LEVELS_BY_LANG = {
+  es: ["n5", "n4", "n3", "n2"],
+  pt: ["n5pt", "n4pt", "n3pt", "n2pt"],
+  en: ["n5en", "n4en", "n3en", "n2en"],
+};
 const PLACEMENT_QUESTIONS_PER_LEVEL = 2;
+
+function getPlacementLang() {
+  if (window.location.pathname.startsWith("/pt/")) return "pt";
+  if (window.location.pathname.startsWith("/en/")) return "en";
+  return "es";
+}
 // 各レベルの問題プールは30問。毎回ランダムに12問だけ出題することで、
 // 同じ問題を覚えてしまっても再挑戦する価値があるようにする。
 const QUESTIONS_PER_QUIZ = 12;
@@ -144,7 +292,7 @@ class Quiz {
   constructor(questions, level, options = {}) {
     this.level = level;
     this.type = options.type || "grammar";
-    this.lang = LANG_BY_LEVEL[level] || "es";
+    this.lang = options.lang || LANG_BY_LEVEL[level] || "es";
     this.strings = UI_STRINGS[this.lang];
     this.isReview = Boolean(options.isReview);
     this.isPlacement = Boolean(options.isPlacement);
@@ -155,8 +303,9 @@ class Quiz {
     this.wrongQuestions = [];
 
     if (this.isPlacement) {
+      this.placementLevels = options.placementLevels || PLACEMENT_LEVELS_BY_LANG.es;
       this.placementTally = {};
-      PLACEMENT_LEVELS.forEach((lvl) => {
+      this.placementLevels.forEach((lvl) => {
         this.placementTally[lvl] = { correct: 0, total: 0 };
       });
     }
@@ -301,19 +450,13 @@ class Quiz {
       document.getElementById("next-level-box").hidden = true;
       document.getElementById("share-cta").hidden = true;
     } else {
-      // Every non-Spanish level is bonus-only today, so it always gets the
-      // bonus-exam title; Spanish levels can also be the free grammar/vocab
-      // quiz, so those keep their own type-dependent title.
-      if (this.lang !== "es") {
-        titleEl.innerHTML = this.strings.bonusCompleteTitleHTML;
-      } else {
-        titleEl.innerHTML =
-          this.type === "vocab"
-            ? '¡Terminaste el vocabulario de <span data-level-label></span>!'
-            : this.type === "bonus"
-              ? '¡Completaste el simulacro extra de <span data-level-label></span>!'
-              : '¡Terminaste el nivel <span data-level-label></span>!';
-      }
+      // type==="bonus" siempre usa el título del simulacro extra (en
+      // cualquier idioma); type==="vocab"/"grammar" usa el título propio de
+      // ese tipo, en el idioma de este nivel.
+      titleEl.innerHTML =
+        this.type === "bonus"
+          ? this.strings.bonusCompleteTitleHTML
+          : this.strings.resultTitleHTML[this.type];
       document.querySelectorAll("[data-level-label]").forEach((el) => {
         el.textContent = LEVEL_LABELS[this.level];
       });
@@ -331,10 +474,7 @@ class Quiz {
         document.getElementById("buy-cta").hidden = true;
         document.getElementById("next-level-box").hidden = true;
       } else {
-        document.getElementById("buy-cta-text").innerHTML =
-          this.type === "vocab"
-            ? 'Esto fue solo una muestra. El libro cubre el nivel <strong data-level-label></strong> completo: vocabulario, kanji y gramática explicados a fondo, con 3 simulacros de examen incluidos.'
-            : 'Esto fue solo una muestra. El libro cubre el nivel <strong data-level-label></strong> completo: cada punto de gramática explicado a fondo, en formal e informal, con 3 simulacros de examen incluidos.';
+        document.getElementById("buy-cta-text").innerHTML = this.strings.buyCtaTextHTML[this.type];
         document.querySelectorAll("[data-level-label]").forEach((el) => {
           el.textContent = LEVEL_LABELS[this.level];
         });
@@ -368,7 +508,8 @@ class Quiz {
   }
 
   showPlacementResult() {
-    document.getElementById("result-title").textContent = "Resultado de tu diagnóstico";
+    const strings = this.strings;
+    document.getElementById("result-title").textContent = strings.placementResultTitle;
     document.getElementById("result-score").hidden = true;
     document.getElementById("result-rank").style.display = "none";
     document.getElementById("result-message").hidden = true;
@@ -379,9 +520,9 @@ class Quiz {
 
     // Busca el primer nivel (de N5 a N2) donde no acertaste todo:
     // ese es el punto donde probablemente tengas más que aprender.
-    let recommended = PLACEMENT_LEVELS[PLACEMENT_LEVELS.length - 1];
+    let recommended = this.placementLevels[this.placementLevels.length - 1];
     let allPerfect = true;
-    for (const lvl of PLACEMENT_LEVELS) {
+    for (const lvl of this.placementLevels) {
       const tally = this.placementTally[lvl];
       if (tally.total > 0 && tally.correct < tally.total) {
         recommended = lvl;
@@ -395,14 +536,13 @@ class Quiz {
     const placementBtn = document.getElementById("placement-btn");
 
     if (allPerfect) {
-      placementMessage.textContent =
-        "¡Respondiste todo correctamente! Prueba el nivel N2 para ponerte a prueba de verdad.";
+      placementMessage.textContent = strings.placementAllPerfectMessage;
     } else {
-      placementMessage.textContent =
-        `Te recomendamos empezar por el nivel ${LEVEL_LABELS[recommended]}.`;
+      placementMessage.textContent = strings.placementRecommendMessage(LEVEL_LABELS[recommended]);
     }
-    placementBtn.href = `/quiz?level=${recommended}`;
-    placementBtn.textContent = `Empezar en el nivel ${LEVEL_LABELS[recommended]} →`;
+    const urlPrefix = this.lang === "es" ? "" : `/${this.lang}`;
+    placementBtn.href = `${urlPrefix}/quiz?level=${recommended}`;
+    placementBtn.textContent = strings.placementStartBtn(LEVEL_LABELS[recommended]);
     placementResult.hidden = false;
   }
 
@@ -419,7 +559,7 @@ class Quiz {
     const typeParam = this.type === "vocab" ? "&type=vocab" : "";
     if (nextLevel) {
       nextLevelBtn.href = `/quiz?level=${nextLevel}${typeParam}`;
-      nextLevelBtn.textContent = `Probar el nivel ${LEVEL_LABELS[nextLevel]} →`;
+      nextLevelBtn.textContent = this.strings.nextLevelBtn(LEVEL_LABELS[nextLevel]);
       nextLevelBox.hidden = false;
     } else {
       nextLevelBox.hidden = true;
@@ -432,11 +572,10 @@ class Quiz {
     // que no tiene sentido invitar a quien lo vea a "probarlo también" -
     // no podría sin haber comprado el libro.
     let shareText;
-    if (this.lang !== "es" || this.type === "bonus") {
+    if (this.type === "bonus") {
       shareText = this.strings.bonusShareText(this.score, total, LEVEL_LABELS[this.level]);
     } else {
-      const topic = this.type === "vocab" ? "vocabulario" : "gramática";
-      shareText = `Hice ${this.score}/${total} en la práctica de ${topic} JLPT ${LEVEL_LABELS[this.level]} de Karasu. ¡Pruébalo tú también!`;
+      shareText = this.strings.practiceShareText(this.score, total, LEVEL_LABELS[this.level], this.type);
     }
     const shareUrl = window.location.href;
     const copiedText = this.strings.copiedText;
@@ -476,7 +615,7 @@ class Quiz {
 async function fetchLevelQuestions(level, type = "grammar") {
   const fileName =
     type === "vocab" ? `vocab_${level}` : type === "bonus" ? `bonus_${level}` : `questions_${level}`;
-  const response = await fetch(`data/${fileName}.json`);
+  const response = await fetch(`/data/${fileName}.json`);
   if (!response.ok) {
     throw new Error(`HTTP ${response.status}`);
   }
@@ -488,9 +627,13 @@ async function fetchLevelQuestions(level, type = "grammar") {
 }
 
 async function initPlacementQuiz() {
-  document.title = "Diagnóstico de nivel — Karasu";
+  const lang = getPlacementLang();
+  const strings = UI_STRINGS[lang];
+  const placementLevels = PLACEMENT_LEVELS_BY_LANG[lang];
+  document.title = strings.placementDocTitle;
+  document.documentElement.lang = lang;
   const perLevel = await Promise.all(
-    PLACEMENT_LEVELS.map(async (level) => {
+    placementLevels.map(async (level) => {
       const questions = await fetchLevelQuestions(level);
       return shuffle(questions)
         .slice(0, PLACEMENT_QUESTIONS_PER_LEVEL)
@@ -498,29 +641,37 @@ async function initPlacementQuiz() {
     })
   );
   const combined = shuffle(perLevel.flat());
-  new Quiz(combined, "placement", { isPlacement: true, skipShuffle: true });
+  new Quiz(combined, "placement", {
+    isPlacement: true,
+    skipShuffle: true,
+    lang,
+    placementLevels,
+  });
 }
 
 // このクイズページを「Course（講座）」として構造化データで伝える。
 // 表示しているレベル・種類（文法／語彙）と完全に同じ情報を使うので、
 // 別の場所で手書きしてズレる心配がない。
 function injectCourseStructuredData(level, type) {
-  const topic = type === "vocab" ? "Vocabulario y Kanji" : "Práctica de gramática";
-  const url = `https://karasu.page/quiz?level=${level}${type === "vocab" ? "&type=vocab" : ""}`;
+  const lang = LANG_BY_LEVEL[level] || "es";
+  const strings = UI_STRINGS[lang] || UI_STRINGS.es;
+  const topic = strings.courseTopic[type];
+  const urlPrefix = lang === "es" ? "" : `/${lang}`;
+  const url = `https://karasu.page${urlPrefix}/quiz?level=${level}${type === "vocab" ? "&type=vocab" : ""}`;
   const script = document.createElement("script");
   script.type = "application/ld+json";
   script.textContent = JSON.stringify({
     "@context": "https://schema.org",
     "@type": "Course",
     name: `${topic} JLPT ${LEVEL_LABELS[level]}`,
-    description: `Cuestionario gratuito de ${topic.toLowerCase()} para el nivel ${LEVEL_LABELS[level]} del JLPT, con explicaciones bilingües en japonés y español.`,
+    description: strings.courseDescription(topic, LEVEL_LABELS[level]),
     provider: {
       "@type": "Organization",
       name: "Karasu",
       sameAs: "https://karasu.page/",
     },
     url,
-    inLanguage: "es",
+    inLanguage: lang,
     isAccessibleForFree: true,
   });
   document.head.appendChild(script);
@@ -533,14 +684,11 @@ async function initLevelQuiz() {
     el.textContent = LEVEL_LABELS[level];
   });
   const lang = LANG_BY_LEVEL[level] || "es";
+  const strings = UI_STRINGS[lang] || UI_STRINGS.es;
   document.title =
-    lang !== "es"
-      ? UI_STRINGS[lang].bonusDocTitle(LEVEL_LABELS[level])
-      : type === "vocab"
-        ? `Vocabulario y Kanji ${LEVEL_LABELS[level]} — Karasu`
-        : type === "bonus"
-          ? `Simulacro extra ${LEVEL_LABELS[level]} — Karasu`
-          : `Práctica JLPT ${LEVEL_LABELS[level]} — Karasu`;
+    type === "bonus"
+      ? strings.bonusDocTitle(LEVEL_LABELS[level])
+      : strings.docTitle[type](LEVEL_LABELS[level]);
   document.documentElement.lang = lang;
   // El simulacro extra no es contenido público/indexable (está bloqueado
   // detrás de un código), así que no debe anunciarse como un Course

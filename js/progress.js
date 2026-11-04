@@ -27,14 +27,23 @@ function saveBestScore(level, score, total) {
   }
 }
 
+// 「自己ベスト」の文言は、サイトの言語（<html lang="...">）によって変える。
+// 未知の言語の場合はスペイン語にフォールバックする。
+const BEST_SCORE_TEXT = {
+  es: (score, total) => `Tu mejor puntaje: ${score} / ${total}`,
+  pt: (score, total) => `Sua melhor pontuação: ${score} / ${total}`,
+};
+
 function renderBestScores(root) {
   const scope = root || document;
   const progress = loadProgress();
+  const lang = document.documentElement.lang || "es";
+  const bestScoreText = BEST_SCORE_TEXT[lang] || BEST_SCORE_TEXT.es;
   scope.querySelectorAll("[data-level-best]").forEach((el) => {
     const level = el.getAttribute("data-level-best");
     const best = progress[level];
     if (best) {
-      el.textContent = `Tu mejor puntaje: ${best.score} / ${best.total}`;
+      el.textContent = bestScoreText(best.score, best.total);
       el.hidden = false;
     }
   });

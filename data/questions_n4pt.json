@@ -1,0 +1,482 @@
+[
+  {
+    "id": "orig_n4_001",
+    "grammar_point": "〜そうだ（伝聞）",
+    "question_ja": "先生の話によると、テストは来週（　　）そうだ。",
+    "choices": [
+      "ある",
+      "あって",
+      "あり",
+      "あった"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "そうだ de ouvir dizer se junta à forma simples do verbo: ある.",
+    "answer_sentence_ja": "先生の話によると、テストは来週あるそうだ。",
+    "answer_sentence_pt": "Segundo o que o professor disse, parece que tem prova na semana que vem."
+  },
+  {
+    "id": "orig_n4_002",
+    "grammar_point": "〜ようにしている",
+    "question_ja": "体のために、毎朝走る（　　）にしている。",
+    "choices": [
+      "よう",
+      "こと",
+      "もの",
+      "はず"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ようにしている expressa um esforço habitual para fazer algo. こと não expressa esse matiz de esforço.",
+    "answer_sentence_ja": "体のために、毎朝走るようにしている。",
+    "answer_sentence_pt": "Para ficar saudável, procuro correr todas as manhãs."
+  },
+  {
+    "id": "orig_n4_003",
+    "grammar_point": "〜てくる",
+    "question_ja": "だんだん風が強く（　　）きた。",
+    "choices": [
+      "なって",
+      "なる",
+      "なり",
+      "なった"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜てくる depois de uma mudança (なる) mostra que a mudança se aproxima do presente. Usa-se a forma -te: なって。",
+    "answer_sentence_ja": "だんだん風が強くなってきた。",
+    "answer_sentence_pt": "Pouco a pouco o vento foi ficando mais forte."
+  },
+  {
+    "id": "orig_n4_004",
+    "grammar_point": "〜をもらう",
+    "question_ja": "友人から本を（　　）。",
+    "choices": [
+      "もらった",
+      "あげた",
+      "くれた",
+      "かりた"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "もらう é receber. Como o sujeito (eu) recebe algo de 友人から, もらった está correto.",
+    "answer_sentence_ja": "友人から本をもらった。",
+    "answer_sentence_pt": "Recebi um livro de um amigo."
+  },
+  {
+    "id": "orig_n4_005",
+    "grammar_point": "なかなか",
+    "question_ja": "この問題はなかなか（　　）。",
+    "choices": [
+      "むずかしい",
+      "むずかしくて",
+      "むずかしかった",
+      "むずかしければ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "なかなか + adjetivo na forma simples enfatiza o grau ('bastante, consideravelmente').",
+    "answer_sentence_ja": "この問題はなかなかむずかしい。",
+    "answer_sentence_pt": "Este problema é bastante difícil."
+  },
+  {
+    "id": "orig_n4_006",
+    "grammar_point": "〜さ",
+    "question_ja": "この山の高（　　）はとても有名だ。",
+    "choices": [
+      "さ",
+      "み",
+      "げ",
+      "っぽさ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜さ transforma um adjetivo -i em substantivo (高い→高さ, 'a altura').",
+    "answer_sentence_ja": "この山の高さはとても有名だ。",
+    "answer_sentence_pt": "A altura desta montanha é muito famosa."
+  },
+  {
+    "id": "orig_n4_007",
+    "grammar_point": "〜ところ",
+    "question_ja": "今、ちょうど出かける（　　）です。",
+    "choices": [
+      "ところ",
+      "とき",
+      "あいだ",
+      "うち"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma de dicionário do verbo + ところ descreve o momento exato antes de uma ação.",
+    "answer_sentence_ja": "今、ちょうど出かけるところです。",
+    "answer_sentence_pt": "Agora mesmo estou prestes a saír."
+  },
+  {
+    "id": "orig_n4_008",
+    "grammar_point": "〜のに",
+    "question_ja": "早く出た（　　）、電車に間に合わなかった。",
+    "choices": [
+      "のに",
+      "ので",
+      "から",
+      "ば"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜のに mostra um resultado contrário ao esperado. ので/から expressariam um motivo, não um contraste.",
+    "answer_sentence_ja": "早く出たのに、電車に間に合わなかった。",
+    "answer_sentence_pt": "Apesar de ter saído cedo, não cheguei a tempo para o trem."
+  },
+  {
+    "id": "orig_n4_009",
+    "grammar_point": "〜たら",
+    "question_ja": "もし時間があった（　　）、教えてください。",
+    "choices": [
+      "ら",
+      "なら",
+      "ので",
+      "のに"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "もし〜たら é a forma mais natural para uma condição hipotética simples.",
+    "answer_sentence_ja": "もし時間があったら、教えてください。",
+    "answer_sentence_pt": "Se você tiver tempo, me avise, por favor."
+  },
+  {
+    "id": "orig_n4_010",
+    "grammar_point": "〜ようとおもう",
+    "question_ja": "来年、日本へ行こう（　　）思う。",
+    "choices": [
+      "と",
+      "を",
+      "に",
+      "が"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜ようと思う expressa uma intenção. A forma volitiva (行こう) é marcada com と antes de 思う。",
+    "answer_sentence_ja": "来年、日本へ行こうと思う。",
+    "answer_sentence_pt": "Estou pensando em ir ao Japão no ano que vem."
+  },
+  {
+    "id": "orig_n4_011",
+    "grammar_point": "〜たらどうですか",
+    "question_ja": "元気じゃないなら、少し休んだら（　　）。",
+    "choices": [
+      "どうですか",
+      "どうでした",
+      "いいです",
+      "かまいません"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "〜たらどうですか sugere algo à outra pessoa de forma suave.",
+    "answer_sentence_ja": "元気じゃないなら、少し休んだらどうですか。",
+    "answer_sentence_pt": "Se você não está bem, que tal descansar um pouco?"
+  },
+  {
+    "id": "orig_n4_012",
+    "grammar_point": "〜よてい",
+    "question_ja": "来月、旅行に行く（　　）です。",
+    "choices": [
+      "よてい",
+      "つもり",
+      "はず",
+      "ところ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "よてい (予定) expressa um plano já decidido. つもり é mais uma intenção pessoal, sem ser um plano fixo.",
+    "answer_sentence_ja": "来月、旅行に行くよていです。",
+    "answer_sentence_pt": "Tenho planejado fazer uma viagem no mês que vem."
+  },
+  {
+    "id": "orig_n4_013",
+    "grammar_point": "〜そうだ（様態）",
+    "question_ja": "この　料理は　とても　おいし（　　）。",
+    "choices": [
+      "そうです",
+      "です",
+      "でした",
+      "ました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Raiz do adjetivo -i + そうだ = aparência ('parece que...'), baseado no que se vê。",
+    "answer_sentence_ja": "この料理はとてもおいしそうです。",
+    "answer_sentence_pt": "Esta comida parece muito gostosa."
+  },
+  {
+    "id": "orig_n4_014",
+    "grammar_point": "〜ようだ（比喩）",
+    "question_ja": "今日は　夏（　　）あついです。",
+    "choices": [
+      "のように",
+      "のようだ",
+      "ような",
+      "よう"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Substantivo + のように = forma adverbial de 'como se fosse...', modifica o adjetivo/verbo seguinte。",
+    "answer_sentence_ja": "今日は夏のようにあついです。",
+    "answer_sentence_pt": "Hoje está quente como no verão."
+  },
+  {
+    "id": "orig_n4_015",
+    "grammar_point": "〜ように（目的）",
+    "question_ja": "みんなに　きこえる（　　）、おおきい　声で　はなしました。",
+    "choices": [
+      "ように",
+      "ために",
+      "のに",
+      "から"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma potencial + ように = expressar um objetivo ou propósito ('para que...')。",
+    "answer_sentence_ja": "みんなにきこえるように、おおきい声ではなしました。",
+    "answer_sentence_pt": "Falei em voz alta para que todos pudessem ouvir."
+  },
+  {
+    "id": "orig_n4_016",
+    "grammar_point": "〜ようになる",
+    "question_ja": "れんしゅうして、じてんしゃに　のれる（　　）なりました。",
+    "choices": [
+      "ように",
+      "ために",
+      "そうに",
+      "みたいに"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma potencial + ようになる = expressar uma mudança gradual de capacidade ou hábito。",
+    "answer_sentence_ja": "れんしゅうして、じてんしゃにのれるようになりました。",
+    "answer_sentence_pt": "Pratiquei e passei a conseguir andar de bicicleta."
+  },
+  {
+    "id": "orig_n4_017",
+    "grammar_point": "〜らしい（推測）",
+    "question_ja": "となりのへやから声がする。だれかいる（　　）。",
+    "choices": [
+      "らしい",
+      "らしかった",
+      "らしくて",
+      "らしさ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma simples + らしい = expressar uma inferência baseada em informação externa (dizem que.../parece que...)。",
+    "answer_sentence_ja": "となりのへやから声がする。だれかいるらしい。",
+    "answer_sentence_pt": "Ouve-se uma voz no quarto ao lado. Parece que tem alguém."
+  },
+  {
+    "id": "orig_n4_018",
+    "grammar_point": "〜てしまう・〜ちゃう",
+    "question_ja": "大切な　しゃしんを　なくして（　　）。",
+    "choices": [
+      "しまいました",
+      "おきました",
+      "みました",
+      "あげました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -te + しまう = indica que algo aconteceu completamente ou de forma lamentável (arrependimento)。",
+    "answer_sentence_ja": "大切なしゃしんをなくしてしまいました。",
+    "answer_sentence_pt": "Infelizmente, perdi uma foto importante."
+  },
+  {
+    "id": "orig_n4_019",
+    "grammar_point": "〜てみる",
+    "question_ja": "あたらしい　店の　料理を　たべて（　　）。",
+    "choices": [
+      "みました",
+      "いきました",
+      "おきました",
+      "しまいました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -te + みる = 'tentar fazer algo' (experimentar fazer)。",
+    "answer_sentence_ja": "あたらしい店の料理をたべてみました。",
+    "answer_sentence_pt": "Experimentei comer a comida do restaurante novo."
+  },
+  {
+    "id": "orig_n4_020",
+    "grammar_point": "〜てあげる",
+    "question_ja": "友だちに　日本語を　おしえて（　　）。",
+    "choices": [
+      "あげました",
+      "もらいました",
+      "くれました",
+      "いました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -te + あげる = fazer algo em benefício de outra pessoa (eu→outra pessoa)。",
+    "answer_sentence_ja": "友だちに日本語をおしえてあげました。",
+    "answer_sentence_pt": "Ensinei japonês ao meu amigo (como favor)."
+  },
+  {
+    "id": "orig_n4_021",
+    "grammar_point": "〜てもらう",
+    "question_ja": "せんせいに　さくぶんを　なおして（　　）。",
+    "choices": [
+      "もらいました",
+      "あげました",
+      "くれました",
+      "やりました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -te + もらう = receber o favor de alguém fazer algo (outra pessoa→eu)。",
+    "answer_sentence_ja": "せんせいにさくぶんをなおしてもらいました。",
+    "answer_sentence_pt": "Fiz com que o professor corrigisse minha redação."
+  },
+  {
+    "id": "orig_n4_022",
+    "grammar_point": "〜やすい",
+    "question_ja": "この　ペンは　かるくて（　　）です。",
+    "choices": [
+      "かきやすい",
+      "かきにくい",
+      "かいて",
+      "かいた"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Raiz da forma -masu + やすい = 'fácil de fazer algo'。",
+    "answer_sentence_ja": "このペンはかるくてかきやすいです。",
+    "answer_sentence_pt": "Esta caneta é leve e fácil de escrever."
+  },
+  {
+    "id": "orig_n4_023",
+    "grammar_point": "〜にくい",
+    "question_ja": "この　漢字は　むずかしくて（　　）です。",
+    "choices": [
+      "おぼえにくい",
+      "おぼえやすい",
+      "おぼえた",
+      "おぼえて"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Raiz da forma -masu + にくい = 'difícil de fazer algo'。",
+    "answer_sentence_ja": "この漢字はむずかしくておぼえにくいです。",
+    "answer_sentence_pt": "Este kanji é difícil e custa a memorizar."
+  },
+  {
+    "id": "orig_n4_024",
+    "grammar_point": "もし〜たら",
+    "question_ja": "もし　あした　ひまだった（　　）、いっしょに　出かけませんか。",
+    "choices": [
+      "ら",
+      "なら",
+      "と",
+      "ば"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "もし + forma simples (forma -ta) + ら = colocar uma hipótese ('se acontecesse que...')。",
+    "answer_sentence_ja": "もしあしたひまだったら、いっしょに出かけませんか。",
+    "answer_sentence_pt": "Se amanhã você estiver livre, vamos saír juntos?"
+  },
+  {
+    "id": "orig_n4_025",
+    "grammar_point": "〜まま",
+    "question_ja": "くつを　はいた（　　）、家に　はいらないでください。",
+    "choices": [
+      "まま",
+      "とき",
+      "なら",
+      "ので"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -ta + まま = 'tal como está', um estado que se mantém sem mudar。",
+    "answer_sentence_ja": "くつをはいたまま、家にはいらないでください。",
+    "answer_sentence_pt": "Por favor, não entre na casa com os sapatos calçados."
+  },
+  {
+    "id": "orig_n4_026",
+    "grammar_point": "〜はず",
+    "question_ja": "かれは　日本に　十年　住んでいたから、日本語が　じょうずな（　　）だ。",
+    "choices": [
+      "はず",
+      "つもり",
+      "よてい",
+      "こと"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma simples + はず = expressar uma expectativa lógica ('deveria ser que...')。",
+    "answer_sentence_ja": "かれは日本に十年住んでいたから、日本語がじょうずなはずだ。",
+    "answer_sentence_pt": "Como ele morou dez anos no Japão, deveria falar bem japonês."
+  },
+  {
+    "id": "orig_n4_027",
+    "grammar_point": "〜ばかり",
+    "question_ja": "このぎゅうにゅうは　きのう　かった（　　）です。",
+    "choices": [
+      "ばかり",
+      "ところ",
+      "はず",
+      "つもり"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma -ta + ばかり = 'acabei de fazer algo' (há pouco tempo)。",
+    "answer_sentence_ja": "このぎゅうにゅうはきのうかったばかりです。",
+    "answer_sentence_pt": "Este leite eu comprei justamente ontem."
+  },
+  {
+    "id": "orig_n4_028",
+    "grammar_point": "〜までに",
+    "question_ja": "らいしゅうの　月曜日（　　）、レポートを　出してください。",
+    "choices": [
+      "までに",
+      "まで",
+      "のうちに",
+      "あいだに"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Tempo + までに = 'antes de/até certo prazo' (data limite)。",
+    "answer_sentence_ja": "らいしゅうの月曜日までに、レポートを出してください。",
+    "answer_sentence_pt": "Por favor, entregue o relatório até a próxima segunda-feira."
+  },
+  {
+    "id": "orig_n4_029",
+    "grammar_point": "〜と（仮定・条件）",
+    "question_ja": "春に　なる（　　）、さくらが　さきます。",
+    "choices": [
+      "と",
+      "なら",
+      "たら",
+      "ば"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma de dicionário + と = condição que sempre leva ao mesmo resultado natural。",
+    "answer_sentence_ja": "春になると、さくらがさきます。",
+    "answer_sentence_pt": "Quando chega a primavera, as cerejeiras florescem."
+  },
+  {
+    "id": "orig_n4_030",
+    "grammar_point": "〜かもしれない・〜かも",
+    "question_ja": "空が　暗いから、あめが　ふる（　　）。",
+    "choices": [
+      "かもしれません",
+      "はずです",
+      "そうです",
+      "ようです"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_pt": "Forma simples + かもしれません = expressar uma possibilidade incerta ('talvez')。",
+    "answer_sentence_ja": "空が暗いから、あめがふるかもしれません。",
+    "answer_sentence_pt": "Como o céu está escuro, talvez chova."
+  }
+]
