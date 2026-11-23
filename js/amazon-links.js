@@ -51,6 +51,28 @@ const BOOKS = {
     title: "Gramática e Prática JLPT N2",
     lang: "pt",
   },
+  // フランス語版（JLPT Grammaire et Pratique）。スペイン語版・ポルトガル語版とは
+  // 別のKindle商品（別のASIN）なので、別のキーで管理する。
+  n5fr: {
+    asin: "B0HRHSV4Z2",
+    title: "JLPT Grammaire et Pratique N5",
+    lang: "fr",
+  },
+  n4fr: {
+    asin: "B0HRHWK1DN",
+    title: "JLPT Grammaire et Pratique N4",
+    lang: "fr",
+  },
+  n3fr: {
+    asin: "B0HSM4G7KX",
+    title: "JLPT Grammaire et Pratique N3",
+    lang: "fr",
+  },
+  n2fr: {
+    asin: "B0HSKCDX74",
+    title: "JLPT Grammaire et Pratique N2",
+    lang: "fr",
+  },
   // 英語版（Grammar and Practice JLPT）。スペイン語版・ポルトガル語版とは
   // 別のKindle商品（別のASIN）なので、別のキーで管理する。
   n5en: {
@@ -176,6 +198,32 @@ const BOOKS = {
     title: "Viaje para o Japão II",
     lang: "pt",
   },
+  // フランス語版の「基礎／教養」シリーズ。スペイン語版・ポルトガル語版とは別のKindle商品。
+  curso1fr: {
+    asin: "B0GX2ZC1D6",
+    title: "Cours pour débutant japonais pratique 1 : JLPT N5, N4",
+    lang: "fr",
+  },
+  curso2fr: {
+    asin: "B0FDBYGBBQ",
+    title: "Cours pour débutant japonais pratique 2 : JLPT N5, N4",
+    lang: "fr",
+  },
+  curso3fr: {
+    asin: "B0G5HV53NP",
+    title: "Cours pour débutant japonais pratique 3 : JLPT N4, N3",
+    lang: "fr",
+  },
+  ejercicios_n3fr: {
+    asin: "B0GFT19RTW",
+    title: "Préparation JLPT N3 : Grammaire et Compréhension écrite",
+    lang: "fr",
+  },
+  cuentosfr: {
+    asin: "B0GLLBGP25",
+    title: "Anthologie des récits japonais : avec texte original en japonais",
+    lang: "fr",
+  },
 };
 
 // 言語コード（navigator.languageの値）→ Amazonの国別ドメイン
@@ -287,7 +335,7 @@ const DOMAIN_TO_ASSOCIATE_TAG = {
 
 function amazonLinkFor(bookKey) {
   const book = BOOKS[bookKey];
-  if (!book) {
+  if (!book || book.asin === "PENDING_ASIN") {
     return null;
   }
   const domain = detectAmazonDomain();
@@ -318,6 +366,7 @@ const COVER_ALT_LABEL = {
   es: "Portada del libro",
   pt: "Capa do livro",
   en: "Book cover",
+  fr: "Couverture du livre",
 };
 
 // ページ内の <h3 data-book-title="n2"></h3> のような要素に、

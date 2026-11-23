@@ -32,6 +32,7 @@ function saveBestScore(level, score, total) {
 const BEST_SCORE_TEXT = {
   es: (score, total) => `Tu mejor puntaje: ${score} / ${total}`,
   pt: (score, total) => `Sua melhor pontuação: ${score} / ${total}`,
+  fr: (score, total) => `Ton meilleur score : ${score} / ${total}`,
 };
 
 function renderBestScores(root) {

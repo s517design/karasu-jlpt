@@ -50,9 +50,10 @@ const LANG_BY_LEVEL = {
 // All the UI text that varies by language, keyed the same way as
 // LANG_BY_LEVEL's values ("es" is the default and reached by falling back
 // to this object's "es" entry whenever a level isn't in LANG_BY_LEVEL).
-// Today every non-Spanish level is bonus-only (no questions_{level}.json/
-// vocab_{level}.json exist for them), so the "es"-only strings further
-// below (type === "vocab"/"grammar" branches) don't need en/pt entries.
+// en/pt/fr each have their own questions_{level}.json/vocab_{level}.json
+// (so their UI_STRINGS include the type === "vocab"/"grammar" keys too) -
+// a future bonus-only language would only need the keys the "es" block
+// above those don't share with this comment's siblings.
 const UI_STRINGS = {
   es: {
     progress: (n, total) => `Pregunta ${n} / ${total}`,
@@ -222,6 +223,32 @@ const UI_STRINGS = {
     copyFailedText: "Impossible de copier, copie-le manuellement",
     tryAnotherLevel: "← Essayer un autre niveau",
     bonusDocTitle: (label) => `Examen blanc bonus ${label} — Karasu`,
+    resultTitleHTML: {
+      vocab: 'Tu as terminé le vocabulaire de <span data-level-label></span> !',
+      grammar: 'Tu as terminé le niveau <span data-level-label></span> !',
+    },
+    buyCtaTextHTML: {
+      vocab: "Ceci n'était qu'un échantillon. Le livre couvre tout le niveau <strong data-level-label></strong> : vocabulaire, kanji et grammaire expliqués en détail, avec 3 examens blancs complets inclus.",
+      grammar: "Ceci n'était qu'un échantillon. Le livre couvre tout le niveau <strong data-level-label></strong> : chaque point de grammaire expliqué en détail, en registre formel et informel, avec 3 examens blancs complets inclus.",
+    },
+    practiceShareText: (score, total, label, type) => {
+      const topic = type === "vocab" ? "vocabulaire" : "grammaire";
+      return `J'ai obtenu ${score}/${total} à l'entraînement de ${topic} JLPT ${label} de Karasu. Essaie-le toi aussi !`;
+    },
+    nextLevelBtn: (label) => `Essayer le niveau ${label} →`,
+    docTitle: {
+      vocab: (label) => `Vocabulaire et Kanji ${label} — Karasu`,
+      grammar: (label) => `Pratique JLPT ${label} — Karasu`,
+    },
+    courseTopic: { vocab: "Vocabulaire et Kanji", grammar: "Pratique de grammaire" },
+    courseDescription: (topic, label) =>
+      `Questionnaire gratuit de ${topic.toLowerCase()} pour le niveau ${label} du JLPT, avec des explications bilingues en japonais et en français.`,
+    placementDocTitle: "Diagnostic de niveau — Karasu",
+    placementResultTitle: "Résultat de ton diagnostic",
+    placementAllPerfectMessage:
+      "Tu as tout répondu correctement ! Essaie le niveau N2 pour vraiment te mettre à l'épreuve.",
+    placementRecommendMessage: (label) => `Nous te recommandons de commencer au niveau ${label}.`,
+    placementStartBtn: (label) => `Commencer au niveau ${label} →`,
   },
 };
 // レベルアップの順番（N5が一番やさしく、N2が一番むずかしい）
@@ -238,6 +265,10 @@ const NEXT_LEVEL = {
   n4en: "n3en",
   n3en: "n2en",
   n2en: null,
+  n5fr: "n4fr",
+  n4fr: "n3fr",
+  n3fr: "n2fr",
+  n2fr: null,
 };
 // 診断モード（?placement=1）は本のある言語ごとに別々の4レベルを使う。
 // URLにlevelパラメータが無いので、パス（/pt/ や /en/ 配下かどうか）で言語を判定する。
@@ -245,12 +276,14 @@ const PLACEMENT_LEVELS_BY_LANG = {
   es: ["n5", "n4", "n3", "n2"],
   pt: ["n5pt", "n4pt", "n3pt", "n2pt"],
   en: ["n5en", "n4en", "n3en", "n2en"],
+  fr: ["n5fr", "n4fr", "n3fr", "n2fr"],
 };
 const PLACEMENT_QUESTIONS_PER_LEVEL = 2;
 
 function getPlacementLang() {
   if (window.location.pathname.startsWith("/pt/")) return "pt";
   if (window.location.pathname.startsWith("/en/")) return "en";
+  if (window.location.pathname.startsWith("/fr/")) return "fr";
   return "es";
 }
 // 各レベルの問題プールは30問。毎回ランダムに12問だけ出題することで、

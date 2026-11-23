@@ -1,0 +1,482 @@
+[
+  {
+    "id": "vocab_n2_001",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "いまの【状況】を説明してください。",
+    "choices": [
+      "じょうきょう",
+      "じょうけい",
+      "じょうたい",
+      "じょうきん"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「状況」se lit「じょうきょう」(situation).",
+    "answer_sentence_ja": "いまの状況を説明してください。",
+    "answer_sentence_fr": "Veuillez expliquer la situation actuelle."
+  },
+  {
+    "id": "vocab_n2_002",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "自分で【判断します】。",
+    "choices": [
+      "はんだんします",
+      "はんめいします",
+      "はんべつします",
+      "はんこくします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「判断する」se lit「はんだんする」(juger/décider).",
+    "answer_sentence_ja": "自分で判断します。",
+    "answer_sentence_fr": "Je juge par moi-même."
+  },
+  {
+    "id": "vocab_n2_003",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "この薬は【効果】があります。",
+    "choices": [
+      "こうか",
+      "こうが",
+      "きょうか",
+      "ごうか"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「効果」se lit「こうか」(effet).",
+    "answer_sentence_ja": "この薬は効果があります。",
+    "answer_sentence_fr": "Ce médicament a un effet."
+  },
+  {
+    "id": "vocab_n2_004",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "先生が【評価します】。",
+    "choices": [
+      "ひょうかします",
+      "へいかします",
+      "ひょうがします",
+      "びょうかします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「評価する」se lit「ひょうかする」(évaluer).",
+    "answer_sentence_ja": "先生が評価します。",
+    "answer_sentence_fr": "Le professeur l'évalue."
+  },
+  {
+    "id": "vocab_n2_005",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "いい【印象】をもちました。",
+    "choices": [
+      "いんしょう",
+      "いんぞう",
+      "いんしょ",
+      "いんそう"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「印象」se lit「いんしょう」(impression).",
+    "answer_sentence_ja": "いい印象をもちました。",
+    "answer_sentence_fr": "J'en ai eu une bonne impression."
+  },
+  {
+    "id": "vocab_n2_006",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "【対策】を考えます。",
+    "choices": [
+      "たいさく",
+      "たいせき",
+      "だいさく",
+      "たいさつ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「対策」se lit「たいさく」(mesure, contre-mesure).",
+    "answer_sentence_ja": "対策を考えます。",
+    "answer_sentence_fr": "Je réfléchis à une mesure (pour résoudre quelque chose)."
+  },
+  {
+    "id": "vocab_n2_007",
+    "grammar_point": "ことばの意味",
+    "question_ja": "さいきん、こういう【傾向】があります。",
+    "choices": [
+      "tendance",
+      "décision",
+      "accident",
+      "habitude"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「傾向」signifie「tendance」.",
+    "answer_sentence_ja": "さいきん、こういう傾向があります。",
+    "answer_sentence_fr": "Dernièrement, on observe cette tendance."
+  },
+  {
+    "id": "vocab_n2_008",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かれは【積極的】に発表します。",
+    "choices": [
+      "de manière proactive",
+      "de manière passive",
+      "de manière calme",
+      "de manière étrange"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「積極的な」signifie「proactif」.",
+    "answer_sentence_ja": "かれは積極的に発表します。",
+    "answer_sentence_fr": "Il fait sa présentation de manière proactive."
+  },
+  {
+    "id": "vocab_n2_009",
+    "grammar_point": "ことばの意味",
+    "question_ja": "【具体的】な例をあげてください。",
+    "choices": [
+      "concret",
+      "abstrait",
+      "simple",
+      "ancien"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「具体的な」signifie「concret」.",
+    "answer_sentence_ja": "具体的な例をあげてください。",
+    "answer_sentence_fr": "Veuillez donner un exemple concret."
+  },
+  {
+    "id": "vocab_n2_010",
+    "grammar_point": "ことばの意味",
+    "question_ja": "天気の【影響】で、経済が変わった。",
+    "choices": [
+      "l'influence",
+      "l'opposition",
+      "la comparaison",
+      "la relation"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「影響」signifie「l'influence」.",
+    "answer_sentence_ja": "天気の影響で、経済が変わった。",
+    "answer_sentence_fr": "Sous l'influence du climat, l'économie a changé."
+  },
+  {
+    "id": "vocab_n2_011",
+    "grammar_point": "ことばの意味",
+    "question_ja": "その話は【抽象的】すぎます。",
+    "choices": [
+      "abstrait",
+      "concret",
+      "précis",
+      "clair"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「抽象的な」signifie「abstrait」.",
+    "answer_sentence_ja": "その話は抽象的すぎます。",
+    "answer_sentence_fr": "Cette histoire est trop abstraite."
+  },
+  {
+    "id": "vocab_n2_012",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かれはいつも【消極的】です。",
+    "choices": [
+      "passif",
+      "actif",
+      "joyeux",
+      "sérieux"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「消極的な」signifie「passif」.",
+    "answer_sentence_ja": "かれはいつも消極的です。",
+    "answer_sentence_fr": "Il est toujours passif."
+  },
+  {
+    "id": "vocab_n2_013",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "新しい制度を【実施します】。",
+    "choices": [
+      "じっしします",
+      "じつしします",
+      "じっそします",
+      "じっちします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「実施する」se lit「じっしする」(mettre en œuvre).",
+    "answer_sentence_ja": "新しい制度を実施します。",
+    "answer_sentence_fr": "Nous mettons en œuvre le nouveau système."
+  },
+  {
+    "id": "vocab_n2_014",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "計画を【検討します】。",
+    "choices": [
+      "けんとうします",
+      "けんどうします",
+      "けんきゅうします",
+      "けんさします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「検討する」se lit「けんとうする」(examiner/étudier). Attention à ne pas le confondre avec「研究する(けんきゅうする)」.",
+    "answer_sentence_ja": "計画を検討します。",
+    "answer_sentence_fr": "Nous examinons le plan."
+  },
+  {
+    "id": "vocab_n2_015",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "新しいアイデアを【提案します】。",
+    "choices": [
+      "ていあんします",
+      "ていげんします",
+      "ていじします",
+      "ていしゅつします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「提案する」se lit「ていあんする」(proposer). Attention à ne pas le confondre avec「提出する(ていしゅつする)」.",
+    "answer_sentence_ja": "新しいアイデアを提案します。",
+    "answer_sentence_fr": "Je propose une nouvelle idée."
+  },
+  {
+    "id": "vocab_n2_016",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "もんだいを【解決します】。",
+    "choices": [
+      "かいけつします",
+      "かいせつします",
+      "かいとうします",
+      "かいしゃくします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「解決する」se lit「かいけつする」(résoudre). Attention à ne pas le confondre avec「解説(かいせつ)」ou「回答(かいとう)」.",
+    "answer_sentence_ja": "もんだいを解決します。",
+    "answer_sentence_fr": "Je résous le problème."
+  },
+  {
+    "id": "vocab_n2_017",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "しょうらいを【予測します】。",
+    "choices": [
+      "よそくします",
+      "よちします",
+      "よそうします",
+      "よげんします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「予測する」se lit「よそくする」(prédire). Attention à ne pas le confondre avec「予想する(よそうする)」.",
+    "answer_sentence_ja": "しょうらいを予測します。",
+    "answer_sentence_fr": "Je prédis l'avenir."
+  },
+  {
+    "id": "vocab_n2_018",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "けんこうを【維持します】。",
+    "choices": [
+      "いじします",
+      "いじしします",
+      "ゆじします",
+      "いちじします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「維持する」se lit「いじする」(maintenir).",
+    "answer_sentence_ja": "けんこうを維持します。",
+    "answer_sentence_fr": "Je maintiens ma santé."
+  },
+  {
+    "id": "vocab_n2_019",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "スマホが【普及しました】。",
+    "choices": [
+      "ふきゅうしました",
+      "ふうきゅうしました",
+      "ふんきゅうしました",
+      "ほきゅうしました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「普及する」se lit「ふきゅうする」(se diffuser/se généraliser).",
+    "answer_sentence_ja": "スマホが普及しました。",
+    "answer_sentence_fr": "Le smartphone s'est généralisé."
+  },
+  {
+    "id": "vocab_n2_020",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "自分の意見を【主張します】。",
+    "choices": [
+      "しゅちょうします",
+      "しゅうちょうします",
+      "しゅじょうします",
+      "しゅっちょうします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「主張する」se lit「しゅちょうする」(affirmer une opinion).",
+    "answer_sentence_ja": "自分の意見を主張します。",
+    "answer_sentence_fr": "J'affirme ma propre opinion."
+  },
+  {
+    "id": "vocab_n2_021",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "おたがいに【妥協します】。",
+    "choices": [
+      "だきょうします",
+      "たきょうします",
+      "だきゅうします",
+      "だごうします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「妥協する」se lit「だきょうする」(transiger/céder).",
+    "answer_sentence_ja": "おたがいに妥協します。",
+    "answer_sentence_fr": "Nous faisons des concessions mutuelles."
+  },
+  {
+    "id": "vocab_n2_022",
+    "grammar_point": "ことばの意味",
+    "question_ja": "状況が【徐々に】改善している。",
+    "choices": [
+      "progressivement",
+      "soudainement",
+      "complètement",
+      "jamais"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「徐々に」signifie「progressivement」.",
+    "answer_sentence_ja": "状況が徐々に改善している。",
+    "answer_sentence_fr": "La situation s'améliore progressivement."
+  },
+  {
+    "id": "vocab_n2_023",
+    "grammar_point": "ことばの意味",
+    "question_ja": "べんりだ。【一方で】、あぶない。",
+    "choices": [
+      "d'un autre côté",
+      "de plus",
+      "par exemple",
+      "en résumé"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「一方で」signifie「d'un autre côté」.",
+    "answer_sentence_ja": "べんりだ。一方で、あぶない。",
+    "answer_sentence_fr": "C'est pratique. D'un autre côté, c'est dangereux."
+  },
+  {
+    "id": "vocab_n2_024",
+    "grammar_point": "ことばの意味",
+    "question_ja": "価格が【大幅に】上がった。",
+    "choices": [
+      "considérablement",
+      "légèrement",
+      "rarement",
+      "brièvement"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「大幅に」signifie「considérablement / largement」.",
+    "answer_sentence_ja": "価格が大幅に上がった。",
+    "answer_sentence_fr": "Le prix a considérablement augmenté."
+  },
+  {
+    "id": "vocab_n2_025",
+    "grammar_point": "ことばの意味",
+    "question_ja": "原因は【明らか】だ。",
+    "choices": [
+      "évident",
+      "confus",
+      "secret",
+      "faux"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「明らかな」signifie「évident」.",
+    "answer_sentence_ja": "原因は明らかだ。",
+    "answer_sentence_fr": "La cause est évidente."
+  },
+  {
+    "id": "vocab_n2_026",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かれのこたえは【あいまい】だった。",
+    "choices": [
+      "ambigu",
+      "clair",
+      "direct",
+      "honnête"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「あいまいな」signifie「ambigu」.",
+    "answer_sentence_ja": "かれのこたえはあいまいだった。",
+    "answer_sentence_fr": "Sa réponse était ambiguë."
+  },
+  {
+    "id": "vocab_n2_027",
+    "grammar_point": "ことばの意味",
+    "question_ja": "これは【貴重な】経験でした。",
+    "choices": [
+      "précieux",
+      "inutile",
+      "banal",
+      "bon marché"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「貴重な」signifie「précieux」.",
+    "answer_sentence_ja": "これは貴重な経験でした。",
+    "answer_sentence_fr": "Ce fut une expérience précieuse."
+  },
+  {
+    "id": "vocab_n2_028",
+    "grammar_point": "ことばの意味",
+    "question_ja": "これは【深刻な】もんだいだ。",
+    "choices": [
+      "grave",
+      "léger",
+      "amusant",
+      "étrange"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「深刻な」signifie「grave / sérieux」.",
+    "answer_sentence_ja": "これは深刻なもんだいだ。",
+    "answer_sentence_fr": "C'est un problème grave."
+  },
+  {
+    "id": "vocab_n2_029",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かれの態度は【一貫して】いる。",
+    "choices": [
+      "cohérent",
+      "incohérent",
+      "étrange",
+      "temporaire"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「一貫した」signifie「cohérent」.",
+    "answer_sentence_ja": "かれの態度は一貫している。",
+    "answer_sentence_fr": "Son attitude est cohérente."
+  },
+  {
+    "id": "vocab_n2_030",
+    "grammar_point": "ことばの意味",
+    "question_ja": "【潜在的な】危険がある。",
+    "choices": [
+      "potentiel",
+      "évident",
+      "passé",
+      "résolu"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_fr": "「潜在的な」signifie「potentiel」.",
+    "answer_sentence_ja": "潜在的な危険がある。",
+    "answer_sentence_fr": "Il y a un danger potentiel."
+  }
+]

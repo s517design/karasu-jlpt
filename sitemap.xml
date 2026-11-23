@@ -108,4 +108,40 @@
     <loc>https://karasu.page/en/quiz?level=n2en&amp;type=vocab</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://karasu.page/fr/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://karasu.page/fr/quiz?level=n5fr</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://karasu.page/fr/quiz?level=n4fr</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://karasu.page/fr/quiz?level=n3fr</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://karasu.page/fr/quiz?level=n2fr</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://karasu.page/fr/quiz?level=n5fr&amp;type=vocab</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://karasu.page/fr/quiz?level=n4fr&amp;type=vocab</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://karasu.page/fr/quiz?level=n3fr&amp;type=vocab</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://karasu.page/fr/quiz?level=n2fr&amp;type=vocab</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>
