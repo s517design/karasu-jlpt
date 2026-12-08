@@ -225,24 +225,24 @@ const BOOKS = {
     lang: "fr",
   },
   // ドイツ語版（JLPT Grammatik und Praxis）。他言語版とは別のKindle商品
-  // （別のASIN）なので、別のキーで管理する。ASINは発行後に差し替える。
+  // （別のASIN）なので、別のキーで管理する。
   n5de: {
-    asin: "PENDING_ASIN",
+    asin: "B0HTKH6KD4",
     title: "JLPT N5 Grammatik und Praxis",
     lang: "de",
   },
   n4de: {
-    asin: "PENDING_ASIN",
+    asin: "B0HTK9Y3B9",
     title: "JLPT N4 Grammatik und Praxis",
     lang: "de",
   },
   n3de: {
-    asin: "PENDING_ASIN",
+    asin: "B0HV5KBPY2",
     title: "JLPT N3 Grammatik und Praxis",
     lang: "de",
   },
   n2de: {
-    asin: "PENDING_ASIN",
+    asin: "B0HV5WPY9S",
     title: "JLPT N2 Grammatik und Praxis",
     lang: "de",
   },
