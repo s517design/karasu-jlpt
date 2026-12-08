@@ -1,0 +1,290 @@
+[
+  {
+    "id": "bonus_n4de_001",
+    "grammar_point": "〜そうだ（様態）",
+    "question_ja": "このケーキ、とても（　　）です。",
+    "choices": [
+      "おいしそう",
+      "おいしいだ",
+      "おいしいそう",
+      "おいしくそう"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜そうだ (sieht aus wie) wird an den Adjektivstamm (おいし) angehängt, wobei das abschließende い wegfällt.",
+    "answer_sentence_ja": "このケーキ、とてもおいしそうです。",
+    "answer_sentence_de": "Dieser Kuchen sieht wirklich lecker aus."
+  },
+  {
+    "id": "bonus_n4de_002",
+    "grammar_point": "〜ようだ（様態）",
+    "question_ja": "電気がついていないから、だれも（　　）ようです。",
+    "choices": [
+      "いた",
+      "いない",
+      "いて",
+      "います"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "〜ようだ (es scheint, dass) wird an die Grundform eines Verbs oder Adjektivs angehängt.",
+    "answer_sentence_ja": "電気がついていないから、だれもいないようです。",
+    "answer_sentence_de": "Das Licht ist aus, also scheint niemand zu Hause zu sein."
+  },
+  {
+    "id": "bonus_n4de_003",
+    "grammar_point": "〜らしい（推測）",
+    "question_ja": "この店はいつも人がならんでいるから、（　　）らしいです。",
+    "choices": [
+      "人気だ",
+      "人気の",
+      "人気な",
+      "人気"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "〜らしい (es scheint) wird direkt an ein Nomen angehängt, ohne な oder だ.",
+    "answer_sentence_ja": "この店はいつも人がならんでいるから、人気らしいです。",
+    "answer_sentence_de": "Vor diesem Laden stehen immer Leute Schlange, also scheint er beliebt zu sein."
+  },
+  {
+    "id": "bonus_n4de_004",
+    "grammar_point": "〜てみる",
+    "question_ja": "新しいレストランに（　　）みたいです。",
+    "choices": [
+      "行く",
+      "行って",
+      "行った",
+      "行きます"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "〜てみる (etwas ausprobieren) wird an die -te-Form des Verbs angehängt.",
+    "answer_sentence_ja": "新しいレストランに行ってみたいです。",
+    "answer_sentence_de": "Ich möchte versuchen, in das neue Restaurant zu gehen."
+  },
+  {
+    "id": "bonus_n4de_005",
+    "grammar_point": "〜てしまう",
+    "question_ja": "大事なしょるいを（　　）しまいました。",
+    "choices": [
+      "なくした",
+      "なくす",
+      "なくして",
+      "なくさない"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "〜てしまう (etwas tun, oft mit Bedauern) wird an die -te-Form des Verbs angehängt.",
+    "answer_sentence_ja": "大事なしょるいを、なくしてしまいました。",
+    "answer_sentence_de": "Ich habe ein wichtiges Dokument verloren."
+  },
+  {
+    "id": "bonus_n4de_006",
+    "grammar_point": "〜のに",
+    "question_ja": "やくそくした（　　）、かれは来ませんでした。",
+    "choices": [
+      "のに",
+      "と",
+      "から",
+      "ので"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "のに (obwohl) drückt Überraschung über ein unerwartetes Ergebnis aus.",
+    "answer_sentence_ja": "やくそくしたのに、かれは来ませんでした。",
+    "answer_sentence_de": "Obwohl er es versprochen hatte, ist er nicht gekommen."
+  },
+  {
+    "id": "bonus_n4de_007",
+    "grammar_point": "〜し",
+    "question_ja": "このアパートはやすい（　　）、えきにも近いです。",
+    "choices": [
+      "けど",
+      "と",
+      "のに",
+      "し"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "し zählt Gründe auf, mit der Nuance von „und außerdem, obendrein“.",
+    "answer_sentence_ja": "このアパートはやすいし、えきにも近いです。",
+    "answer_sentence_de": "Diese Wohnung ist billig, und sie ist auch nah am Bahnhof."
+  },
+  {
+    "id": "bonus_n4de_008",
+    "grammar_point": "〜ほど〜ない",
+    "question_ja": "きょうは、きのう（　　）あつくないです。",
+    "choices": [
+      "までは",
+      "ぐらい",
+      "とは",
+      "ほど"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "〜ほど〜ない drückt „nicht so ... wie ...“ aus.",
+    "answer_sentence_ja": "きょうは、きのうほどあつくないです。",
+    "answer_sentence_de": "Heute ist es nicht so heiß wie gestern."
+  },
+  {
+    "id": "bonus_n4de_009",
+    "grammar_point": "〜と（仮定・条件）",
+    "question_ja": "このボタンをおす（　　）、ドアが開きます。",
+    "choices": [
+      "なら",
+      "と",
+      "たら",
+      "ば"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "〜と drückt eine natürliche, zwangsläufige Folge aus: Immer wenn A geschieht, geschieht auch B.",
+    "answer_sentence_ja": "このボタンをおすと、ドアが開きます。",
+    "answer_sentence_de": "Wenn man diesen Knopf drückt, öffnet sich die Tür."
+  },
+  {
+    "id": "bonus_n4de_010",
+    "grammar_point": "〜たら",
+    "question_ja": "もし雨が（　　）、しあいはちゅうしになります。",
+    "choices": [
+      "ふったら",
+      "ふるなら",
+      "ふると",
+      "ふれば"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "もし〜たら ist die im Gespräch gebräuchlichste Kombination für eine hypothetische Bedingung.",
+    "answer_sentence_ja": "もし雨がふったら、しあいはちゅうしになります。",
+    "answer_sentence_de": "Falls es regnet, wird das Spiel abgesagt."
+  },
+  {
+    "id": "bonus_n4de_011",
+    "grammar_point": "疑問詞＋か",
+    "question_ja": "れいぞうこに（　　）あるかもしれません。",
+    "choices": [
+      "何と",
+      "何が",
+      "何か",
+      "何も"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "Fragewort + か bildet einen unbestimmten Ausdruck: „etwas, jemand“.",
+    "answer_sentence_ja": "れいぞうこに何かあるかもしれません。",
+    "answer_sentence_de": "Vielleicht ist etwas im Kühlschrank."
+  },
+  {
+    "id": "bonus_n4de_012",
+    "grammar_point": "疑問詞＋も",
+    "question_ja": "きょうは（　　）食べたくないです。",
+    "choices": [
+      "何も",
+      "何を",
+      "何か",
+      "何が"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "Fragewort + も mit einer Verneinung drückt eine vollständige Verneinung aus: „gar nichts“.",
+    "answer_sentence_ja": "きょうは何も食べたくないです。",
+    "answer_sentence_de": "Heute möchte ich gar nichts essen."
+  },
+  {
+    "id": "bonus_n4de_013",
+    "grammar_point": "〜がる",
+    "question_ja": "むすめは、新しいかばんを（　　）います。",
+    "choices": [
+      "ほしがる",
+      "ほしがって",
+      "ほしいで",
+      "ほしくて"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "〜がる beschreibt, dass eine dritte Person Anzeichen eines Gefühls zeigt (hier: etwas haben wollen).",
+    "answer_sentence_ja": "むすめは、新しいかばんをほしがっています。",
+    "answer_sentence_de": "Meine Tochter möchte eine neue Tasche haben."
+  },
+  {
+    "id": "bonus_n4de_014",
+    "grammar_point": "〜たがる",
+    "question_ja": "むすこは、いつもテレビを（　　）ます。",
+    "choices": [
+      "見る",
+      "見たくて",
+      "見たがり",
+      "見たい"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "〜たがる beschreibt, dass eine dritte Person Anzeichen zeigt, etwas tun zu wollen.",
+    "answer_sentence_ja": "むすこは、いつもテレビを見たがります。",
+    "answer_sentence_de": "Mein Sohn möchte immer fernsehen."
+  },
+  {
+    "id": "bonus_n4de_015",
+    "grammar_point": "〜かもしれない",
+    "question_ja": "あしたはゆきが（　　）かもしれません。",
+    "choices": [
+      "ふった",
+      "ふる",
+      "ふって",
+      "ふります"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "かもしれません (vielleicht) wird an die Grundform des Verbs angehängt.",
+    "answer_sentence_ja": "あしたはゆきがふるかもしれません。",
+    "answer_sentence_de": "Morgen könnte es schneien."
+  },
+  {
+    "id": "bonus_n4de_016",
+    "grammar_point": "〜てもらえますか",
+    "question_ja": "すみませんが、まどを（　　）もらえますか。",
+    "choices": [
+      "しめて",
+      "しめます",
+      "しめた",
+      "しめる"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜てもらえますか ist eine höfliche Bitte und wird an die -te-Form des Verbs angehängt.",
+    "answer_sentence_ja": "すみませんが、まどをしめてもらえますか。",
+    "answer_sentence_de": "Entschuldigung, könnten Sie das Fenster schließen?"
+  },
+  {
+    "id": "bonus_n4de_017",
+    "grammar_point": "〜という",
+    "question_ja": "「もったいない」（　　）ことばを知っていますか。",
+    "choices": [
+      "との",
+      "とも",
+      "という",
+      "とは"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "〜という führt einen Namen oder ein Wort ein, das der Zuhörer möglicherweise nicht kennt.",
+    "answer_sentence_ja": "「もったいない」ということばを知っていますか。",
+    "answer_sentence_de": "Kennst du das Wort „mottainai“?"
+  },
+  {
+    "id": "bonus_n4de_018",
+    "grammar_point": "〜場合",
+    "question_ja": "雨がふった（　　）は、えんそくをやめます。",
+    "choices": [
+      "とき",
+      "うち",
+      "ところ",
+      "場合"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "場合 drückt eine Annahme über eine bestimmte Situation aus: „für den Fall, dass...“.",
+    "answer_sentence_ja": "雨がふった場合は、えんそくをやめます。",
+    "answer_sentence_de": "Falls es regnet, sagen wir den Ausflug ab."
+  }
+]

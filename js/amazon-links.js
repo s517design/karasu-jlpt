@@ -224,6 +224,28 @@ const BOOKS = {
     title: "Anthologie des récits japonais : avec texte original en japonais",
     lang: "fr",
   },
+  // ドイツ語版（JLPT Grammatik und Praxis）。他言語版とは別のKindle商品
+  // （別のASIN）なので、別のキーで管理する。ASINは発行後に差し替える。
+  n5de: {
+    asin: "PENDING_ASIN",
+    title: "JLPT N5 Grammatik und Praxis",
+    lang: "de",
+  },
+  n4de: {
+    asin: "PENDING_ASIN",
+    title: "JLPT N4 Grammatik und Praxis",
+    lang: "de",
+  },
+  n3de: {
+    asin: "PENDING_ASIN",
+    title: "JLPT N3 Grammatik und Praxis",
+    lang: "de",
+  },
+  n2de: {
+    asin: "PENDING_ASIN",
+    title: "JLPT N2 Grammatik und Praxis",
+    lang: "de",
+  },
 };
 
 // 言語コード（navigator.languageの値）→ Amazonの国別ドメイン
@@ -367,6 +389,7 @@ const COVER_ALT_LABEL = {
   pt: "Capa do livro",
   en: "Book cover",
   fr: "Couverture du livre",
+  de: "Buchcover",
 };
 
 // ページ内の <h3 data-book-title="n2"></h3> のような要素に、

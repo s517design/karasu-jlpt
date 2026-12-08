@@ -1,0 +1,482 @@
+[
+  {
+    "id": "orig_n5_001",
+    "grammar_point": "〜てもいいです",
+    "question_ja": "テレビを（　　）もいいですか。",
+    "choices": [
+      "見る",
+      "見て",
+      "見ます",
+      "見ない"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "~てもいいです bittet um oder erteilt eine Erlaubnis. Das Verb steht in der -te-Form, daher ist 見て richtig.",
+    "answer_sentence_ja": "テレビを見てもいいですか。",
+    "answer_sentence_de": "Darf ich fernsehen?"
+  },
+  {
+    "id": "orig_n5_002",
+    "grammar_point": "〜は〜です",
+    "question_ja": "わたしの　名前（　　）たなかです。",
+    "choices": [
+      "は",
+      "が",
+      "を",
+      "に"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "Das Thema eines Satzes wird mit は markiert. Hier ist „mein Name“ das Thema, daher ist は richtig.",
+    "answer_sentence_ja": "わたしの名前はたなかです。",
+    "answer_sentence_de": "Mein Name ist Tanaka."
+  },
+  {
+    "id": "orig_n5_003",
+    "grammar_point": "〜は〜で〜です",
+    "question_ja": "父は　いしゃ（　　）、母はきょうしです。",
+    "choices": [
+      "で",
+      "と",
+      "や",
+      "も"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "Um zwei です-Satzteile zu verbinden, steht vor dem Komma で. と, や und も passen hier nicht.",
+    "answer_sentence_ja": "父はいしゃで、母はきょうしです。",
+    "answer_sentence_de": "Mein Vater ist Arzt, und meine Mutter ist Lehrerin."
+  },
+  {
+    "id": "orig_n5_004",
+    "grammar_point": "〜や（並立）",
+    "question_ja": "テーブルの上に　りんご（　　）バナナがあります。",
+    "choices": [
+      "や",
+      "と",
+      "も",
+      "か"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "や verbindet Beispiele, ohne eine vollständige Liste zu geben („Dinge wie A und B“). と würde eine abgeschlossene, vollständige Liste andeuten.",
+    "answer_sentence_ja": "テーブルの上にりんごやバナナがあります。",
+    "answer_sentence_de": "Auf dem Tisch liegen Äpfel, Bananen und Ähnliches."
+  },
+  {
+    "id": "orig_n5_005",
+    "grammar_point": "でも",
+    "question_ja": "つかれたから、ジュース（　　）飲みませんか。",
+    "choices": [
+      "でも",
+      "とか",
+      "には",
+      "から"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "Hier schlägt でも eine Option unter mehreren möglichen vor („Saft oder so etwas“); es ist nicht das gegensätzliche でも.",
+    "answer_sentence_ja": "つかれたから、ジュースでも飲みませんか。",
+    "answer_sentence_de": "Da ich müde bin, wollen wir nicht Saft oder so etwas trinken?"
+  },
+  {
+    "id": "orig_n5_006",
+    "grammar_point": "〜ちゅう",
+    "question_ja": "今、テスト（　　）です。",
+    "choices": [
+      "中",
+      "間",
+      "時",
+      "前"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜中 (ちゅう) wird direkt an ein Nomen angehängt und bedeutet „mitten in“. 間・時・前 werden nicht auf diese Weise verwendet.",
+    "answer_sentence_ja": "今、テスト中です。",
+    "answer_sentence_de": "Wir sind gerade mitten in einem Test."
+  },
+  {
+    "id": "orig_n5_007",
+    "grammar_point": "少し",
+    "question_ja": "今日は少し（　　）ですね。",
+    "choices": [
+      "さむい",
+      "さむく",
+      "さむかった",
+      "さむくない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "少し bezieht sich auf die Grundform des Adjektivs (さむい) vor です. さむく würde eine andere Struktur erfordern.",
+    "answer_sentence_ja": "今日は少しさむいですね。",
+    "answer_sentence_de": "Es ist heute ein bisschen kalt, nicht wahr?"
+  },
+  {
+    "id": "orig_n5_008",
+    "grammar_point": "〜ませんか",
+    "question_ja": "しゅうまつ、いっしょにプールに（　　）。",
+    "choices": [
+      "行きませんか",
+      "行きます",
+      "行って",
+      "行かない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜ませんか lädt jemanden ein, etwas gemeinsam zu tun. 行きませんか ist die richtige Einladung.",
+    "answer_sentence_ja": "しゅうまつ、いっしょにプールに行きませんか。",
+    "answer_sentence_de": "Wollen wir am Wochenende zusammen ins Schwimmbad gehen?"
+  },
+  {
+    "id": "orig_n5_009",
+    "grammar_point": "〜てから",
+    "question_ja": "ばんごはんを（　　）から、おふろに入ります。",
+    "choices": [
+      "食べて",
+      "食べる",
+      "食べます",
+      "食べた"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜てから zeigt die Reihenfolge zweier Handlungen an. Das Verb steht in der -te-Form: 食べて。",
+    "answer_sentence_ja": "ばんごはんを食べてから、おふろに入ります。",
+    "answer_sentence_de": "Nachdem ich zu Abend gegessen habe, nehme ich ein Bad."
+  },
+  {
+    "id": "orig_n5_010",
+    "grammar_point": "〜なくてもいいです",
+    "question_ja": "あしたは　しごとに（　　）。",
+    "choices": [
+      "行かなくてもいいです",
+      "行ってもいいです",
+      "行きたいです",
+      "行きました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜なくてもいいです sagt, dass etwas nicht verpflichtend ist. 行ってもいいです würde eine Erlaubnis bedeuten, nicht das Fehlen einer Verpflichtung.",
+    "answer_sentence_ja": "あしたはしごとに行かなくてもいいです。",
+    "answer_sentence_de": "Ich muss morgen nicht zur Arbeit gehen."
+  },
+  {
+    "id": "orig_n5_011",
+    "grammar_point": "どうやって",
+    "question_ja": "これは（　　）読みますか。",
+    "choices": [
+      "どうやって",
+      "どうして",
+      "どのぐらい",
+      "どんな"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "どうやって fragt nach der Methode („auf welche Weise“). どうして fragt nach dem Grund.",
+    "answer_sentence_ja": "これはどうやって読みますか。",
+    "answer_sentence_de": "Wie liest man das?"
+  },
+  {
+    "id": "orig_n5_012",
+    "grammar_point": "〜はどうですか",
+    "question_ja": "たんじょうびのプレゼントに、この花（　　）。",
+    "choices": [
+      "はどうですか",
+      "をください",
+      "がいいです",
+      "にします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜はどうですか schlägt etwas vor und fragt nach der Meinung der anderen Person.",
+    "answer_sentence_ja": "たんじょうびのプレゼントに、この花はどうですか。",
+    "answer_sentence_de": "Was hältst du von diesen Blumen als Geburtstagsgeschenk?"
+  },
+  {
+    "id": "orig_n5_013",
+    "grammar_point": "〜てはいけません",
+    "question_ja": "としょかんで　おおきい　こえで（　　）はいけません。",
+    "choices": [
+      "はなして",
+      "はなします",
+      "はなしたい",
+      "はなす"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "-te-Form + はいけません = Verbot. „はなします“ (sprechen) → „はなして“。",
+    "answer_sentence_ja": "としょかんでおおきいこえで話してはいけません。",
+    "answer_sentence_de": "Man darf in der Bibliothek nicht laut sprechen."
+  },
+  {
+    "id": "orig_n5_014",
+    "grammar_point": "〜たいです",
+    "question_ja": "つかれたので、はやく（　　）です。",
+    "choices": [
+      "休みたい",
+      "休みます",
+      "休んで",
+      "休む"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "-masu-Stamm + たいです = einen Wunsch ausdrücken。„休みます“→„休みたい“。",
+    "answer_sentence_ja": "つかれたので、はやく休みたいです。",
+    "answer_sentence_de": "Da ich müde bin, möchte ich mich bald ausruhen."
+  },
+  {
+    "id": "orig_n5_015",
+    "grammar_point": "〜ないでください",
+    "question_ja": "この　へやで　しゃしんを（　　）ください。",
+    "choices": [
+      "とらないで",
+      "とって",
+      "とります",
+      "とらなくて"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "-nai-Form + でください = eine negative Bitte (jemanden bitten, etwas nicht zu tun)。",
+    "answer_sentence_ja": "このへやでしゃしんをとらないでください。",
+    "answer_sentence_de": "Bitte mach keine Fotos in diesem Zimmer."
+  },
+  {
+    "id": "orig_n5_016",
+    "grammar_point": "〜ましょう",
+    "question_ja": "つぎの　駅で（　　）。",
+    "choices": [
+      "おりましょう",
+      "おります",
+      "おりて",
+      "おりた"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "-masu-Stamm + ましょう = eine Einladung/Vorschlag („lass uns ...“)。",
+    "answer_sentence_ja": "つぎの駅でおりましょう。",
+    "answer_sentence_de": "Lass uns am nächsten Bahnhof aussteigen."
+  },
+  {
+    "id": "orig_n5_017",
+    "grammar_point": "〜も（同類・並立）",
+    "question_ja": "たなかさん（　　）、やまださんも　きました。",
+    "choices": [
+      "も",
+      "は",
+      "が",
+      "を"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "も bedeutet „auch“ und wird verwendet, um ein weiteres ähnliches Element anzugeben。",
+    "answer_sentence_ja": "たなかさんも、やまださんもきました。",
+    "answer_sentence_de": "Sowohl Herr Tanaka als auch Herr Yamada sind gekommen."
+  },
+  {
+    "id": "orig_n5_018",
+    "grammar_point": "〜が（逆接）",
+    "question_ja": "この店はやすいです（　　）、あまりおいしくないです。",
+    "choices": [
+      "が",
+      "し",
+      "て",
+      "と"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "が bedeutet „aber“, eine gegensätzliche Konjunktion zwischen zwei Satzteilen。",
+    "answer_sentence_ja": "この店はやすいですが、あまりおいしくないです。",
+    "answer_sentence_de": "Dieses Geschäft ist billig, aber es schmeckt nicht besonders gut."
+  },
+  {
+    "id": "orig_n5_019",
+    "grammar_point": "〜しか〜ない",
+    "question_ja": "さいふに　ひゃくえん（　　）ありません。",
+    "choices": [
+      "しか",
+      "だけ",
+      "も",
+      "ぐらい"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "しか + verneinte Form = „nur/nichts außer“, betont eine geringe Menge。",
+    "answer_sentence_ja": "さいふにひゃくえんしかありません。",
+    "answer_sentence_de": "Ich habe nur hundert Yen im Portemonnaie."
+  },
+  {
+    "id": "orig_n5_020",
+    "grammar_point": "〜まえ",
+    "question_ja": "ごはんを　たべる（　　）、てを　あらいます。",
+    "choices": [
+      "まえに",
+      "あとで",
+      "とき",
+      "ながら"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "Grundform des Verbs + まえに = „bevor man etwas tut“。",
+    "answer_sentence_ja": "ごはんをたべるまえに、てをあらいます。",
+    "answer_sentence_de": "Bevor ich esse, wasche ich mir die Hände."
+  },
+  {
+    "id": "orig_n5_021",
+    "grammar_point": "けれども",
+    "question_ja": "たかいです（　　）、かいます。",
+    "choices": [
+      "けれども",
+      "から",
+      "ので",
+      "し"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "けれども bedeutet „obwohl/aber“ (eine etwas förmlichere Form als が)。",
+    "answer_sentence_ja": "たかいですけれども、かいます。",
+    "answer_sentence_de": "Obwohl es teuer ist, kaufe ich es."
+  },
+  {
+    "id": "orig_n5_022",
+    "grammar_point": "それで",
+    "question_ja": "雨が　ふりました。（　　）、うちに　いました。",
+    "choices": [
+      "それで",
+      "それから",
+      "でも",
+      "しかし"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "それで bedeutet „deshalb“ und verbindet eine Ursache mit ihrer Folge zwischen zwei Sätzen。",
+    "answer_sentence_ja": "雨がふりました。それで、うちにいました。",
+    "answer_sentence_de": "Es hat geregnet. Deshalb bin ich zu Hause geblieben."
+  },
+  {
+    "id": "orig_n5_023",
+    "grammar_point": "〜たち",
+    "question_ja": "こども（　　）は　こうえんで　あそんでいます。",
+    "choices": [
+      "たち",
+      "ら",
+      "がた",
+      "かた"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "Nomen + たち markiert den Plural, besonders bei Personen。",
+    "answer_sentence_ja": "こどもたちはこうえんであそんでいます。",
+    "answer_sentence_de": "Die Kinder spielen im Park."
+  },
+  {
+    "id": "orig_n5_024",
+    "grammar_point": "〜てください",
+    "question_ja": "すみませんが、まどを（　　）ください。",
+    "choices": [
+      "あけて",
+      "あけます",
+      "あける",
+      "あけた"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "-te-Form + ください = eine höfliche Bitte (etwas zu tun)。",
+    "answer_sentence_ja": "すみませんが、まどをあけてください。",
+    "answer_sentence_de": "Entschuldigung, bitte öffnen Sie das Fenster."
+  },
+  {
+    "id": "orig_n5_025",
+    "grammar_point": "〜でしょう",
+    "question_ja": "あした　雨が（　　）でしょう。",
+    "choices": [
+      "ふる",
+      "ふります",
+      "ふって",
+      "ふった"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "Grundform + でしょう = eine Vorhersage oder Vermutung ausdrücken。",
+    "answer_sentence_ja": "あした雨がふるでしょう。",
+    "answer_sentence_de": "Morgen wird es wahrscheinlich regnen."
+  },
+  {
+    "id": "orig_n5_026",
+    "grammar_point": "〜から（原因）",
+    "question_ja": "さむい（　　）、まどを　しめました。",
+    "choices": [
+      "から",
+      "とき",
+      "なら",
+      "ながら"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "Grundform + から = „weil“, gibt den Grund für die folgende Handlung an。",
+    "answer_sentence_ja": "さむいから、まどをしめました。",
+    "answer_sentence_de": "Da es kalt war, habe ich das Fenster geschlossen."
+  },
+  {
+    "id": "orig_n5_027",
+    "grammar_point": "〜ながら",
+    "question_ja": "おんがくを　（　　）、べんきょうします。",
+    "choices": [
+      "ききながら",
+      "きいて",
+      "きいたり",
+      "きけば"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "-masu-Stamm + ながら = zwei Handlungen gleichzeitig ausführen。",
+    "answer_sentence_ja": "おんがくをききながら、べんきょうします。",
+    "answer_sentence_de": "Ich lerne, während ich Musik höre."
+  },
+  {
+    "id": "orig_n5_028",
+    "grammar_point": "〜たり〜たりする",
+    "question_ja": "しゅうまつは　本を　読んだり　えいがを　（　　）します。",
+    "choices": [
+      "みたり",
+      "みる",
+      "みて",
+      "みた"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "-ta-Form + り + -ta-Form + り + する = repräsentative Handlungen aufzählen。",
+    "answer_sentence_ja": "しゅうまつは本を読んだりえいがをみたりします。",
+    "answer_sentence_de": "Am Wochenende lese ich Bücher, schaue Filme und Ähnliches."
+  },
+  {
+    "id": "orig_n5_029",
+    "grammar_point": "〜なければならない",
+    "question_ja": "あした　テストが　あるので、べんきょうし（　　）。",
+    "choices": [
+      "なければなりません",
+      "たいです",
+      "てください",
+      "ながら"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "-nai-Form (なければ) + なりません = eine Verpflichtung (etwas, das getan werden muss)。",
+    "answer_sentence_ja": "あしたテストがあるので、べんきょうしなければなりません。",
+    "answer_sentence_de": "Da ich morgen einen Test habe, muss ich lernen."
+  },
+  {
+    "id": "orig_n5_030",
+    "grammar_point": "〜んです・〜のです",
+    "question_ja": "A：どうして　学校を　やすんだんですか。B：あたまが　いたかった（　　）。",
+    "choices": [
+      "んです",
+      "です",
+      "ですね",
+      "でしょう"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "Grundform + んです = eine Erklärung oder einen Grund angeben (eine natürliche Antwort auf „warum“)。",
+    "answer_sentence_ja": "あたまがいたかったんです。",
+    "answer_sentence_de": "Es ist, weil mir der Kopf wehgetan hat."
+  }
+]

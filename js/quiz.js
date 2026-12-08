@@ -24,9 +24,14 @@ const LEVEL_LABELS = {
   n4fr: "N4",
   n3fr: "N3",
   n2fr: "N2",
+  n5de: "N5",
+  n4de: "N4",
+  n3de: "N3",
+  n2de: "N2",
 };
 // "n5en"/"n4en"/"n3en" are the English-language bonus sets, "n5pt"/"n4pt"/"n2pt"
-// are the Portuguese ones and "n5fr"/"n4fr"/"n3fr"/"n2fr" are the French ones (data/bonus_{level}.json,
+// are the Portuguese ones, "n5fr"/"n4fr"/"n3fr"/"n2fr" are the French ones and
+// "n5de"/"n4de"/"n3de"/"n2de" are the German ones (data/bonus_{level}.json,
 // answer_sentence_{lang}/explanation_{lang} fields) - every other level/type
 // is Spanish-only. Mapping each bonus level to its language here, rather
 // than adding a per-question language field, keeps adding a future language
@@ -45,6 +50,10 @@ const LANG_BY_LEVEL = {
   n4fr: "fr",
   n3fr: "fr",
   n2fr: "fr",
+  n5de: "de",
+  n4de: "de",
+  n3de: "de",
+  n2de: "de",
 };
 
 // All the UI text that varies by language, keyed the same way as
@@ -250,6 +259,54 @@ const UI_STRINGS = {
     placementRecommendMessage: (label) => `Nous te recommandons de commencer au niveau ${label}.`,
     placementStartBtn: (label) => `Commencer au niveau ${label} →`,
   },
+  de: {
+    progress: (n, total) => `Frage ${n} / ${total}`,
+    nextBtn: (isLast) => (isLast ? "Ergebnis ansehen" : "Nächste Frage →"),
+    reviewCompleteTitle: "Wiederholung abgeschlossen!",
+    reviewCompleteMessage: (total) =>
+      `Du hast ${total} Frage${total === 1 ? "" : "n"} wiederholt, die du zuvor falsch hattest. Weiter so!`,
+    bonusCompleteTitleHTML: 'Du hast die Bonus-Probeprüfung <span data-level-label></span> abgeschlossen!',
+    ranks: [
+      { min: 0.8, label: "🐦‍⬛ Erfahrene Krähe", message: "Du fliegst hoch: Du beherrschst den größten Teil dieser Etappe. Weiter so, dann gehört dir auch das nächste Niveau." },
+      { min: 0.5, label: "Krähe im Flug", message: "Guter Rhythmus. Mit etwas mehr Übung wird dich dieses Niveau nicht mehr auf die Probe stellen." },
+      { min: 0, label: "Krähe im Nest", message: "Es liegt noch neues Terrain vor dir. Wie jeder gute Flug beginnt es Schritt für Schritt - lass uns gemeinsam die Grundlagen festigen." },
+    ],
+    reviewBoxMessage: (count) =>
+      `Du hast ${count} Frage${count === 1 ? "" : "n"} falsch beantwortet. Sie zu wiederholen hilft, sie dir besser einzuprägen.`,
+    reviewBtn: (count) => `Meine ${count} Fehler wiederholen`,
+    bonusShareText: (score, total, label) => `Ich habe ${score}/${total} in der JLPT-${label}-Bonus-Probeprüfung von Karasu erreicht.`,
+    copiedText: "Kopiert! Füge es ein, wo du es teilen möchtest",
+    shareBtnDefault: "Mein Ergebnis teilen",
+    copyFailedText: "Kopieren fehlgeschlagen, bitte manuell kopieren",
+    tryAnotherLevel: "← Ein anderes Niveau ausprobieren",
+    bonusDocTitle: (label) => `Bonus-Probeprüfung ${label} — Karasu`,
+    resultTitleHTML: {
+      vocab: 'Du hast den Wortschatz von <span data-level-label></span> abgeschlossen!',
+      grammar: 'Du hast das Niveau <span data-level-label></span> abgeschlossen!',
+    },
+    buyCtaTextHTML: {
+      vocab: 'Dies war nur ein Beispiel. Das Buch deckt das gesamte Niveau <strong data-level-label></strong> ab: Wortschatz, Kanji und Grammatik ausführlich erklärt, mit 3 vollständigen Probeprüfungen.',
+      grammar: 'Dies war nur ein Beispiel. Das Buch deckt das gesamte Niveau <strong data-level-label></strong> ab: jeder Grammatikpunkt ausführlich erklärt, im formellen und informellen Register, mit 3 vollständigen Probeprüfungen.',
+    },
+    practiceShareText: (score, total, label, type) => {
+      const topic = type === "vocab" ? "Wortschatz" : "Grammatik";
+      return `Ich habe ${score}/${total} im JLPT-${label}-${topic}-Training von Karasu erreicht. Probier es auch!`;
+    },
+    nextLevelBtn: (label) => `Niveau ${label} ausprobieren →`,
+    docTitle: {
+      vocab: (label) => `Wortschatz und Kanji ${label} — Karasu`,
+      grammar: (label) => `JLPT-${label}-Training — Karasu`,
+    },
+    courseTopic: { vocab: "Wortschatz und Kanji", grammar: "Grammatiktraining" },
+    courseDescription: (topic, label) =>
+      `Kostenloses ${topic.toLowerCase()}-Quiz für das JLPT-Niveau ${label}, mit zweisprachigen Erklärungen auf Japanisch und Deutsch.`,
+    placementDocTitle: "Niveau-Diagnose — Karasu",
+    placementResultTitle: "Dein Diagnoseergebnis",
+    placementAllPerfectMessage:
+      "Du hast alles richtig beantwortet! Probiere das Niveau N2, um dich wirklich auf die Probe zu stellen.",
+    placementRecommendMessage: (label) => `Wir empfehlen dir, mit Niveau ${label} zu beginnen.`,
+    placementStartBtn: (label) => `Mit Niveau ${label} beginnen →`,
+  },
 };
 // レベルアップの順番（N5が一番やさしく、N2が一番むずかしい）
 const NEXT_LEVEL = {
@@ -269,6 +326,10 @@ const NEXT_LEVEL = {
   n4fr: "n3fr",
   n3fr: "n2fr",
   n2fr: null,
+  n5de: "n4de",
+  n4de: "n3de",
+  n3de: "n2de",
+  n2de: null,
 };
 // 診断モード（?placement=1）は本のある言語ごとに別々の4レベルを使う。
 // URLにlevelパラメータが無いので、パス（/pt/ や /en/ 配下かどうか）で言語を判定する。
@@ -277,6 +338,7 @@ const PLACEMENT_LEVELS_BY_LANG = {
   pt: ["n5pt", "n4pt", "n3pt", "n2pt"],
   en: ["n5en", "n4en", "n3en", "n2en"],
   fr: ["n5fr", "n4fr", "n3fr", "n2fr"],
+  de: ["n5de", "n4de", "n3de", "n2de"],
 };
 const PLACEMENT_QUESTIONS_PER_LEVEL = 2;
 
@@ -284,6 +346,7 @@ function getPlacementLang() {
   if (window.location.pathname.startsWith("/pt/")) return "pt";
   if (window.location.pathname.startsWith("/en/")) return "en";
   if (window.location.pathname.startsWith("/fr/")) return "fr";
+  if (window.location.pathname.startsWith("/de/")) return "de";
   return "es";
 }
 // 各レベルの問題プールは30問。毎回ランダムに12問だけ出題することで、

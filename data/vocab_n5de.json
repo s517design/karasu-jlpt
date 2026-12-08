@@ -1,0 +1,482 @@
+[
+  {
+    "id": "vocab_n5_001",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "のどがかわいたので、水を【飲みました】。",
+    "choices": [
+      "のみました",
+      "のりました",
+      "よみました",
+      "たのみました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「飲む」wird「のむ」gelesen. Nicht mit「乗る(のる)」oder「読む(よむ)」verwechseln.",
+    "answer_sentence_ja": "のどがかわいたので、水を飲みました。",
+    "answer_sentence_de": "Da ich durstig war, habe ich Wasser getrunken."
+  },
+  {
+    "id": "vocab_n5_002",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "駅まで【車】でいきます。",
+    "choices": [
+      "くるま",
+      "でんしゃ",
+      "じどうしゃ",
+      "じてんしゃ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "Die kun-Lesung von「車」ist「くるま」.",
+    "answer_sentence_ja": "駅まで車でいきます。",
+    "answer_sentence_de": "Ich fahre mit dem Auto zum Bahnhof."
+  },
+  {
+    "id": "vocab_n5_003",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "これは【大きい】いえです。",
+    "choices": [
+      "おおきい",
+      "だいきい",
+      "おおいきい",
+      "たいきい"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「大きい」wird「おおきい」gelesen.",
+    "answer_sentence_ja": "これは大きいいえです。",
+    "answer_sentence_de": "Das ist ein großes Haus."
+  },
+  {
+    "id": "vocab_n5_004",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "【白い】ねこがいます。",
+    "choices": [
+      "しろい",
+      "はくい",
+      "しらい",
+      "びゃくい"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「白い」wird「しろい」gelesen. Nicht mit der on-Lesung「ハク」verwechseln.",
+    "answer_sentence_ja": "白いねこがいます。",
+    "answer_sentence_de": "Da ist eine weiße Katze."
+  },
+  {
+    "id": "vocab_n5_005",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "この山はとても【高い】です。",
+    "choices": [
+      "たかい",
+      "こうい",
+      "たけい",
+      "たかかい"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「高い」wird「たかい」gelesen.",
+    "answer_sentence_ja": "この山はとても高いです。",
+    "answer_sentence_de": "Dieser Berg ist sehr hoch."
+  },
+  {
+    "id": "vocab_n5_006",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "これは【古い】本です。",
+    "choices": [
+      "ふるい",
+      "こい",
+      "ふうるい",
+      "こきゅうい"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「古い」wird「ふるい」gelesen.",
+    "answer_sentence_ja": "これは古い本です。",
+    "answer_sentence_de": "Das ist ein altes Buch."
+  },
+  {
+    "id": "vocab_n5_007",
+    "grammar_point": "ことばの意味",
+    "question_ja": "たばこを【すいます】。",
+    "choices": [
+      "rauchen",
+      "trinken",
+      "essen",
+      "schneiden"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「すう」bedeutet „rauchen / einatmen“.",
+    "answer_sentence_ja": "たばこをすいます。",
+    "answer_sentence_de": "Ich rauche eine Zigarette."
+  },
+  {
+    "id": "vocab_n5_008",
+    "grammar_point": "ことばの意味",
+    "question_ja": "車をここに【とめます】。",
+    "choices": [
+      "parken",
+      "fahren",
+      "waschen",
+      "kaufen"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「とめる」bedeutet „anhalten / parken“.",
+    "answer_sentence_ja": "車をここにとめます。",
+    "answer_sentence_de": "Ich parke das Auto hier."
+  },
+  {
+    "id": "vocab_n5_009",
+    "grammar_point": "ことばの意味",
+    "question_ja": "今日は【いそがしい】です。",
+    "choices": [
+      "beschäftigt",
+      "frei",
+      "traurig",
+      "glücklich"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「いそがしい」bedeutet „beschäftigt“.",
+    "answer_sentence_ja": "今日はいそがしいです。",
+    "answer_sentence_de": "Ich bin heute beschäftigt."
+  },
+  {
+    "id": "vocab_n5_010",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このへやは【しずか】です。",
+    "choices": [
+      "ruhig",
+      "laut",
+      "schmutzig",
+      "sauber"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「しずかな」bedeutet „ruhig / still“.",
+    "answer_sentence_ja": "このへやはしずかです。",
+    "answer_sentence_de": "Dieses Zimmer ist ruhig."
+  },
+  {
+    "id": "vocab_n5_011",
+    "grammar_point": "ことばの意味",
+    "question_ja": "そこは【あぶない】ですよ。",
+    "choices": [
+      "gefährlich",
+      "sicher",
+      "bequem",
+      "langweilig"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「あぶない」bedeutet „gefährlich“.",
+    "answer_sentence_ja": "そこはあぶないですよ。",
+    "answer_sentence_de": "Das ist gefährlich, weißt du."
+  },
+  {
+    "id": "vocab_n5_012",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このみせは【べんり】です。",
+    "choices": [
+      "praktisch",
+      "unpraktisch",
+      "teuer",
+      "billig"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「べんりな」bedeutet „praktisch“.",
+    "answer_sentence_ja": "このみせはべんりです。",
+    "answer_sentence_de": "Dieser Laden ist praktisch."
+  },
+  {
+    "id": "vocab_n5_013",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "あさごはんを【食べます】。",
+    "choices": [
+      "たべます",
+      "たてます",
+      "たへます",
+      "たいべます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「食べる」wird「たべる」gelesen.",
+    "answer_sentence_ja": "あさごはんを食べます。",
+    "answer_sentence_de": "Ich esse Frühstück."
+  },
+  {
+    "id": "vocab_n5_014",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "ともだちに【会います】。",
+    "choices": [
+      "あいます",
+      "かいます",
+      "あります",
+      "あわます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「会う」wird「あう」gelesen. Nicht mit「買う(かう)」verwechseln.",
+    "answer_sentence_ja": "ともだちに会います。",
+    "answer_sentence_de": "Ich treffe meinen Freund."
+  },
+  {
+    "id": "vocab_n5_015",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "名前を【言って】ください。",
+    "choices": [
+      "いって",
+      "ゆって",
+      "こって",
+      "げんって"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「言う」wird「いう」gelesen.",
+    "answer_sentence_ja": "名前を言ってください。",
+    "answer_sentence_de": "Bitte sag deinen Namen."
+  },
+  {
+    "id": "vocab_n5_016",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "学校に【行きます】。",
+    "choices": [
+      "いきます",
+      "おこないます",
+      "こうきます",
+      "ぎょうきます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「行く」wird「いく」gelesen. Dasselbe Kanji in「行う(おこなう)」hat eine andere Bedeutung.",
+    "answer_sentence_ja": "学校に行きます。",
+    "answer_sentence_de": "Ich gehe zur Schule."
+  },
+  {
+    "id": "vocab_n5_017",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "本を【買います】。",
+    "choices": [
+      "かいます",
+      "うります",
+      "かります",
+      "かえます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「買う」wird「かう」gelesen (kaufen).",
+    "answer_sentence_ja": "本を買います。",
+    "answer_sentence_de": "Ich kaufe ein Buch."
+  },
+  {
+    "id": "vocab_n5_018",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "てがみを【書きます】。",
+    "choices": [
+      "かきます",
+      "よみます",
+      "かえます",
+      "かします"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「書く」wird「かく」gelesen (schreiben).",
+    "answer_sentence_ja": "てがみを書きます。",
+    "answer_sentence_de": "Ich schreibe einen Brief."
+  },
+  {
+    "id": "vocab_n5_019",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "おんがくを【聞きます】。",
+    "choices": [
+      "ききます",
+      "きこえます",
+      "きえます",
+      "きかます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「聞く」wird「きく」gelesen (hören).",
+    "answer_sentence_ja": "おんがくを聞きます。",
+    "answer_sentence_de": "Ich höre Musik."
+  },
+  {
+    "id": "vocab_n5_020",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "いえを【出ます】。",
+    "choices": [
+      "でます",
+      "だします",
+      "ではます",
+      "しゅつます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「出る」wird「でる」gelesen (hinausgehen).",
+    "answer_sentence_ja": "いえを出ます。",
+    "answer_sentence_de": "Ich verlasse das Haus."
+  },
+  {
+    "id": "vocab_n5_021",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "今日、会社を【休みます】。",
+    "choices": [
+      "やすみます",
+      "やすいます",
+      "きゅうみます",
+      "はやみます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「休む」wird「やすむ」gelesen (sich ausruhen / fehlen).",
+    "answer_sentence_ja": "今日、会社を休みます。",
+    "answer_sentence_de": "Ich nehme mir heute frei von der Arbeit."
+  },
+  {
+    "id": "vocab_n5_022",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このへやは【あかるい】です。",
+    "choices": [
+      "hell",
+      "dunkel",
+      "klein",
+      "groß"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「あかるい」bedeutet „hell / fröhlich“.",
+    "answer_sentence_ja": "このへやはあかるいです。",
+    "answer_sentence_de": "Dieses Zimmer ist hell."
+  },
+  {
+    "id": "vocab_n5_023",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このりょうりは【おいしい】です。",
+    "choices": [
+      "lecker",
+      "hässlich",
+      "teuer",
+      "billig"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「おいしい」bedeutet „lecker“.",
+    "answer_sentence_ja": "このりょうりはおいしいです。",
+    "answer_sentence_de": "Dieses Essen ist lecker."
+  },
+  {
+    "id": "vocab_n5_024",
+    "grammar_point": "ことばの意味",
+    "question_ja": "てが【きたない】です。",
+    "choices": [
+      "schmutzig",
+      "sauber",
+      "nass",
+      "trocken"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「きたない」bedeutet „schmutzig“.",
+    "answer_sentence_ja": "てがきたないです。",
+    "answer_sentence_de": "Meine Hände sind schmutzig."
+  },
+  {
+    "id": "vocab_n5_025",
+    "grammar_point": "ことばの意味",
+    "question_ja": "今日は【たのしかった】です。",
+    "choices": [
+      "spaßig",
+      "langweilig",
+      "traurig",
+      "schwierig"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「たのしい」bedeutet „spaßig / angenehm“.",
+    "answer_sentence_ja": "今日はたのしかったです。",
+    "answer_sentence_de": "Heute hat Spaß gemacht."
+  },
+  {
+    "id": "vocab_n5_026",
+    "grammar_point": "ことばの意味",
+    "question_ja": "えきは【ちかい】です。",
+    "choices": [
+      "nah",
+      "weit",
+      "groß",
+      "klein"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「ちかい」bedeutet „nah“.",
+    "answer_sentence_ja": "えきはちかいです。",
+    "answer_sentence_de": "Der Bahnhof ist nah."
+  },
+  {
+    "id": "vocab_n5_027",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かのじょは【わかい】です。",
+    "choices": [
+      "jung",
+      "alt",
+      "groß",
+      "klein"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「わかい」bedeutet „jung“.",
+    "answer_sentence_ja": "かのじょはわかいです。",
+    "answer_sentence_de": "Sie ist jung."
+  },
+  {
+    "id": "vocab_n5_028",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かれはうたが【じょうず】です。",
+    "choices": [
+      "geschickt",
+      "schlecht",
+      "berühmt",
+      "seltsam"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「じょうずな」bedeutet „geschickt / gut in etwas“.",
+    "answer_sentence_ja": "かれはうたがじょうずです。",
+    "answer_sentence_de": "Er singt gut."
+  },
+  {
+    "id": "vocab_n5_029",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このまちは【にぎやか】です。",
+    "choices": [
+      "lebhaft",
+      "ruhig",
+      "gefährlich",
+      "schmutzig"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「にぎやかな」bedeutet „lebhaft / belebt“.",
+    "answer_sentence_ja": "このまちはにぎやかです。",
+    "answer_sentence_de": "Diese Stadt ist lebhaft."
+  },
+  {
+    "id": "vocab_n5_030",
+    "grammar_point": "ことばの意味",
+    "question_ja": "パスポートが【ひつよう】です。",
+    "choices": [
+      "notwendig",
+      "unnötig",
+      "teuer",
+      "billig"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「ひつような」bedeutet „notwendig“.",
+    "answer_sentence_ja": "パスポートがひつようです。",
+    "answer_sentence_de": "Ein Reisepass ist notwendig."
+  }
+]

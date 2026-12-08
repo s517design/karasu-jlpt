@@ -1,0 +1,290 @@
+[
+  {
+    "id": "bonus_n3de_001",
+    "grammar_point": "〜べきだ",
+    "question_ja": "人の悪口を言う（　　）。",
+    "choices": [
+      "はずがない",
+      "わけにはいかない",
+      "べきではない",
+      "ことはない"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "〜べきだ (sollte) wird an die Wörterbuchform eines Verbs angehängt, um eine starke, gesellschaftlich erwartete Pflicht auszudrücken; べきではない ist die Verneinung davon, „sollte nicht“.",
+    "answer_sentence_ja": "人の悪口を言うべきではない。",
+    "answer_sentence_de": "Man sollte nicht schlecht über andere Leute reden."
+  },
+  {
+    "id": "bonus_n3de_002",
+    "grammar_point": "〜わけにはいかない",
+    "question_ja": "大切な用事があるので、今日は（　　）。",
+    "choices": [
+      "休むわけにはいかない",
+      "休むことにする",
+      "休むばかりだ",
+      "休むものだ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜わけにはいかない (kann nicht, aus gesellschaftlichen Gründen) wird an die Wörterbuchform eines Verbs angehängt, um zu sagen, dass etwas aufgrund der Umstände oder eines Verantwortungsgefühls nicht möglich ist.",
+    "answer_sentence_ja": "大切な用事があるので、今日は休むわけにはいかない。",
+    "answer_sentence_de": "Da ich eine wichtige Angelegenheit zu erledigen habe, kann ich heute nicht freinehmen."
+  },
+  {
+    "id": "bonus_n3de_003",
+    "grammar_point": "〜ことになっている",
+    "question_ja": "この学校では、朝8時に（　　）。",
+    "choices": [
+      "来ることにした",
+      "来ることはない",
+      "来るばかりだ",
+      "来ることになっている"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "〜ことになっている (es ist die Regel, dass ~) wird an die Wörterbuchform eines Verbs angehängt, um eine feststehende Regel oder einen Brauch auszudrücken, keine persönliche Entscheidung.",
+    "answer_sentence_ja": "この学校では、朝8時に来ることになっている。",
+    "answer_sentence_de": "An dieser Schule ist es Regel, morgens um 8 Uhr zu kommen."
+  },
+  {
+    "id": "bonus_n3de_004",
+    "grammar_point": "〜くせに",
+    "question_ja": "彼は知らない（　　）、知っているふりをする。",
+    "choices": [
+      "のに",
+      "くせに",
+      "ように",
+      "として"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "〜くせに (obwohl ~, mit Vorwurf) wird an die Grundform angehängt und kritisiert einen Widerspruch zwischen dem, was jemand sagt oder tut, und der Wahrheit.",
+    "answer_sentence_ja": "彼は知らないくせに、知っているふりをする。",
+    "answer_sentence_de": "Obwohl er nichts weiß, tut er so, als wüsste er es."
+  },
+  {
+    "id": "bonus_n3de_005",
+    "grammar_point": "〜わりに",
+    "question_ja": "このレストランは安い（　　）、とてもおいしい。",
+    "choices": [
+      "わりに",
+      "かわりに",
+      "とおりに",
+      "ぬきに"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜わりに (überraschenderweise, für ~) wird an ein Nomen oder die Grundform angehängt, um auszudrücken, dass etwas nicht dem entspricht, was man angesichts einer bestimmten Tatsache erwarten würde.",
+    "answer_sentence_ja": "このレストランは安いわりに、とてもおいしい。",
+    "answer_sentence_de": "Dieses Restaurant ist billig, schmeckt aber überraschend gut."
+  },
+  {
+    "id": "bonus_n3de_006",
+    "grammar_point": "〜に違いない",
+    "question_ja": "あのあかりがついているから、彼は家に（　　）。",
+    "choices": [
+      "いるはずがない",
+      "いるわけがない",
+      "いるに違いない",
+      "いるに構わない"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "〜に違いない (muss sein, sicherlich) wird an die Grundform angehängt, um eine starke, selbstsichere Überzeugung auszudrücken.",
+    "answer_sentence_ja": "あのあかりがついているから、彼は家にいるに違いない。",
+    "answer_sentence_de": "Da das Licht dort an ist, muss er zu Hause sein."
+  },
+  {
+    "id": "bonus_n3de_007",
+    "grammar_point": "〜一方だ",
+    "question_ja": "このまちの人口は、年々（　　）。",
+    "choices": [
+      "へったものだ",
+      "へる一方だ",
+      "へるはずだ",
+      "へるところだ"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "〜一方だ (nimmt immer weiter zu/ab) wird an die Wörterbuchform eines Verbs angehängt, um zu sagen, dass sich eine Situation immer weiter in eine Richtung entwickelt.",
+    "answer_sentence_ja": "このまちの人口は、年々へる一方だ。",
+    "answer_sentence_de": "Die Bevölkerung dieser Stadt nimmt von Jahr zu Jahr immer weiter ab."
+  },
+  {
+    "id": "bonus_n3de_008",
+    "grammar_point": "〜きる",
+    "question_ja": "1週間で、この小説を全部（　　）。",
+    "choices": [
+      "読みかけた",
+      "読みがちだ",
+      "読みそうだ",
+      "読みきった"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "〜きる (etwas vollständig tun) wird an den -masu-Stamm eines Verbs angehängt (ます wird weggelassen), um auszudrücken, dass eine Handlung ganz zu Ende gebracht wird.",
+    "answer_sentence_ja": "1週間で、この小説を全部読みきった。",
+    "answer_sentence_de": "Ich habe diesen Roman in einer Woche vollständig durchgelesen."
+  },
+  {
+    "id": "bonus_n3de_009",
+    "grammar_point": "〜がたい",
+    "question_ja": "彼が言ったことはとても（　　）。",
+    "choices": [
+      "信じやすい",
+      "信じそうだ",
+      "信じがたい",
+      "信じるべきだ"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "〜がたい (emotional schwer zu tun) wird an den -masu-Stamm eines Verbs angehängt (ます wird weggelassen), um auszudrücken, dass etwas in emotionaler Hinsicht schwer zu tun ist.",
+    "answer_sentence_ja": "彼が言ったことはとても信じがたい。",
+    "answer_sentence_de": "Was er gesagt hat, ist sehr schwer zu glauben."
+  },
+  {
+    "id": "bonus_n3de_010",
+    "grammar_point": "〜あげく",
+    "question_ja": "さんざんなやんだ（　　）、けっきょく旅行を中止した。",
+    "choices": [
+      "あげく",
+      "末に",
+      "とたんに",
+      "かわりに"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜あげく (nach langem Hin und Her, mit schlechtem Ausgang) wird an die -ta-Form eines Verbs angehängt, um ein negatives Ergebnis auszudrücken, das nach einem langen Prozess erreicht wurde.",
+    "answer_sentence_ja": "さんざんなやんだあげく、けっきょく旅行を中止した。",
+    "answer_sentence_de": "Nachdem ich lange gegrübelt hatte, habe ich die Reise letztendlich abgesagt."
+  },
+  {
+    "id": "bonus_n3de_011",
+    "grammar_point": "〜末に",
+    "question_ja": "長い議論の（　　）、けつろんが出た。",
+    "choices": [
+      "あげくに",
+      "末に",
+      "うちに",
+      "ばかりに"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "〜末に (nach langer Zeit oder Mühe) wird an die -ta-Form eines Verbs oder an ein Nomen angehängt, um eine Schlussfolgerung auszudrücken, die nach einem langen Prozess erreicht wurde, ohne besondere positive oder negative Nuance.",
+    "answer_sentence_ja": "長い議論の末に、けつろんが出た。",
+    "answer_sentence_de": "Nach einer langen Diskussion wurde eine Schlussfolgerung erreicht."
+  },
+  {
+    "id": "bonus_n3de_012",
+    "grammar_point": "〜どころか",
+    "question_ja": "あやまる（　　）、もっと怒らせてしまった。",
+    "choices": [
+      "かわりに",
+      "ばかりに",
+      "あまり",
+      "どころか"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "〜どころか (ganz im Gegenteil) wird an ein Nomen oder die Grundform angehängt, um einen starken Gegensatz zu dem auszudrücken, was man erwarten würde.",
+    "answer_sentence_ja": "あやまるどころか、もっと怒らせてしまった。",
+    "answer_sentence_de": "Anstatt mich zu entschuldigen, habe ich ihn nur noch wütender gemacht."
+  },
+  {
+    "id": "bonus_n3de_013",
+    "grammar_point": "〜ばかりに",
+    "question_ja": "電車の中でねてしまった（　　）、駅を乗り過ごしてしまった。",
+    "choices": [
+      "ばかりに",
+      "だけに",
+      "ことに",
+      "おかげで"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜ばかりに (nur wegen ~, mit schlechtem Ergebnis) wird an die -ta-Form eines Verbs angehängt, um zu sagen, dass eine einzige Sache die Ursache für ein unglückliches Ergebnis war.",
+    "answer_sentence_ja": "電車の中でねてしまったばかりに、駅を乗り過ごしてしまった。",
+    "answer_sentence_de": "Nur weil ich im Zug eingeschlafen bin, habe ich meine Haltestelle verpasst."
+  },
+  {
+    "id": "bonus_n3de_014",
+    "grammar_point": "〜つつある",
+    "question_ja": "この病気は、新しい薬のおかげで治り（　　）。",
+    "choices": [
+      "がちだ",
+      "きりだ",
+      "つつある",
+      "っぱなしだ"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "〜つつある (gerade dabei, ~ zu werden) wird an den -masu-Stamm eines Verbs angehängt (ます wird weggelassen), um auszudrücken, dass sich gerade jetzt eine Veränderung vollzieht.",
+    "answer_sentence_ja": "この病気は、新しい薬のおかげで治りつつある。",
+    "answer_sentence_de": "Dank des neuen Medikaments heilt diese Krankheit allmählich ab."
+  },
+  {
+    "id": "bonus_n3de_015",
+    "grammar_point": "〜ということだ",
+    "question_ja": "天気予報によると、来週は雪が降る（　　）。",
+    "choices": [
+      "ことにする",
+      "ものだ",
+      "はずがない",
+      "ということだ"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "〜ということだ (ich habe gehört, dass / das bedeutet) wird an die Grundform angehängt, um Informationen weiterzugeben, die man aus einer anderen Quelle gehört hat.",
+    "answer_sentence_ja": "天気予報によると、来週は雪が降るということだ。",
+    "answer_sentence_de": "Laut Wettervorhersage soll es nächste Woche schneien."
+  },
+  {
+    "id": "bonus_n3de_016",
+    "grammar_point": "〜わけではない",
+    "question_ja": "肉が食べられない（　　）が、あまり好きではない。",
+    "choices": [
+      "わけがない",
+      "わけではない",
+      "わけだ",
+      "わけにはいかない"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "〜わけではない (es heißt nicht, dass ~, unbedingt) wird an die Grundform angehängt, um eine teilweise Verneinung auszudrücken, keine vollständige.",
+    "answer_sentence_ja": "肉が食べられないわけではないが、あまり好きではない。",
+    "answer_sentence_de": "Es ist nicht so, dass ich kein Fleisch essen kann, aber ich mag es nicht besonders."
+  },
+  {
+    "id": "bonus_n3de_017",
+    "grammar_point": "〜わけがない",
+    "question_ja": "彼は毎日れんしゅうしているから、試合に（　　）。",
+    "choices": [
+      "負けることになっている",
+      "負けるところだ",
+      "負けるわけがない",
+      "負けるとのことだ"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "〜わけがない (es gibt keine Möglichkeit, dass ~) wird an die Grundform angehängt, um eine starke Überzeugung auszudrücken, dass etwas unmöglich ist.",
+    "answer_sentence_ja": "彼は毎日れんしゅうしているから、試合に負けるわけがない。",
+    "answer_sentence_de": "Da er jeden Tag übt, gibt es keine Möglichkeit, dass er das Spiel verliert."
+  },
+  {
+    "id": "bonus_n3de_018",
+    "grammar_point": "〜て間もない",
+    "question_ja": "彼女は日本に（　　）、まだ日本語があまり話せない。",
+    "choices": [
+      "来て間もなく",
+      "来て初めて",
+      "来てからでないと",
+      "来てしかたなく"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜て間もない (es ist noch nicht lange her, seit ~) wird an die -te-Form eines Verbs angehängt, um auszudrücken, dass seit einem Ereignis erst wenig Zeit vergangen ist.",
+    "answer_sentence_ja": "彼女は日本に来て間もなく、まだ日本語があまり話せない。",
+    "answer_sentence_de": "Es ist noch nicht lange her, seit sie nach Japan gekommen ist, deshalb kann sie noch nicht sehr gut Japanisch sprechen."
+  }
+]

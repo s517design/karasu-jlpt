@@ -1,0 +1,482 @@
+[
+  {
+    "id": "vocab_n4_001",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "しょうらいについて【考えます】。",
+    "choices": [
+      "かんがえます",
+      "おもえます",
+      "かんじます",
+      "しらべます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「考える」wird「かんがえる」gelesen.",
+    "answer_sentence_ja": "しょうらいについて考えます。",
+    "answer_sentence_de": "Ich denke über die Zukunft nach."
+  },
+  {
+    "id": "vocab_n4_002",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "けっかを【知らせます】。",
+    "choices": [
+      "しらせます",
+      "しりせます",
+      "ちらせます",
+      "しられます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「知らせる」wird「しらせる」gelesen (informieren).",
+    "answer_sentence_ja": "けっかを知らせます。",
+    "answer_sentence_de": "Ich werde dich über das Ergebnis informieren."
+  },
+  {
+    "id": "vocab_n4_003",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "計画が【進んで】います。",
+    "choices": [
+      "すすんで",
+      "しんんで",
+      "すんで",
+      "すいんで"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「進む」wird「すすむ」gelesen (voranschreiten).",
+    "answer_sentence_ja": "計画が進んでいます。",
+    "answer_sentence_de": "Der Plan macht Fortschritte."
+  },
+  {
+    "id": "vocab_n4_004",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "つくえを【動かします】。",
+    "choices": [
+      "うごかします",
+      "どうかします",
+      "うごきます",
+      "どうきます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「動かす」wird「うごかす」gelesen (etwas bewegen).",
+    "answer_sentence_ja": "つくえを動かします。",
+    "answer_sentence_de": "Ich verschiebe den Schreibtisch."
+  },
+  {
+    "id": "vocab_n4_005",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "学校に【通って】います。",
+    "choices": [
+      "かよって",
+      "つうって",
+      "とおって",
+      "かって"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「通う」wird「かよう」gelesen (regelmäßig besuchen / pendeln). Nicht mit「とおる」(通る, durchgehen) verwechseln.",
+    "answer_sentence_ja": "学校に通っています。",
+    "answer_sentence_de": "Ich gehe regelmäßig zur Schule."
+  },
+  {
+    "id": "vocab_n4_006",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "【急な】よていができました。",
+    "choices": [
+      "きゅうな",
+      "いそぎな",
+      "はやいな",
+      "すぐな"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「急な」wird「きゅうな」gelesen (plötzlich).",
+    "answer_sentence_ja": "急なよていができました。",
+    "answer_sentence_de": "Ein plötzlicher Termin ist dazugekommen."
+  },
+  {
+    "id": "vocab_n4_007",
+    "grammar_point": "ことばの意味",
+    "question_ja": "子どものことを【しんぱいします】。",
+    "choices": [
+      "sich sorgen",
+      "sich freuen",
+      "wütend werden",
+      "lachen"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「しんぱいする」bedeutet „sich sorgen“.",
+    "answer_sentence_ja": "子どものことをしんぱいします。",
+    "answer_sentence_de": "Ich mache mir Sorgen um mein Kind."
+  },
+  {
+    "id": "vocab_n4_008",
+    "grammar_point": "ことばの意味",
+    "question_ja": "友だちを【たすけます】。",
+    "choices": [
+      "helfen",
+      "stören",
+      "täuschen",
+      "ignorieren"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「たすける」bedeutet „helfen“.",
+    "answer_sentence_ja": "友だちをたすけます。",
+    "answer_sentence_de": "Ich helfe meinem Freund."
+  },
+  {
+    "id": "vocab_n4_009",
+    "grammar_point": "ことばの意味",
+    "question_ja": "この道は【きけん】です。",
+    "choices": [
+      "gefährlich",
+      "sicher",
+      "bequem",
+      "praktisch"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「きけんな」bedeutet „gefährlich“.",
+    "answer_sentence_ja": "この道はきけんです。",
+    "answer_sentence_de": "Diese Straße ist gefährlich."
+  },
+  {
+    "id": "vocab_n4_010",
+    "grammar_point": "ことばの意味",
+    "question_ja": "そとが【うるさい】です。",
+    "choices": [
+      "laut",
+      "ruhig",
+      "dunkel",
+      "hell"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「うるさい」bedeutet „laut / lästig“.",
+    "answer_sentence_ja": "そとがうるさいです。",
+    "answer_sentence_de": "Draußen ist es laut."
+  },
+  {
+    "id": "vocab_n4_011",
+    "grammar_point": "ことばの意味",
+    "question_ja": "【すばらしい】けしきですね。",
+    "choices": [
+      "wunderbar",
+      "langweilig",
+      "gewöhnlich",
+      "hässlich"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「すばらしい」bedeutet „wunderbar“.",
+    "answer_sentence_ja": "すばらしいけしきですね。",
+    "answer_sentence_de": "Was für eine wunderbare Aussicht, nicht wahr?"
+  },
+  {
+    "id": "vocab_n4_012",
+    "grammar_point": "ことばの意味",
+    "question_ja": "【なるべく】早くきてください。",
+    "choices": [
+      "so weit wie möglich",
+      "auf keinen Fall",
+      "hin und wieder",
+      "zufällig"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「なるべく」bedeutet „so weit wie möglich“.",
+    "answer_sentence_ja": "なるべく早くきてください。",
+    "answer_sentence_de": "Bitte komm so früh wie möglich."
+  },
+  {
+    "id": "vocab_n4_013",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "おとが【聞こえます】。",
+    "choices": [
+      "きこえます",
+      "きけます",
+      "きえます",
+      "きかせます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「聞こえる」wird「きこえる」gelesen (hörbar sein).",
+    "answer_sentence_ja": "おとが聞こえます。",
+    "answer_sentence_de": "Ein Geräusch ist zu hören."
+  },
+  {
+    "id": "vocab_n4_014",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "山が【見えます】。",
+    "choices": [
+      "みえます",
+      "みます",
+      "みられます",
+      "みせます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「見える」wird「みえる」gelesen (sichtbar sein).",
+    "answer_sentence_ja": "山が見えます。",
+    "answer_sentence_de": "Der Berg ist zu sehen."
+  },
+  {
+    "id": "vocab_n4_015",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "質問に【答えます】。",
+    "choices": [
+      "こたえます",
+      "といます",
+      "こたいます",
+      "とうえます"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「答える」wird「こたえる」gelesen (antworten).",
+    "answer_sentence_ja": "質問に答えます。",
+    "answer_sentence_de": "Ich beantworte die Frage."
+  },
+  {
+    "id": "vocab_n4_016",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "道で【転びました】。",
+    "choices": [
+      "ころびました",
+      "てんびました",
+      "まろびました",
+      "ころこびました"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「転ぶ」wird「ころぶ」gelesen (hinfallen).",
+    "answer_sentence_ja": "道で転びました。",
+    "answer_sentence_de": "Ich bin auf der Straße hingefallen."
+  },
+  {
+    "id": "vocab_n4_017",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "これと【同じ】ものをください。",
+    "choices": [
+      "おなじ",
+      "どうじ",
+      "どうしゃ",
+      "おなし"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「同じ」wird「おなじ」gelesen (dasselbe).",
+    "answer_sentence_ja": "これと同じものをください。",
+    "answer_sentence_de": "Bitte gib mir eines, das genauso ist wie dieses."
+  },
+  {
+    "id": "vocab_n4_018",
+    "grammar_point": "漢字の読み方",
+    "question_ja": "大切な【事】をわすれないで。",
+    "choices": [
+      "こと",
+      "じ",
+      "ごと",
+      "ことう"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「事」wird「こと」gelesen (Sache, Angelegenheit).",
+    "answer_sentence_ja": "大切な事をわすれないで。",
+    "answer_sentence_de": "Vergiss nicht etwas Wichtiges."
+  },
+  {
+    "id": "vocab_n4_019",
+    "grammar_point": "ことばの意味",
+    "question_ja": "友だちにプレゼントを【あげます】。",
+    "choices": [
+      "(jemandem) geben",
+      "erhalten",
+      "bitten um",
+      "zurückgeben"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「あげる」bedeutet „(jemandem) geben“.",
+    "answer_sentence_ja": "友だちにプレゼントをあげます。",
+    "answer_sentence_de": "Ich gebe meinem Freund ein Geschenk."
+  },
+  {
+    "id": "vocab_n4_020",
+    "grammar_point": "ことばの意味",
+    "question_ja": "たんじょうびにプレゼントを【もらいました】。",
+    "choices": [
+      "erhalten",
+      "geben",
+      "kaufen",
+      "verkaufen"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「もらう」bedeutet „erhalten“.",
+    "answer_sentence_ja": "たんじょうびにプレゼントをもらいました。",
+    "answer_sentence_de": "Ich habe zum Geburtstag ein Geschenk bekommen."
+  },
+  {
+    "id": "vocab_n4_021",
+    "grammar_point": "ことばの意味",
+    "question_ja": "友だちが本を【くれました】。",
+    "choices": [
+      "(mir) geben",
+      "erhalten",
+      "verleihen",
+      "ausleihen"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「くれる」bedeutet „(mir) geben“.",
+    "answer_sentence_ja": "友だちが本をくれました。",
+    "answer_sentence_de": "Mein Freund hat mir ein Buch geschenkt."
+  },
+  {
+    "id": "vocab_n4_022",
+    "grammar_point": "ことばの意味",
+    "question_ja": "あした会う【やくそくをしました】。",
+    "choices": [
+      "versprechen",
+      "vergessen",
+      "absagen",
+      "sich erinnern"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「やくそくする」bedeutet „versprechen“.",
+    "answer_sentence_ja": "あした会うやくそくをしました。",
+    "answer_sentence_de": "Ich habe versprochen, mich morgen zu treffen."
+  },
+  {
+    "id": "vocab_n4_023",
+    "grammar_point": "ことばの意味",
+    "question_ja": "来年【けっこんします】。",
+    "choices": [
+      "heiraten",
+      "sich scheiden lassen",
+      "umziehen",
+      "reisen"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「けっこんする」bedeutet „heiraten“.",
+    "answer_sentence_ja": "来年けっこんします。",
+    "answer_sentence_de": "Ich heirate nächstes Jahr."
+  },
+  {
+    "id": "vocab_n4_024",
+    "grammar_point": "ことばの意味",
+    "question_ja": "かぎを【さがしています】。",
+    "choices": [
+      "suchen",
+      "finden",
+      "verlieren",
+      "kaputt machen"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「さがす」bedeutet „suchen“.",
+    "answer_sentence_ja": "かぎをさがしています。",
+    "answer_sentence_de": "Ich suche nach dem Schlüssel."
+  },
+  {
+    "id": "vocab_n4_025",
+    "grammar_point": "ことばの意味",
+    "question_ja": "コップを【こわしました】。",
+    "choices": [
+      "kaputt machen",
+      "reparieren",
+      "waschen",
+      "kaufen"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「こわす」bedeutet „(etwas) kaputt machen“.",
+    "answer_sentence_ja": "コップをこわしました。",
+    "answer_sentence_de": "Ich habe ein Glas zerbrochen."
+  },
+  {
+    "id": "vocab_n4_026",
+    "grammar_point": "ことばの意味",
+    "question_ja": "そのニュースに【おどろきました】。",
+    "choices": [
+      "überrascht sein",
+      "sich freuen",
+      "wütend werden",
+      "gelangweilt sein"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「おどろく」bedeutet „überrascht sein“.",
+    "answer_sentence_ja": "そのニュースにおどろきました。",
+    "answer_sentence_de": "Ich war über diese Nachricht überrascht."
+  },
+  {
+    "id": "vocab_n4_027",
+    "grammar_point": "ことばの意味",
+    "question_ja": "このケーキは【あまい】です。",
+    "choices": [
+      "süß",
+      "bitter",
+      "sauer",
+      "scharf"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「あまい」bedeutet „süß“.",
+    "answer_sentence_ja": "このケーキはあまいです。",
+    "answer_sentence_de": "Dieser Kuchen ist süß."
+  },
+  {
+    "id": "vocab_n4_028",
+    "grammar_point": "ことばの意味",
+    "question_ja": "あの先生は【きびしい】です。",
+    "choices": [
+      "streng",
+      "freundlich",
+      "lustig",
+      "ruhig"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「きびしい」bedeutet „streng“.",
+    "answer_sentence_ja": "あの先生はきびしいです。",
+    "answer_sentence_de": "Dieser Lehrer ist streng."
+  },
+  {
+    "id": "vocab_n4_029",
+    "grammar_point": "ことばの意味",
+    "question_ja": "この映画は【たいくつ】です。",
+    "choices": [
+      "langweilig",
+      "interessant",
+      "lustig",
+      "kurz"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「たいくつな」bedeutet „langweilig“.",
+    "answer_sentence_ja": "この映画はたいくつです。",
+    "answer_sentence_de": "Dieser Film ist langweilig."
+  },
+  {
+    "id": "vocab_n4_030",
+    "grammar_point": "ことばの意味",
+    "question_ja": "けんこうは【じゅうよう】です。",
+    "choices": [
+      "wichtig",
+      "nutzlos",
+      "einfach",
+      "schwierig"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "「じゅうような」bedeutet „wichtig“.",
+    "answer_sentence_ja": "けんこうはじゅうようです。",
+    "answer_sentence_de": "Gesundheit ist wichtig."
+  }
+]

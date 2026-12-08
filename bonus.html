@@ -122,6 +122,10 @@
     n4fr: "JLPT Grammaire et Pratique N4",
     n3fr: "JLPT Grammaire et Pratique N3",
     n2fr: "JLPT Grammaire et Pratique N2",
+    n5de: "JLPT N5 Grammatik und Praxis",
+    n4de: "JLPT N4 Grammatik und Praxis",
+    n3de: "JLPT N3 Grammatik und Praxis",
+    n2de: "JLPT N2 Grammatik und Praxis",
   };
   // Cada idioma no-español tiene su propio juego de textos de la página.
   // Añadir un idioma nuevo es solo agregar una entrada aquí, sin tocar la
@@ -166,6 +170,19 @@
       error: "Ce code n'est pas valide. Vérifiez la page Crédits du livre et réessayez.",
       checking: "Vérification...",
     },
+    de: {
+      htmlLang: "de",
+      pageTitle: (baseLevel) => `Bonus-Probeprüfung für Leser (${baseLevel}) — Karasu`,
+      heading: "Bonus-Probeprüfung für Leser",
+      introHTML: (title) =>
+        `Wenn du <strong id="book-title">${title}</strong> gekauft hast, ` +
+        "findest du den Code am Ende des Buches (auf der Impressum-Seite) und gibst " +
+        "ihn hier ein, um eine Bonus-Probeprüfung freizuschalten, exklusiv für Leser.",
+      placeholder: "Code aus dem Buch",
+      submit: "Probeprüfung freischalten",
+      error: "Dieser Code ist nicht gültig. Überprüfe die Impressum-Seite im Buch und versuche es erneut.",
+      checking: "Wird überprüft...",
+    },
   };
 
   function getLevelFromUrl() {
@@ -175,14 +192,16 @@
   }
 
   const level = getLevelFromUrl();
-  const baseLevel = level.replace(/(en|pt|fr)$/, "").toUpperCase();
+  const baseLevel = level.replace(/(en|pt|fr|de)$/, "").toUpperCase();
   const strings = level.endsWith("en")
     ? STRINGS.en
     : level.endsWith("pt")
       ? STRINGS.pt
       : level.endsWith("fr")
         ? STRINGS.fr
-        : null;
+        : level.endsWith("de")
+          ? STRINGS.de
+          : null;
 
   document.getElementById("book-title").textContent = BOOK_TITLES[level];
 

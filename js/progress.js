@@ -33,6 +33,7 @@ const BEST_SCORE_TEXT = {
   es: (score, total) => `Tu mejor puntaje: ${score} / ${total}`,
   pt: (score, total) => `Sua melhor pontuação: ${score} / ${total}`,
   fr: (score, total) => `Ton meilleur score : ${score} / ${total}`,
+  de: (score, total) => `Deine Bestleistung: ${score} / ${total}`,
 };
 
 function renderBestScores(root) {

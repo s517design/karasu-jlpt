@@ -1,0 +1,290 @@
+[
+  {
+    "id": "bonus_n5de_001",
+    "grammar_point": "〜ことができる",
+    "question_ja": "わたしは日本語が少し（　　）ことができます。",
+    "choices": [
+      "話します",
+      "話した",
+      "話して",
+      "話す"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "「ことができます」(können) folgt auf die Wörterbuchform des Verbs (話す), nicht auf die -masu-Form.",
+    "answer_sentence_ja": "わたしは日本語が少し話すことができます。",
+    "answer_sentence_de": "Ich kann ein bisschen Japanisch sprechen."
+  },
+  {
+    "id": "bonus_n5de_002",
+    "grammar_point": "〜と思う",
+    "question_ja": "あしたは雨が（　　）とおもいます。",
+    "choices": [
+      "ふる",
+      "ふります",
+      "ふって",
+      "ふった"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "Vor と思います (ich denke, dass) wird die Grundform des Verbs (ふる) verwendet, nicht die -masu-Form.",
+    "answer_sentence_ja": "あしたは雨がふるとおもいます。",
+    "answer_sentence_de": "Ich denke, dass es morgen regnen wird."
+  },
+  {
+    "id": "bonus_n5de_003",
+    "grammar_point": "〜ので",
+    "question_ja": "雨がふっている（　　）、出かけません。",
+    "choices": [
+      "のに",
+      "ので",
+      "けど",
+      "でも"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "ので gibt einen Grund auf eine etwas sanftere, objektivere Weise an als から.",
+    "answer_sentence_ja": "雨がふっているので、出かけません。",
+    "answer_sentence_de": "Da es regnet, gehe ich nicht aus."
+  },
+  {
+    "id": "bonus_n5de_004",
+    "grammar_point": "〜のに",
+    "question_ja": "たくさん食べた（　　）、おなかがすいています。",
+    "choices": [
+      "と",
+      "のに",
+      "ので",
+      "から"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "のに zeigt ein Ergebnis, das den Erwartungen widerspricht: Obwohl ich viel gegessen habe, habe ich immer noch Hunger.",
+    "answer_sentence_ja": "たくさん食べたのに、おなかがすいています。",
+    "answer_sentence_de": "Obwohl ich viel gegessen habe, habe ich immer noch Hunger."
+  },
+  {
+    "id": "bonus_n5de_005",
+    "grammar_point": "〜すぎる",
+    "question_ja": "きのうのよる、テレビを（　　）すぎて、ねむいです。",
+    "choices": [
+      "見た",
+      "見て",
+      "見",
+      "見る"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "すぎる (zu viel) wird an den -masu-Stamm des Verbs angehängt: 見 + すぎる.",
+    "answer_sentence_ja": "きのうのよる、テレビを見すぎて、ねむいです。",
+    "answer_sentence_de": "Gestern Abend habe ich zu viel ferngesehen, deshalb bin ich müde."
+  },
+  {
+    "id": "bonus_n5de_006",
+    "grammar_point": "〜かた",
+    "question_ja": "すみません、このかんじの（　　）がわかりません。",
+    "choices": [
+      "読みかた",
+      "読むかた",
+      "読んでかた",
+      "読んだかた"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜かた (wie man etwas tut) wird an den -masu-Stamm des Verbs angehängt: 読み + かた.",
+    "answer_sentence_ja": "すみません、このかんじの読みかたがわかりません。",
+    "answer_sentence_de": "Entschuldigung, ich weiß nicht, wie man dieses Kanji liest."
+  },
+  {
+    "id": "bonus_n5de_007",
+    "grammar_point": "〜くなる",
+    "question_ja": "なつになると、（　　）なります。",
+    "choices": [
+      "あつかった",
+      "あつい",
+      "あつくて",
+      "あつく"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "I-Adjektive ändern い zu く vor なります: あつい → あつく.",
+    "answer_sentence_ja": "なつになると、あつくなります。",
+    "answer_sentence_de": "Wenn der Sommer kommt, wird es heiß."
+  },
+  {
+    "id": "bonus_n5de_008",
+    "grammar_point": "〜つもり",
+    "question_ja": "来年、日本へ（　　）つもりです。",
+    "choices": [
+      "行って",
+      "行く",
+      "行った",
+      "行きます"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "つもりです (vorhaben) folgt auf die Wörterbuchform des Verbs.",
+    "answer_sentence_ja": "来年、日本へ行くつもりです。",
+    "answer_sentence_de": "Ich habe vor, nächstes Jahr nach Japan zu gehen."
+  },
+  {
+    "id": "bonus_n5de_009",
+    "grammar_point": "〜たことがある",
+    "question_ja": "わたしはいちど、すしを（　　）ことがあります。",
+    "choices": [
+      "食べます",
+      "食べる",
+      "食べた",
+      "食べて"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "〜たことがあります (etwas schon einmal getan haben) verwendet die -ta-Form des Verbs.",
+    "answer_sentence_ja": "わたしはいちど、すしを食べたことがあります。",
+    "answer_sentence_de": "Ich habe schon einmal Sushi gegessen."
+  },
+  {
+    "id": "bonus_n5de_010",
+    "grammar_point": "〜てみる",
+    "question_ja": "この新しいレストランに（　　）みたいです。",
+    "choices": [
+      "行く",
+      "行って",
+      "行きます",
+      "行った"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "〜てみる (etwas ausprobieren) verwendet die -te-Form des Verbs.",
+    "answer_sentence_ja": "この新しいレストランに行ってみたいです。",
+    "answer_sentence_de": "Ich möchte versuchen, in dieses neue Restaurant zu gehen."
+  },
+  {
+    "id": "bonus_n5de_011",
+    "grammar_point": "〜ておく",
+    "question_ja": "パーティーの前に、へやを（　　）おきます。",
+    "choices": [
+      "そうじします",
+      "そうじした",
+      "そうじして",
+      "そうじする"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "〜ておきます (etwas im Voraus tun) verwendet die -te-Form des Verbs plus おきます.",
+    "answer_sentence_ja": "パーティーの前に、へやをそうじしておきます。",
+    "answer_sentence_de": "Ich werde das Zimmer vor der Party im Voraus putzen."
+  },
+  {
+    "id": "bonus_n5de_012",
+    "grammar_point": "〜てしまう",
+    "question_ja": "たいせつなさいふを（　　）しまいました。",
+    "choices": [
+      "なくした",
+      "なくします",
+      "なくして",
+      "なくす"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_de": "〜てしまいます (etwas tun, oft mit Bedauern) verwendet die -te-Form des Verbs.",
+    "answer_sentence_ja": "たいせつなさいふをなくしてしまいました。",
+    "answer_sentence_de": "Ich habe meinen wichtigen Geldbeutel verloren (und bedauere es)."
+  },
+  {
+    "id": "bonus_n5de_013",
+    "grammar_point": "〜やすい",
+    "question_ja": "この本はじがおおきくて、とても（　　）です。",
+    "choices": [
+      "読んだやすい",
+      "読みやすい",
+      "読むやすい",
+      "読んでやすい"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_de": "〜やすい (leicht zu tun) wird an den -masu-Stamm des Verbs angehängt: 読み + やすい.",
+    "answer_sentence_ja": "この本はじがおおきくて、とても読みやすいです。",
+    "answer_sentence_de": "Dieses Buch hat große Buchstaben, deshalb ist es sehr leicht zu lesen."
+  },
+  {
+    "id": "bonus_n5de_014",
+    "grammar_point": "〜という",
+    "question_ja": "「さくら」（　　）花をしっていますか。",
+    "choices": [
+      "とも",
+      "との",
+      "とは",
+      "という"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "〜という (genannt) wird verwendet, um den Namen von etwas einzuführen.",
+    "answer_sentence_ja": "「さくら」という花をしっていますか。",
+    "answer_sentence_de": "Kennst du die Blume namens „Sakura“?"
+  },
+  {
+    "id": "bonus_n5de_015",
+    "grammar_point": "〜かもしれない",
+    "question_ja": "あしたは雨が（　　）かもしれません。",
+    "choices": [
+      "ふる",
+      "ふります",
+      "ふって",
+      "ふった"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "かもしれません (vielleicht, möglicherweise) folgt auf die Grundform des Verbs.",
+    "answer_sentence_ja": "あしたは雨がふるかもしれません。",
+    "answer_sentence_de": "Es könnte morgen regnen."
+  },
+  {
+    "id": "bonus_n5de_016",
+    "grammar_point": "あげる",
+    "question_ja": "わたしは友だちにプレゼントを（　　）。",
+    "choices": [
+      "くれます",
+      "もらいました",
+      "くれました",
+      "あげました"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_de": "あげます wird verwendet, wenn ich jemand anderem etwas gebe.",
+    "answer_sentence_ja": "わたしは友だちにプレゼントをあげました。",
+    "answer_sentence_de": "Ich habe meinem Freund ein Geschenk gegeben."
+  },
+  {
+    "id": "bonus_n5de_017",
+    "grammar_point": "〜ほうがいい",
+    "question_ja": "かぜをひいたときは、はやく（　　）ほうがいいです。",
+    "choices": [
+      "ねた",
+      "ねる",
+      "ねます",
+      "ねて"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "〜ほうがいいです (es ist besser, etwas zu tun) verwendet meist die -ta-Form des Verbs.",
+    "answer_sentence_ja": "かぜをひいたときは、はやくねたほうがいいです。",
+    "answer_sentence_de": "Wenn man erkältet ist, ist es besser, früh ins Bett zu gehen."
+  },
+  {
+    "id": "bonus_n5de_018",
+    "grammar_point": "〜とき",
+    "question_ja": "日本へ（　　）とき、カメラをもっていきます。",
+    "choices": [
+      "行く",
+      "行きます",
+      "行った",
+      "行って"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_de": "とき (wenn) folgt auf die Wörterbuchform des Verbs, wenn die Handlung noch nicht stattgefunden hat.",
+    "answer_sentence_ja": "日本へ行くとき、カメラをもっていきます。",
+    "answer_sentence_de": "Wenn ich nach Japan fahre, nehme ich meine Kamera mit."
+  }
+]
