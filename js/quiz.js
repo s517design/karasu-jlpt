@@ -355,8 +355,9 @@ const QUESTIONS_PER_QUIZ = 12;
 
 function getLevelFromUrl() {
   const params = new URLSearchParams(window.location.search);
-  const level = (params.get("level") || "n5").toLowerCase();
-  return LEVEL_LABELS[level] ? level : "n5";
+  const fallback = PLACEMENT_LEVELS_BY_LANG[getPlacementLang()][0];
+  const level = (params.get("level") || fallback).toLowerCase();
+  return LEVEL_LABELS[level] ? level : fallback;
 }
 
 // ?type=vocab なら語彙・漢字クイズ、?type=bonus なら本の読者限定ボーナス
@@ -745,15 +746,20 @@ async function initPlacementQuiz() {
   });
 }
 
+// canonical/og:url/構造化データのurlが全部ここから来るので、どこか一箇所だけ
+// ズレて別のURLを指す、ということが起きない。
+function levelQuizUrl(level, type) {
+  const lang = LANG_BY_LEVEL[level] || "es";
+  const urlPrefix = lang === "es" ? "" : `/${lang}`;
+  return `https://karasu.page${urlPrefix}/quiz?level=${level}${type === "vocab" ? "&type=vocab" : ""}`;
+}
+
 // このクイズページを「Course（講座）」として構造化データで伝える。
-// 表示しているレベル・種類（文法／語彙）と完全に同じ情報を使うので、
-// 別の場所で手書きしてズレる心配がない。
 function injectCourseStructuredData(level, type) {
   const lang = LANG_BY_LEVEL[level] || "es";
   const strings = UI_STRINGS[lang] || UI_STRINGS.es;
   const topic = strings.courseTopic[type];
-  const urlPrefix = lang === "es" ? "" : `/${lang}`;
-  const url = `https://karasu.page${urlPrefix}/quiz?level=${level}${type === "vocab" ? "&type=vocab" : ""}`;
+  const url = levelQuizUrl(level, type);
   const script = document.createElement("script");
   script.type = "application/ld+json";
   script.textContent = JSON.stringify({
@@ -788,9 +794,19 @@ async function initLevelQuiz() {
   document.documentElement.lang = lang;
   // El simulacro extra no es contenido público/indexable (está bloqueado
   // detrás de un código), así que no debe anunciarse como un Course
-  // gratuito en los datos estructurados.
+  // gratuito en los datos estructurados, ni llevar un canonical/og:url
+  // propio (se queda con el genérico /quiz del HTML).
   if (type !== "bonus") {
     injectCourseStructuredData(level, type);
+    const url = levelQuizUrl(level, type);
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.href = url;
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.content = url;
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.content = strings.courseDescription(strings.courseTopic[type], LEVEL_LABELS[level]);
+    }
   }
 
   const pool = await fetchLevelQuestions(level, type);
