@@ -2,182 +2,227 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://karasu.page/</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://karasu.page/quiz?level=n5</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/quiz?level=n4</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/quiz?level=n3</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/quiz?level=n2</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/quiz?level=n5&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/quiz?level=n4&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/quiz?level=n3&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/quiz?level=n2&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/pt/</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://karasu.page/pt/quiz?level=n5pt</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/pt/quiz?level=n4pt</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/pt/quiz?level=n3pt</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/pt/quiz?level=n2pt</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/pt/quiz?level=n5pt&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/pt/quiz?level=n4pt&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/pt/quiz?level=n3pt&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/pt/quiz?level=n2pt&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/en/</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://karasu.page/en/quiz?level=n5en</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/en/quiz?level=n4en</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/en/quiz?level=n3en</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/en/quiz?level=n2en</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/en/quiz?level=n5en&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/en/quiz?level=n4en&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/en/quiz?level=n3en&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/en/quiz?level=n2en&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/fr/</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://karasu.page/fr/quiz?level=n5fr</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/fr/quiz?level=n4fr</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/fr/quiz?level=n3fr</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/fr/quiz?level=n2fr</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/fr/quiz?level=n5fr&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/fr/quiz?level=n4fr&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/fr/quiz?level=n3fr&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/fr/quiz?level=n2fr&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/de/</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://karasu.page/de/quiz?level=n5de</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/de/quiz?level=n4de</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/de/quiz?level=n3de</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/de/quiz?level=n2de</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://karasu.page/de/quiz?level=n5de&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/de/quiz?level=n4de&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/de/quiz?level=n3de&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://karasu.page/de/quiz?level=n2de&amp;type=vocab</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

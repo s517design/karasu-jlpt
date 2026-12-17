@@ -12,48 +12,36 @@
  *
  * 2. 各レベル（N5/N4/N3/N2）のKindle本の読者限定ボーナス問題
  *    （data/bonus_n{level}.json）を、本に印刷されたコードを知っている人
- *    にだけ配信すること。コードはこのファイルの中（サーバー側）にだけ
- *    置かれ、ブラウザ側のコードからは一切見えない。検証に成功したら、
- *    そのレベル専用の、改ざんできない署名付きCookieを発行し、以後その
- *    Cookieを持つ人だけが対応する data/bonus_n{level}.json を取得できる
- *    ようにする。完全な不正コピー防止ではなく、「本を買った人への特典」
- *    という位置づけなので、これで十分と判断している。
+ *    にだけ配信すること。コード自体と署名用の秘密鍵は、このファイルには
+ *    一切書かず、Cloudflareのシークレット（env.BONUS_CODES_JSON /
+ *    env.COOKIE_SECRET、`wrangler secret put`で設定）としてのみ保持する。
+ *    このworker.jsはpublicリポジトリで公開されているため、ここに直接
+ *    書いてしまうと誰でも読めてしまう。検証に成功したら、そのレベル専用
+ *    の、改ざんできない署名付きCookieを発行し、以後そのCookieを持つ人
+ *    だけが対応する data/bonus_n{level}.json を取得できるようにする。
+ *    完全な不正コピー防止ではなく、「本を買った人への特典」という
+ *    位置づけなので、これで十分と判断している。
  */
 
-// 各レベルの本の最後のページ（奥付）にのみ印刷される、ボーナス用の合言葉。
-// 大文字小文字やコード前後の空白は区別しない。
-const BONUS_CODES = {
-  n5: "CUERVO-N5",
-  n4: "CUERVO-N4",
-  n3: "CUERVO-N3",
-  n2: "CUERVO-N2",
-  // 英語版・ポルトガル語版の本専用のコード。スペイン語版の同じレベルとは
-  // 別の問題セット（data/bonus_{level}en.json, data/bonus_{level}pt.json）
-  // を解放するので、別のレベルキー・別のコードにしている。
-  n5en: "CUERVO-N5-EN",
-  n4en: "CUERVO-N4-EN",
-  n3en: "CUERVO-N3-EN",
-  n5pt: "CUERVO-N5-PT",
-  n4pt: "CUERVO-N4-PT",
-  n3pt: "CUERVO-N3-PT",
-  n2pt: "CUERVO-N2-PT",
-  // フランス語版の本専用のコード。data/bonus_n5fr.json・n4fr.json・n3fr.json・n2fr.jsonを解放する。
-  n5fr: "CUERVO-N5-FR",
-  n4fr: "CUERVO-N4-FR",
-  n3fr: "CUERVO-N3-FR",
-  n2fr: "CUERVO-N2-FR",
-  // ドイツ語版の本専用のコード。data/bonus_n5de.json・n4de.json・n3de.json・n2de.jsonを解放する。
-  n5de: "CUERVO-N5-DE",
-  n4de: "CUERVO-N4-DE",
-  n3de: "CUERVO-N3-DE",
-  n2de: "CUERVO-N2-DE",
-};
+// ボーナスコードが存在するレベルの一覧（コードそのものではない。コード
+// 自体はenv.BONUS_CODES_JSONというCloudflareシークレットの中にだけある）。
+// これはURLパスの検証にしか使わないので、公開されても問題ない。
+const BONUS_LEVELS = [
+  "n5", "n4", "n3", "n2",
+  "n5en", "n4en", "n3en", "n2en",
+  "n5pt", "n4pt", "n3pt", "n2pt",
+  "n5fr", "n4fr", "n3fr", "n2fr",
+  "n5de", "n4de", "n3de", "n2de",
+];
 
-// Cookieの署名に使うだけの秘密鍵（ブラウザには送らない）。
-// この値自体は人には見せない運用で問題ない - 変更したい場合は
-// この値を書き換えてデプロイすれば、既に発行済みのCookieは
-// 一斉に無効になる。
-const COOKIE_SECRET = "96b901f122c20870ae1113170abde351fd5aebc2b1e9e8358af2d173f53dbea2";
+let cachedBonusCodes = null;
+function getBonusCodes(env) {
+  if (cachedBonusCodes) return cachedBonusCodes;
+  // env.BONUS_CODES_JSON は `wrangler secret put BONUS_CODES_JSON` で
+  // 設定する、{"n5": "CUERVO-N5", ...} 形式のJSON文字列。
+  cachedBonusCodes = JSON.parse(env.BONUS_CODES_JSON);
+  return cachedBonusCodes;
+}
 
 // Cookie名はレベルごとに分けている（n5_bonus, n4_bonus, ...）ので、
 // 例えばN5の本の特典だけ解放している状態でも、N4のボーナスまで
@@ -63,7 +51,9 @@ function bonusCookieName(level) {
 }
 
 const BONUS_COOKIE_MAX_AGE_SECONDS = 60 * 60 * 24 * 365; // 1年
-const BONUS_DATA_PATH_PATTERN = /^\/data\/bonus_(n5en|n4en|n3en|n5pt|n4pt|n3pt|n2pt|n5fr|n4fr|n3fr|n2fr|n5de|n4de|n3de|n2de|n5|n4|n3|n2)\.json$/;
+const BONUS_DATA_PATH_PATTERN = new RegExp(
+  `^/data/bonus_(${BONUS_LEVELS.join("|")})\\.json$`
+);
 
 async function hmacHex(message, secret) {
   const key = await crypto.subtle.importKey(
@@ -85,18 +75,18 @@ function readCookie(request, name) {
   return match ? decodeURIComponent(match[1]) : null;
 }
 
-async function isValidBonusCookie(value, level) {
+async function isValidBonusCookie(value, level, env) {
   if (!value) return false;
   const separatorIndex = value.indexOf(".");
   if (separatorIndex === -1) return false;
   const payload = value.slice(0, separatorIndex);
   const signature = value.slice(separatorIndex + 1);
   if (payload !== level) return false;
-  const expected = await hmacHex(payload, COOKIE_SECRET);
+  const expected = await hmacHex(payload, env.COOKIE_SECRET);
   return signature === expected;
 }
 
-async function handleRedeem(request) {
+async function handleRedeem(request, env) {
   let body;
   try {
     body = await request.json();
@@ -108,7 +98,7 @@ async function handleRedeem(request) {
   }
 
   const level = String(body && body.level ? body.level : "").toLowerCase();
-  const validCode = BONUS_CODES[level];
+  const validCode = getBonusCodes(env)[level];
   if (!validCode) {
     return new Response(JSON.stringify({ ok: false }), {
       status: 400,
@@ -126,7 +116,7 @@ async function handleRedeem(request) {
     });
   }
 
-  const signature = await hmacHex(level, COOKIE_SECRET);
+  const signature = await hmacHex(level, env.COOKIE_SECRET);
   const cookieValue = `${level}.${signature}`;
 
   const headers = new Headers({ "content-type": "application/json" });
@@ -142,7 +132,7 @@ export default {
     const url = new URL(request.url);
 
     if (request.method === "POST" && url.pathname === "/api/redeem") {
-      return handleRedeem(request);
+      return handleRedeem(request, env);
     }
 
     // ボーナス問題データそのものは、対応するレベルの有効なCookieを持つ
@@ -154,7 +144,7 @@ export default {
     if (bonusMatch) {
       const level = bonusMatch[1];
       const cookieValue = readCookie(request, bonusCookieName(level));
-      const valid = await isValidBonusCookie(cookieValue, level);
+      const valid = await isValidBonusCookie(cookieValue, level, env);
       if (!valid) {
         return new Response("Not found", { status: 404 });
       }
@@ -169,9 +159,11 @@ export default {
     }
 
     const html = await response.text();
+    // <head>に属性が付いていても（将来 <head lang="..."> 等になっても）
+    // 確実に一致するよう、タグの開き括弧だけで判定する。
     const injected = html.replace(
-      "<head>",
-      `<head><script>window.CF_COUNTRY=${JSON.stringify(country)};</script>`
+      /<head(\s[^>]*)?>/i,
+      (match) => `${match}<script>window.CF_COUNTRY=${JSON.stringify(country)};</script>`
     );
 
     const headers = new Headers(response.headers);

@@ -27,22 +27,22 @@
       </picture>
       Karasu
     </a>
-    <nav class="site-nav">
-      <a href="/#niveles">Practicar</a>
-      <a href="/#libros">Libros</a>
+    <nav class="site-nav" id="site-nav">
+      <a href="/#niveles" id="nav-practice">Practicar</a>
+      <a href="/#libros" id="nav-books">Libros</a>
     </nav>
   </div>
 </header>
 
 <main class="quiz-shell">
   <div class="question-card result-card">
-    <h2>Este camino no lleva a ninguna parte</h2>
-    <p>
+    <h2 id="page-heading">Este camino no lleva a ninguna parte</h2>
+    <p id="page-intro">
       La página que buscas no existe o cambió de dirección. Vuelve al
       inicio para elegir tu nivel o ver los libros.
     </p>
     <div class="cta">
-      <a class="btn btn-primary" href="/">← Volver al inicio</a>
+      <a class="btn btn-primary" href="/" id="home-link">← Volver al inicio</a>
     </div>
   </div>
 </main>
@@ -55,6 +55,78 @@
 
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
+
+  // 404は存在しないURLに対して配信されるので、/de/や/en/のような
+  // 言語プレフィックスごとに別ファイルを用意する代わりに、実際にアクセス
+  // された場所(location.pathname)から言語を推測してここで文言を出し分ける。
+  // 該当するプレフィックスがなければスペイン語(ルート)のまま。
+  const STRINGS = {
+    en: {
+      htmlLang: "en",
+      title: "Page not found — Karasu",
+      heading: "This path leads nowhere",
+      intro: "The page you're looking for doesn't exist or moved. Go back home to pick your level or browse the books.",
+      cta: "← Back to home",
+      home: "/en/",
+      navPractice: "Practice",
+      navBooks: "Books",
+      levelsAnchor: "#levels",
+      booksAnchor: "#books",
+    },
+    pt: {
+      htmlLang: "pt",
+      title: "Página não encontrada — Karasu",
+      heading: "Este caminho não leva a lugar nenhum",
+      intro: "A página que você procura não existe ou mudou de endereço. Volte ao início para escolher seu nível ou ver os livros.",
+      cta: "← Voltar ao início",
+      home: "/pt/",
+      navPractice: "Praticar",
+      navBooks: "Livros",
+      levelsAnchor: "#niveis",
+      booksAnchor: "#livros",
+    },
+    fr: {
+      htmlLang: "fr",
+      title: "Page introuvable — Karasu",
+      heading: "Ce chemin ne mène nulle part",
+      intro: "La page que vous cherchez n'existe pas ou a changé d'adresse. Retournez à l'accueil pour choisir votre niveau ou consulter les livres.",
+      cta: "← Retour à l'accueil",
+      home: "/fr/",
+      navPractice: "Pratiquer",
+      navBooks: "Livres",
+      levelsAnchor: "#niveaux",
+      booksAnchor: "#livres",
+    },
+    de: {
+      htmlLang: "de",
+      title: "Seite nicht gefunden — Karasu",
+      heading: "Dieser Weg führt ins Nichts",
+      intro: "Die gesuchte Seite existiert nicht mehr oder wurde verschoben. Kehre zur Startseite zurück, um dein Niveau zu wählen oder die Bücher zu sehen.",
+      cta: "← Zurück zur Startseite",
+      home: "/de/",
+      navPractice: "Üben",
+      navBooks: "Bücher",
+      levelsAnchor: "#levels",
+      booksAnchor: "#books",
+    },
+  };
+
+  const prefixMatch = window.location.pathname.match(/^\/(en|pt|fr|de)\//);
+  const strings = prefixMatch ? STRINGS[prefixMatch[1]] : null;
+
+  if (strings) {
+    document.documentElement.lang = strings.htmlLang;
+    document.title = strings.title;
+    document.getElementById("page-heading").textContent = strings.heading;
+    document.getElementById("page-intro").textContent = strings.intro;
+    document.getElementById("home-link").textContent = strings.cta;
+    document.getElementById("home-link").setAttribute("href", strings.home);
+    document.querySelector(".brand").setAttribute("href", strings.home);
+    document.getElementById("nav-practice").textContent = strings.navPractice;
+    document.getElementById("nav-practice").setAttribute("href", strings.home + strings.levelsAnchor);
+    document.getElementById("nav-books").textContent = strings.navBooks;
+    document.getElementById("nav-books").setAttribute("href", strings.home + strings.booksAnchor);
+  }
 </script>
 <!-- Cloudflare Web Analytics -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "62372531ec18437da19a956475157b62"}'></script>

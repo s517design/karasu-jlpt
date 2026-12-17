@@ -1,0 +1,290 @@
+[
+  {
+    "id": "bonus_n2en_001",
+    "grammar_point": "〜極まりない",
+    "question_ja": "彼のたいどは失礼（　　）。",
+    "choices": [
+      "にひきかえ",
+      "にすぎない",
+      "極まりない",
+      "にほかならない"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_en": "〜極まりない (extremely) attaches to a な-adjective stem to emphasize something negative to the utmost degree.",
+    "answer_sentence_ja": "彼のたいどは失礼極まりない。",
+    "answer_sentence_en": "His attitude is extremely rude."
+  },
+  {
+    "id": "bonus_n2en_002",
+    "grammar_point": "〜てやまない",
+    "question_ja": "ご多幸を願っ（　　）。",
+    "choices": [
+      "てしかたない",
+      "てはいられない",
+      "てばかりいる",
+      "てやまない"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_en": "〜てやまない (never stop ...-ing, wholeheartedly) expresses a strong, sincere feeling, used in formal contexts.",
+    "answer_sentence_ja": "ご多幸を願ってやまない。",
+    "answer_sentence_en": "I sincerely wish you every happiness."
+  },
+  {
+    "id": "bonus_n2en_003",
+    "grammar_point": "〜なくはない",
+    "question_ja": "彼の言うこともわから（　　）が、やはりなっとくできない。",
+    "choices": [
+      "どころではない",
+      "なくはない",
+      "ないかぎり",
+      "ではすまない"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_en": "〜なくはない (it's not that... not, to some extent) is a double negative that softens a statement.",
+    "answer_sentence_ja": "彼の言うこともわからなくはないが、やはりなっとくできない。",
+    "answer_sentence_en": "It's not that I don't understand what he's saying, but I still can't accept it."
+  },
+  {
+    "id": "bonus_n2en_004",
+    "grammar_point": "〜ないまでも",
+    "question_ja": "毎日とは言わ（　　）、週に一度は運動したほうがいい。",
+    "choices": [
+      "ないことには",
+      "ないかぎり",
+      "ないながらも",
+      "ないまでも"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_en": "〜ないまでも (even if not to the extent of..., while not) softens a demand by proposing a lesser degree.",
+    "answer_sentence_ja": "毎日とは言わないまでも、週に一度は運動したほうがいい。",
+    "answer_sentence_en": "Even if not every day, you should exercise at least once a week."
+  },
+  {
+    "id": "bonus_n2en_005",
+    "grammar_point": "〜ことなしに",
+    "question_ja": "努力する（　　）、せいこうはありえない。",
+    "choices": [
+      "ことだし",
+      "ことなしに",
+      "ことから",
+      "ことのないよう"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_en": "〜ことなしに (without doing something) is a literary form of 〜ないで/〜ずに.",
+    "answer_sentence_ja": "努力することなしに、せいこうはありえない。",
+    "answer_sentence_en": "There can be no success without effort."
+  },
+  {
+    "id": "bonus_n2en_006",
+    "grammar_point": "〜べからず",
+    "question_ja": "しばふに入る（　　）。",
+    "choices": [
+      "べきではない",
+      "はずがない",
+      "わけがない",
+      "べからず"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_en": "〜べからず (must not / forbidden) is a very formal, written form typical of signs and notices.",
+    "answer_sentence_ja": "しばふに入るべからず。",
+    "answer_sentence_en": "Keep off the grass."
+  },
+  {
+    "id": "bonus_n2en_007",
+    "grammar_point": "〜限りだ",
+    "question_ja": "一人で海外に留学するなんて、うらやましい（　　）。",
+    "choices": [
+      "限りだ",
+      "かぎりではない",
+      "にすぎない",
+      "ほかない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_en": "〜限りだ (extremely, I couldn't be more...) expresses a very strong personal feeling.",
+    "answer_sentence_ja": "一人で海外に留学するなんて、うらやましい限りだ。",
+    "answer_sentence_en": "Going off to study abroad all by yourself—I'm so envious."
+  },
+  {
+    "id": "bonus_n2en_008",
+    "grammar_point": "〜（よ）うにも〜ない",
+    "question_ja": "足が痛くて、歩こう（　　）歩けない。",
+    "choices": [
+      "ものなら",
+      "としても",
+      "にも",
+      "どころか"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_en": "〜（よ）うにも〜ない (even if I wanted to..., I can't) expresses that even with the intention to do something, it is physically impossible.",
+    "answer_sentence_ja": "足が痛くて、歩こうにも歩けない。",
+    "answer_sentence_en": "My foot hurts so much that even if I wanted to walk, I can't."
+  },
+  {
+    "id": "bonus_n2en_009",
+    "grammar_point": "〜始末だ",
+    "question_ja": "何度も注意したのに、彼はまた遅刻する（　　）。",
+    "choices": [
+      "始末だ",
+      "ところだ",
+      "しまつに",
+      "かぎりだ"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_en": "〜始末だ (ending up in the unfortunate situation of...) is used to criticize a negative outcome after a series of events.",
+    "answer_sentence_ja": "何度も注意したのに、彼はまた遅刻する始末だ。",
+    "answer_sentence_en": "Even though I warned him many times, he ended up being late again."
+  },
+  {
+    "id": "bonus_n2en_010",
+    "grammar_point": "〜てからというもの",
+    "question_ja": "子供が生まれ（　　）、生活が大きく変わった。",
+    "choices": [
+      "てからでも",
+      "てからすぐ",
+      "てからというもの",
+      "てからでないと"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_en": "〜てからというもの (ever since..., from that point on) emphasizes a lasting change following an event.",
+    "answer_sentence_ja": "子供が生まれてからというもの、生活が大きく変わった。",
+    "answer_sentence_en": "Ever since my child was born, my life has changed a great deal."
+  },
+  {
+    "id": "bonus_n2en_011",
+    "grammar_point": "〜ずじまい",
+    "question_ja": "結局、彼には会わ（　　）、旅行が終わった。",
+    "choices": [
+      "ずじまいで",
+      "ずにはいられず",
+      "ないことには",
+      "ないかぎり"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_en": "〜ずじまい (to end up not having done something one wanted to do) expresses a frustrating outcome.",
+    "answer_sentence_ja": "結局、彼には会わずじまいで、旅行が終わった。",
+    "answer_sentence_en": "In the end, the trip was over without my ever getting to see him."
+  },
+  {
+    "id": "bonus_n2en_012",
+    "grammar_point": "〜にたえない",
+    "question_ja": "その話は聞く（　　）ひどいものだった。",
+    "choices": [
+      "にたえない",
+      "てやまない",
+      "にすぎない",
+      "にかたくない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_en": "〜にたえない (unbearable to..., deplorable) is used with verbs like 聞く/見る to express that something is too bad to bear.",
+    "answer_sentence_ja": "その話は聞くにたえないひどいものだった。",
+    "answer_sentence_en": "That story was so terrible it was unbearable to listen to."
+  },
+  {
+    "id": "bonus_n2en_013",
+    "grammar_point": "〜なりに",
+    "question_ja": "子供は子供（　　）、いろいろ考えているものだ。",
+    "choices": [
+      "だけに",
+      "なくして",
+      "ながらに",
+      "なりに"
+    ],
+    "correct_index": 3,
+    "explanation_ja": "",
+    "explanation_en": "〜なりに (in one's own way, within one's own capacity) indicates that someone does something according to their own ability or circumstances.",
+    "answer_sentence_ja": "子供は子供なりに、いろいろ考えているものだ。",
+    "answer_sentence_en": "Children, in their own way, think about all sorts of things."
+  },
+  {
+    "id": "bonus_n2en_014",
+    "grammar_point": "〜もさることながら",
+    "question_ja": "この店は味（　　）、サービスの良さでも有名だ。",
+    "choices": [
+      "にひきかえ",
+      "もさることながら",
+      "はもちろん",
+      "はおろか"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_en": "〜もさることながら (not only... but also) indicates that, in addition to the first point (already notable), the second point stands out too.",
+    "answer_sentence_ja": "この店は味もさることながら、サービスの良さでも有名だ。",
+    "answer_sentence_en": "This restaurant is famous not only for its taste but also for its excellent service."
+  },
+  {
+    "id": "bonus_n2en_015",
+    "grammar_point": "〜いかんでは",
+    "question_ja": "天気（　　）、試合は中止になるかもしれない。",
+    "choices": [
+      "とあって",
+      "にかけては",
+      "いかんでは",
+      "にあって"
+    ],
+    "correct_index": 2,
+    "explanation_ja": "",
+    "explanation_en": "〜いかんでは (depending on how... turns out) indicates that the outcome depends on a certain condition.",
+    "answer_sentence_ja": "天気いかんでは、試合は中止になるかもしれない。",
+    "answer_sentence_en": "Depending on the weather, the match might be cancelled."
+  },
+  {
+    "id": "bonus_n2en_016",
+    "grammar_point": "〜に足る",
+    "question_ja": "彼は信頼する（　　）人物だ。",
+    "choices": [
+      "に足る",
+      "にひきかえ",
+      "にたえる",
+      "にかたくない"
+    ],
+    "correct_index": 0,
+    "explanation_ja": "",
+    "explanation_en": "〜に足る (worthy of..., sufficient to) indicates that something or someone deserves a certain action or evaluation.",
+    "answer_sentence_ja": "彼は信頼するに足る人物だ。",
+    "answer_sentence_en": "He is a person worthy of trust."
+  },
+  {
+    "id": "bonus_n2en_017",
+    "grammar_point": "〜てまで",
+    "question_ja": "お金のために、友達を裏切っ（　　）せいこうしたくない。",
+    "choices": [
+      "ているうちに",
+      "てまで",
+      "てからというもの",
+      "てからでないと"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_en": "〜てまで (even to the extent of doing something) shows that something is an excessive sacrifice.",
+    "answer_sentence_ja": "お金のために、友達を裏切ってまでせいこうしたくない。",
+    "answer_sentence_en": "I don't want to succeed to the point of betraying a friend for money."
+  },
+  {
+    "id": "bonus_n2en_018",
+    "grammar_point": "〜ぐるみ",
+    "question_ja": "この町では、家族（　　）で祭りを楽しんでいる。",
+    "choices": [
+      "かたがた",
+      "ぐるみ",
+      "ながらに",
+      "ずくめ"
+    ],
+    "correct_index": 1,
+    "explanation_ja": "",
+    "explanation_en": "〜ぐるみ (including everyone/everything, as a whole) indicates that something involves an entire group, not just part of it.",
+    "answer_sentence_ja": "この町では、家族ぐるみで祭りを楽しんでいる。",
+    "answer_sentence_en": "In this town, they enjoy the festival together, the whole family included."
+  }
+]
