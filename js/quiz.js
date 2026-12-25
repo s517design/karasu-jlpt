@@ -70,6 +70,8 @@ const UI_STRINGS = {
     reviewCompleteTitle: "¡Repaso terminado!",
     reviewCompleteMessage: (total) =>
       `Repasaste ${total} pregunta${total === 1 ? "" : "s"} que habías fallado antes. ¡Sigue así!`,
+    srsNote:
+      "Estas preguntas te volverán a aparecer en los próximos días —con más frecuencia las que fallaste— hasta que las domines.",
     bonusCompleteTitleHTML: '¡Completaste el simulacro extra de <span data-level-label></span>!',
     ranks: [
       { min: 0.8, label: "🐦‍⬛ Cuervo veterano", message: "Vuelas alto: dominas la mayoría de este tramo del camino. Sigue así y el siguiente nivel será aún más tuyo." },
@@ -121,6 +123,8 @@ const UI_STRINGS = {
     reviewCompleteTitle: "Review complete!",
     reviewCompleteMessage: (total) =>
       `You reviewed ${total} question${total === 1 ? "" : "s"} you missed before. Keep it up!`,
+    srsNote:
+      "These questions will keep resurfacing over the next few days — more often the ones you missed — until you've mastered them.",
     bonusCompleteTitleHTML: 'You completed the <span data-level-label></span> bonus mock exam!',
     ranks: [
       { min: 0.8, label: "🐦‍⬛ Veteran crow", message: "You're flying high: you've mastered most of this stretch of the path. Keep it up." },
@@ -169,6 +173,8 @@ const UI_STRINGS = {
     reviewCompleteTitle: "Revisão concluída!",
     reviewCompleteMessage: (total) =>
       `Você revisou ${total} pergunta${total === 1 ? "" : "s"} que tinha errado antes. Continue assim!`,
+    srsNote:
+      "Essas perguntas vão voltar a aparecer nos próximos dias — com mais frequência as que você errou — até que você as domine.",
     bonusCompleteTitleHTML: 'Você completou o simulado extra de <span data-level-label></span>!',
     ranks: [
       { min: 0.8, label: "🐦‍⬛ Corvo veterano", message: "Você está voando alto: domina a maior parte deste trecho do caminho. Continue assim e o próximo nível será ainda mais seu." },
@@ -217,6 +223,8 @@ const UI_STRINGS = {
     reviewCompleteTitle: "Révision terminée !",
     reviewCompleteMessage: (total) =>
       `Tu as révisé ${total} question${total === 1 ? "" : "s"} où tu avais fait une erreur. Continue comme ça !`,
+    srsNote:
+      "Ces questions reviendront dans les prochains jours — plus souvent celles que tu as ratées — jusqu'à ce que tu les maîtrises.",
     bonusCompleteTitleHTML: "Tu as terminé l'examen blanc bonus de <span data-level-label></span> !",
     ranks: [
       { min: 0.8, label: "🐦‍⬛ Corbeau vétéran", message: "Tu voles haut : tu maîtrises la plus grande partie de ce tronçon du chemin. Continue comme ça, et le niveau suivant sera encore plus à toi." },
@@ -265,6 +273,8 @@ const UI_STRINGS = {
     reviewCompleteTitle: "Wiederholung abgeschlossen!",
     reviewCompleteMessage: (total) =>
       `Du hast ${total} Frage${total === 1 ? "" : "n"} wiederholt, die du zuvor falsch hattest. Weiter so!`,
+    srsNote:
+      "Diese Fragen tauchen in den nächsten Tagen wieder auf – die, die du falsch hattest, öfter – bis du sie sicher beherrschst.",
     bonusCompleteTitleHTML: 'Du hast die Bonus-Probeprüfung <span data-level-label></span> abgeschlossen!',
     ranks: [
       { min: 0.8, label: "🐦‍⬛ Erfahrene Krähe", message: "Du fliegst hoch: Du beherrschst den größten Teil dieser Etappe. Weiter so, dann gehört dir auch das nächste Niveau." },
@@ -385,6 +395,34 @@ function shuffle(array) {
   return copy;
 }
 
+// Quizインスタンスの外（出題プールを組み立てる時点）でも使うので、
+// Quiz.progressKey()と同じロジックを独立した関数にしている。
+function computeProgressKey(level, type) {
+  if (type === "vocab") return `${level}-vocab`;
+  if (type === "bonus") return `${level}-bonus`;
+  return level;
+}
+
+// 出題プールの中から、間隔反復（srsState/recordSrsResult、progress.js側）で
+// 「今日出すべき」と判定された問題を優先してcount問選ぶ。期限が来た問題
+// （一度も解いていない問題も含む）をまず集め、それだけで足りない分は
+// 期限が一番近いものから埋める。こうすることでクイズの出題数自体は
+// 今まで通り変わらず、中身の選ばれ方だけが間隔反復を反映する。
+function pickSrsQuestions(progressKey, pool, count) {
+  const now = Date.now();
+  const withState = pool.map((q) => ({ q, state: srsState(progressKey, q.id) }));
+  const due = withState.filter((item) => item.state.dueAt <= now);
+  const notDue = withState
+    .filter((item) => item.state.dueAt > now)
+    .sort((a, b) => a.state.dueAt - b.state.dueAt);
+
+  const chosen = shuffle(due).slice(0, count);
+  if (chosen.length < count) {
+    chosen.push(...notDue.slice(0, count - chosen.length));
+  }
+  return shuffle(chosen.map((item) => item.q));
+}
+
 class Quiz {
   constructor(questions, level, options = {}) {
     this.level = level;
@@ -486,6 +524,13 @@ class Quiz {
       this.wrongQuestions.push(q);
     }
 
+    // 診断テスト（isPlacement）は複数レベルを横断する一度きりの出題なので、
+    // 間隔反復の対象にはしない（isReviewの再出題は対象にする：同じ問題を
+    // もう一度正解したなら、それも間隔反復上は正解の実績として数えてよい）。
+    if (!this.isPlacement) {
+      recordSrsResult(this.progressKey(), q.id, isCorrect);
+    }
+
     if (this.isPlacement && q._sourceLevel) {
       const tally = this.placementTally[q._sourceLevel];
       tally.total += 1;
@@ -537,7 +582,9 @@ class Quiz {
     const total = this.questions.length;
     const rankEl = document.getElementById("result-rank");
     const titleEl = document.getElementById("result-title");
+    const srsNoteEl = document.getElementById("srs-note");
     document.getElementById("result-score").textContent = `${this.score} / ${total}`;
+    if (srsNoteEl) srsNoteEl.hidden = true;
 
     if (this.isReview) {
       titleEl.textContent = this.strings.reviewCompleteTitle;
@@ -580,6 +627,11 @@ class Quiz {
         buyBtn.setAttribute("data-book", this.level);
         wireUpBookLinks(this.els.resultShell);
         this.setUpNextLevel();
+
+        if (srsNoteEl) {
+          srsNoteEl.textContent = this.strings.srsNote;
+          srsNoteEl.hidden = false;
+        }
       }
 
       document.getElementById("share-cta").hidden = false;
@@ -644,9 +696,7 @@ class Quiz {
   }
 
   progressKey() {
-    if (this.type === "vocab") return `${this.level}-vocab`;
-    if (this.type === "bonus") return `${this.level}-bonus`;
-    return this.level;
+    return computeProgressKey(this.level, this.type);
   }
 
   setUpNextLevel() {
@@ -812,7 +862,12 @@ async function initLevelQuiz() {
   const pool = await fetchLevelQuestions(level, type);
   // El simulacro extra se presenta completo y en su orden original (como
   // un simulacro real), no como una muestra aleatoria de 12 preguntas.
-  const questions = type === "bonus" ? pool : shuffle(pool).slice(0, QUESTIONS_PER_QUIZ);
+  // Las demás (grammar/vocab) sí son una muestra de 12, elegida con
+  // repetición espaciada: prioriza lo que ya toca repasar hoy.
+  const questions =
+    type === "bonus"
+      ? pool
+      : pickSrsQuestions(computeProgressKey(level, type), pool, QUESTIONS_PER_QUIZ);
   new Quiz(questions, level, { skipShuffle: true, type });
 }
 

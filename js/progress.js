@@ -54,3 +54,51 @@ function renderBestScores(root) {
 document.addEventListener("DOMContentLoaded", () => {
   renderBestScores();
 });
+
+/*
+ * 間隔反復（Leitner方式）の状態を、自己ベストと同じくブラウザの
+ * localStorageだけに保存する仕組み。サーバーには何も送信されない。
+ *
+ * 各問題はbox（0〜SRS_MAX_BOX）を持つ。正解すると箱が1つ上がり、次に
+ * 出題されるまでの間隔（SRS_INTERVAL_DAYS）が延びる。不正解だと箱0に
+ * 戻り、次回のクイズですぐまた出題の候補になる。
+ */
+const SRS_KEY = "karasu_srs";
+const SRS_INTERVAL_DAYS = [0, 1, 3, 7, 16, 35];
+const SRS_MAX_BOX = SRS_INTERVAL_DAYS.length - 1;
+const SRS_DAY_MS = 24 * 60 * 60 * 1000;
+
+function loadSrs() {
+  try {
+    return JSON.parse(localStorage.getItem(SRS_KEY)) || {};
+  } catch (err) {
+    return {};
+  }
+}
+
+function saveSrs(all) {
+  try {
+    localStorage.setItem(SRS_KEY, JSON.stringify(all));
+  } catch (err) {
+    // localStorageが使えない環境（プライベートモード等）では何もしない
+  }
+}
+
+// progressKeyごと（レベル・種別ごと）に、問題idに対する箱の状態を分けて
+// 持つ。これにより例えばn5の文法とn5の語彙は別々に間隔反復が進む。
+function srsState(progressKey, questionId) {
+  const bucket = loadSrs()[progressKey] || {};
+  return bucket[questionId] || { box: 0, dueAt: 0 };
+}
+
+function recordSrsResult(progressKey, questionId, isCorrect) {
+  const all = loadSrs();
+  const bucket = all[progressKey] || (all[progressKey] = {});
+  const previousBox = (bucket[questionId] || { box: 0 }).box;
+  const nextBox = isCorrect ? Math.min(previousBox + 1, SRS_MAX_BOX) : 0;
+  bucket[questionId] = {
+    box: nextBox,
+    dueAt: Date.now() + SRS_INTERVAL_DAYS[nextBox] * SRS_DAY_MS,
+  };
+  saveSrs(all);
+}

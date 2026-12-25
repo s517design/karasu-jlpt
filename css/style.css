@@ -535,6 +535,11 @@ section {
   padding: 5px 16px;
   margin-bottom: 18px;
 }
+.srs-note {
+  font-size: 0.85rem;
+  color: var(--color-ink-soft);
+  margin-top: 10px;
+}
 .result-card .cta {
   margin-top: 26px;
   padding-top: 26px;
