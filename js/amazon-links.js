@@ -246,6 +246,28 @@ const BOOKS = {
     title: "JLPT N2 Grammatik und Praxis",
     lang: "de",
   },
+  // ドイツ語版の「基礎」シリーズ（Japanisch-Grammatik-Kompass）。他言語版とは
+  // 別のKindle商品（別のASIN）なので、別のキーで管理する。
+  curso1de: {
+    asin: "B0HWTLRS7Q",
+    title: "Japanisch-Grammatik-Kompass 1",
+    lang: "de",
+  },
+  curso2de: {
+    asin: "B0HWSWWM4T",
+    title: "Japanisch-Grammatik-Kompass 2",
+    lang: "de",
+  },
+  curso3de: {
+    asin: "B0HXP6B522",
+    title: "Japanisch-Grammatik-Kompass 3 – Keigo",
+    lang: "de",
+  },
+  ejercicios_n3de: {
+    asin: "B0HXPDV2MR",
+    title: "Japanisch-Grammatik-Kompass 4 – JLPT N3",
+    lang: "de",
+  },
 };
 
 // 言語コード（navigator.languageの値）→ Amazonの国別ドメイン
