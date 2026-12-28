@@ -315,6 +315,97 @@ section {
   text-wrap: pretty;
 }
 
+/* ----- 文法記事ページ（/gramatica/ 配下） ----- */
+.article-wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding-inline: 20px;
+}
+.breadcrumb {
+  font-size: 0.85rem;
+  color: var(--color-ink-soft);
+  margin-bottom: 20px;
+}
+.breadcrumb a {
+  color: var(--color-ink-soft);
+}
+.article-header h1 {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  color: var(--color-primary);
+  margin-bottom: 10px;
+}
+.article-header .lead {
+  color: var(--color-ink-soft);
+  font-size: 1.05rem;
+  text-wrap: pretty;
+}
+.article h2 {
+  font-size: 1.3rem;
+  margin-top: 2.2em;
+  margin-bottom: 0.6em;
+}
+.article h3 {
+  font-size: 1.05rem;
+  margin-top: 1.6em;
+  margin-bottom: 0.5em;
+}
+.article p,
+.article li {
+  color: var(--color-ink-soft);
+}
+.article ul,
+.article ol {
+  padding-left: 1.3em;
+  margin-bottom: 1.2em;
+}
+.article li {
+  margin-bottom: 0.5em;
+}
+.article .callout {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-accent);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin: 1.6em 0;
+}
+.article .callout p:last-child {
+  margin-bottom: 0;
+}
+.article table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.4em 0;
+  font-size: 0.95rem;
+}
+.article th,
+.article td {
+  text-align: left;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  vertical-align: top;
+}
+.article th {
+  background: var(--color-surface-soft);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+}
+.article .jp {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+.article-cta {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 26px 24px;
+  text-align: center;
+  margin: 2.4em 0;
+}
+.article-cta p {
+  margin-bottom: 1em;
+}
+
 /* ----- 本のカテゴリー分け ----- */
 .book-category {
   margin-top: 64px;
