@@ -34,6 +34,7 @@ const BEST_SCORE_TEXT = {
   pt: (score, total) => `Sua melhor pontuação: ${score} / ${total}`,
   fr: (score, total) => `Ton meilleur score : ${score} / ${total}`,
   de: (score, total) => `Deine Bestleistung: ${score} / ${total}`,
+  en: (score, total) => `Your best score: ${score} / ${total}`,
 };
 
 function renderBestScores(root) {
@@ -53,7 +54,18 @@ function renderBestScores(root) {
 
 document.addEventListener("DOMContentLoaded", () => {
   renderBestScores();
+  renderStreak();
 });
+
+// オフラインでもクイズを続けられるようにするService Worker（sw.js）。
+// ページの表示自体を遅らせないよう、load後に登録する。
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch(() => {
+      // 登録に失敗しても、オフライン対応が無いだけでサイト自体は使える
+    });
+  });
+}
 
 /*
  * 間隔反復（Leitner方式）の状態を、自己ベストと同じくブラウザの
@@ -101,4 +113,81 @@ function recordSrsResult(progressKey, questionId, isCorrect) {
     dueAt: Date.now() + SRS_INTERVAL_DAYS[nextBox] * SRS_DAY_MS,
   };
   saveSrs(all);
+}
+
+/*
+ * 連続学習日数（ストリーク）。クイズを1回完走するたびに「今日は勉強した」
+ * と記録し、前回の記録日が昨日ならカウントを伸ばす、それより前なら1に
+ * 戻す。自己ベストと同じくlocalStorageのみで、サーバーには送らない。
+ */
+const STREAK_KEY = "karasu_streak";
+const ONE_DAY_MS = 24 * 60 * 60 * 1000;
+
+// サーバー不要のローカル日付文字列（UTCではなく端末のタイムゾーン基準）。
+function todayDateString() {
+  const d = new Date();
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+
+function daysSinceDateString(dateString) {
+  const then = new Date(`${dateString}T00:00:00`);
+  const now = new Date(`${todayDateString()}T00:00:00`);
+  return Math.round((now - then) / ONE_DAY_MS);
+}
+
+function loadStreak() {
+  try {
+    return JSON.parse(localStorage.getItem(STREAK_KEY)) || { count: 0, lastDate: null };
+  } catch (err) {
+    return { count: 0, lastDate: null };
+  }
+}
+
+function recordStudyDay() {
+  try {
+    const streak = loadStreak();
+    const today = todayDateString();
+    if (streak.lastDate === today) return; // 今日はもう記録済み
+    const gap = streak.lastDate ? daysSinceDateString(streak.lastDate) : null;
+    streak.count = gap === 1 ? streak.count + 1 : 1;
+    streak.lastDate = today;
+    localStorage.setItem(STREAK_KEY, JSON.stringify(streak));
+  } catch (err) {
+    // localStorageが使えない環境（プライベートモード等）では何もしない
+  }
+}
+
+// 今日分をまだ勉強していなくても、昨日までのストリークは「継続中」として
+// 見せる（今日やらないと途切れる、という表示にはしない）。
+function currentStreakCount() {
+  const streak = loadStreak();
+  if (!streak.lastDate) return 0;
+  const gap = daysSinceDateString(streak.lastDate);
+  return gap <= 1 ? streak.count : 0;
+}
+
+const STREAK_TEXT = {
+  es: (n) => (n === 1 ? "🔥 1 día seguido estudiando" : `🔥 ${n} días seguidos estudiando`),
+  pt: (n) => (n === 1 ? "🔥 1 dia seguido estudando" : `🔥 ${n} dias seguidos estudando`),
+  fr: (n) => (n === 1 ? "🔥 1 jour d'affilée" : `🔥 ${n} jours d'affilée`),
+  de: (n) => (n === 1 ? "🔥 1 Tag in Folge" : `🔥 ${n} Tage in Folge`),
+  en: (n) => (n === 1 ? "🔥 1-day streak" : `🔥 ${n}-day streak`),
+};
+
+function renderStreak(root) {
+  const scope = root || document;
+  const el = scope.querySelector("[data-streak]");
+  if (!el) return;
+  const count = currentStreakCount();
+  if (count < 1) {
+    el.hidden = true;
+    return;
+  }
+  const lang = document.documentElement.lang || "es";
+  const streakText = STREAK_TEXT[lang] || STREAK_TEXT.es;
+  el.textContent = streakText(count);
+  el.hidden = false;
 }

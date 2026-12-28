@@ -637,6 +637,7 @@ class Quiz {
       document.getElementById("share-cta").hidden = false;
       this.setUpShareButton(total);
       saveBestScore(this.progressKey(), this.score, total);
+      recordStudyDay();
     }
 
     this.setUpReviewBox();

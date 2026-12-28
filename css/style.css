@@ -179,6 +179,16 @@ img {
   margin: 0 0 1.6em;
   text-wrap: pretty;
 }
+.streak-badge {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  background: var(--color-accent-soft);
+  border-radius: 999px;
+  padding: 6px 14px;
+  margin: 0 0 1.4em;
+}
 .hero-actions {
   display: flex;
   gap: 14px;
