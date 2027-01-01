@@ -268,6 +268,11 @@ const BOOKS = {
     title: "Japanisch-Grammatik-Kompass 4 – JLPT N3",
     lang: "de",
   },
+  cuentosde: {
+    asin: "B0HYMHL4T2",
+    title: "13 Japanische Volksmärchen",
+    lang: "de",
+  },
 };
 
 // 言語コード（navigator.languageの値）→ Amazonの国別ドメイン
