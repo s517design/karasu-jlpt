@@ -490,6 +490,19 @@ section {
 .book-card .btn {
   margin-top: auto;
 }
+.book-card .book-other-langs {
+  font-size: 0.8rem;
+  color: var(--color-ink-soft);
+  margin-bottom: 0;
+}
+.book-card .book-other-langs a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+.book-card .book-other-langs a:hover,
+.book-card .book-other-langs a:focus-visible {
+  text-decoration: underline;
+}
 
 /* ----- クイズ ----- */
 .quiz-shell {

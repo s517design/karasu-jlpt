@@ -14,39 +14,47 @@
 // "/dp/XXXXXXXXXX" の部分から取れる10文字のコードです。
 const BOOKS = {
   n5: {
+    series: "n5",
     asin: "B0H98N6GNX",
     title: "Gramática y Práctica JLPT N5",
   },
   n4: {
+    series: "n4",
     asin: "B0HHGLWMFC",
     title: "Gramática y Práctica JLPT N4",
   },
   n3: {
+    series: "n3",
     asin: "B0HHTX1WWH",
     title: "Gramática y Práctica JLPT N3",
   },
   n2: {
+    series: "n2",
     asin: "B0HKML3NMJ",
     title: "Gramática y Práctica JLPT N2",
   },
   // ポルトガル語版（Gramática e Prática JLPT）。スペイン語版とは別のKindle
   // 商品（別のASIN）なので、別のキーで管理する。
   n5pt: {
+    series: "n5",
     asin: "B0HPMVYPH3",
     title: "Gramática e Prática JLPT N5",
     lang: "pt",
   },
   n4pt: {
+    series: "n4",
     asin: "B0HPNFR1DX",
     title: "Gramática e Prática JLPT N4",
     lang: "pt",
   },
   n3pt: {
+    series: "n3",
     asin: "B0HQ5QYF2Z",
     title: "Gramática e Prática JLPT N3",
     lang: "pt",
   },
   n2pt: {
+    series: "n2",
     asin: "B0HQ8GFDNH",
     title: "Gramática e Prática JLPT N2",
     lang: "pt",
@@ -54,21 +62,25 @@ const BOOKS = {
   // フランス語版（JLPT Grammaire et Pratique）。スペイン語版・ポルトガル語版とは
   // 別のKindle商品（別のASIN）なので、別のキーで管理する。
   n5fr: {
+    series: "n5",
     asin: "B0HRHSV4Z2",
     title: "JLPT Grammaire et Pratique N5",
     lang: "fr",
   },
   n4fr: {
+    series: "n4",
     asin: "B0HRHWK1DN",
     title: "JLPT Grammaire et Pratique N4",
     lang: "fr",
   },
   n3fr: {
+    series: "n3",
     asin: "B0HSM4G7KX",
     title: "JLPT Grammaire et Pratique N3",
     lang: "fr",
   },
   n2fr: {
+    series: "n2",
     asin: "B0HSKCDX74",
     title: "JLPT Grammaire et Pratique N2",
     lang: "fr",
@@ -76,150 +88,181 @@ const BOOKS = {
   // 英語版（Grammar and Practice JLPT）。スペイン語版・ポルトガル語版とは
   // 別のKindle商品（別のASIN）なので、別のキーで管理する。
   n5en: {
+    series: "n5",
     asin: "B0HLTTBBS6",
     title: "JLPT N5 Grammar and Practice: Formal and Casual Examples, 3 Full Mock Exams, and Essential Vocabulary",
     lang: "en",
   },
   n4en: {
+    series: "n4",
     asin: "B0HLV74N1P",
     title: "JLPT N4 Grammar and Practice: Formal and Casual Examples, 3 Full Mock Exams, and Essential Vocabulary",
     lang: "en",
   },
   n3en: {
+    series: "n3",
     asin: "B0HM26J1BH",
     title: "JLPT N3 Grammar and Practice: Formal and Casual Examples, 3 Full Mock Exams, and Essential Vocabulary",
     lang: "en",
   },
   n2en: {
+    series: "n2",
     asin: "B0HLZPKNYL",
     title: "JLPT N2 Grammar and Practice: Formal and Casual Examples, 3 Full Mock Exams, and Essential Vocabulary",
     lang: "en",
   },
   ejercicios_n3en: {
+    series: "ejercicios_n3",
     asin: "B0H2M63JQ4",
     title: "Japanese Grammar Blueprint 4: Constructing JLPT N3",
     lang: "en",
   },
   curso1en: {
+    series: "curso1",
     asin: "B0H1T6RC2X",
     title: "Japanese Grammar Blueprint 1: JLPT N5, N4",
     lang: "en",
   },
   curso2en: {
+    series: "curso2",
     asin: "B0H1DPK7Y2",
     title: "Japanese Grammar Blueprint 2: JLPT N5, N4",
     lang: "en",
   },
   curso3en: {
+    series: "curso3",
     asin: "B0H2G9SX3S",
     title: "Japanese Grammar Blueprint 3: JLPT N4, N3 - Keigo",
     lang: "en",
   },
   cuentosen: {
+    series: "cuentos",
     asin: "B0H9QY2DCG",
     title: "Japanese Folktales Annotated: Original Japanese, English Translation, Cultural Explanations",
     lang: "en",
   },
   viaja1en: {
+    series: "viaja1",
     asin: "B0C4J46L5M",
     title: "Unlocked Japan I: Insider's Japan Travel Tips",
     lang: "en",
   },
   ejercicios_n3: {
+    series: "ejercicios_n3",
     asin: "B0BSDW9CMS",
     title: "Ejercicios de Examen Japonés JLPT N3",
   },
   curso1: {
+    series: "curso1",
     asin: "B08YYD2ZL2",
     title: "Primer Curso de Japonés Real (N5, N4)",
   },
   curso2: {
+    series: "curso2",
     asin: "B0B4X36M7F",
     title: "Segundo Curso de Japonés Real (N5, N4)",
   },
   curso3: {
+    series: "curso3",
     asin: "B0BJRWZ3TT",
     title: "Tercer Curso de Japonés Real - Keigo (N4, N3)",
   },
   cuentos: {
+    series: "cuentos",
     asin: "B0BRDBRQXF",
     title: "Cuentos Japoneses Tradicionales (N4, N3)",
   },
   culinaria: {
+    series: "culinaria",
     asin: "B0B7KRNQ5Y",
     title: "Tesoros Culinarios de las 47 Prefecturas de Japón",
   },
   viaja1: {
+    series: "viaja1",
     asin: "B09HVFCRR3",
     title: "Viaja Fácil a Japón I",
   },
   viaja2: {
+    series: "viaja2",
     asin: "B09Q336MCC",
     title: "Viaja Fácil a Japón II",
   },
   // ポルトガル語版の「基礎／教養」シリーズ。スペイン語版とは別のKindle商品。
   ejercicios_n3pt: {
+    series: "ejercicios_n3",
     asin: "B0GZN1JK87",
     title: "Objetivo JLPT N3: Gramática e Compreensão Escrita",
     lang: "pt",
   },
   curso1pt: {
+    series: "curso1",
     asin: "B0989LWVD7",
     title: "Primeiro Curso de Japonês Real (N5, N4)",
     lang: "pt",
   },
   curso2pt: {
+    series: "curso2",
     asin: "B0BL78LSMC",
     title: "Segundo Curso de Japonês Real (N5, N4)",
     lang: "pt",
   },
   curso3pt: {
+    series: "curso3",
     asin: "B0DFW864PK",
     title: "Terceiro Curso de Japonês Real - Keigo (N4, N3)",
     lang: "pt",
   },
   cuentospt: {
+    series: "cuentos",
     asin: "B0D9BFVHF8",
     title: "Contos Japoneses Tradicionais (N4, N3)",
     lang: "pt",
   },
   culinariapt: {
+    series: "culinaria",
     asin: "B0BVXMJ8BJ",
     title: "Guia de Cozinha Regional para Viajar pelo Japão",
     lang: "pt",
   },
   viaja1pt: {
+    series: "viaja1",
     asin: "B09NGRSDVR",
     title: "Viaje para o Japão I",
     lang: "pt",
   },
   viaja2pt: {
+    series: "viaja2",
     asin: "B0GHL2X9C1",
     title: "Viaje para o Japão II",
     lang: "pt",
   },
   // フランス語版の「基礎／教養」シリーズ。スペイン語版・ポルトガル語版とは別のKindle商品。
   curso1fr: {
+    series: "curso1",
     asin: "B0GX2ZC1D6",
     title: "Cours pour débutant japonais pratique 1 : JLPT N5, N4",
     lang: "fr",
   },
   curso2fr: {
+    series: "curso2",
     asin: "B0FDBYGBBQ",
     title: "Cours pour débutant japonais pratique 2 : JLPT N5, N4",
     lang: "fr",
   },
   curso3fr: {
+    series: "curso3",
     asin: "B0G5HV53NP",
     title: "Cours pour débutant japonais pratique 3 : JLPT N4, N3",
     lang: "fr",
   },
   ejercicios_n3fr: {
+    series: "ejercicios_n3",
     asin: "B0GFT19RTW",
     title: "Préparation JLPT N3 : Grammaire et Compréhension écrite",
     lang: "fr",
   },
   cuentosfr: {
+    series: "cuentos",
     asin: "B0GLLBGP25",
     title: "Anthologie des récits japonais : avec texte original en japonais",
     lang: "fr",
@@ -227,21 +270,25 @@ const BOOKS = {
   // ドイツ語版（JLPT Grammatik und Praxis）。他言語版とは別のKindle商品
   // （別のASIN）なので、別のキーで管理する。
   n5de: {
+    series: "n5",
     asin: "B0HTKH6KD4",
     title: "JLPT N5 Grammatik und Praxis",
     lang: "de",
   },
   n4de: {
+    series: "n4",
     asin: "B0HTK9Y3B9",
     title: "JLPT N4 Grammatik und Praxis",
     lang: "de",
   },
   n3de: {
+    series: "n3",
     asin: "B0HV5KBPY2",
     title: "JLPT N3 Grammatik und Praxis",
     lang: "de",
   },
   n2de: {
+    series: "n2",
     asin: "B0HV5WPY9S",
     title: "JLPT N2 Grammatik und Praxis",
     lang: "de",
@@ -249,26 +296,31 @@ const BOOKS = {
   // ドイツ語版の「基礎」シリーズ（Japanisch-Grammatik-Kompass）。他言語版とは
   // 別のKindle商品（別のASIN）なので、別のキーで管理する。
   curso1de: {
+    series: "curso1",
     asin: "B0HWTLRS7Q",
     title: "Japanisch-Grammatik-Kompass 1",
     lang: "de",
   },
   curso2de: {
+    series: "curso2",
     asin: "B0HWSWWM4T",
     title: "Japanisch-Grammatik-Kompass 2",
     lang: "de",
   },
   curso3de: {
+    series: "curso3",
     asin: "B0HXP6B522",
     title: "Japanisch-Grammatik-Kompass 3 – Keigo",
     lang: "de",
   },
   ejercicios_n3de: {
+    series: "ejercicios_n3",
     asin: "B0HXPDV2MR",
     title: "Japanisch-Grammatik-Kompass 4 – JLPT N3",
     lang: "de",
   },
   cuentosde: {
+    series: "cuentos",
     asin: "B0HYMHL4T2",
     title: "13 Japanische Volksmärchen",
     lang: "de",
@@ -442,6 +494,94 @@ function wireUpBookTitles(root) {
   });
 }
 
+// 同じ本の別言語版をまとめるためのグループ分け（BOOKSのseriesフィールドが
+// 同じキーなら「同じ本の別言語版」という意味）。
+const SERIES_TO_BOOKS = {};
+Object.keys(BOOKS).forEach((key) => {
+  const book = BOOKS[key];
+  if (!book.series) return;
+  const lang = book.lang || "es";
+  if (!SERIES_TO_BOOKS[book.series]) {
+    SERIES_TO_BOOKS[book.series] = {};
+  }
+  SERIES_TO_BOOKS[book.series][lang] = key;
+});
+
+// 「他の言語版もあります」のリンクを並べる順番（表示の一貫性のため固定）。
+const LANG_DISPLAY_ORDER = ["es", "en", "pt", "fr", "de"];
+
+// 言語名はその言語自身の表記で統一する（訪問者がどの言語のページを
+// 見ていても、リンク先の言語名は同じ表記になる）。
+const LANGUAGE_NATIVE_NAME = {
+  es: "Español",
+  pt: "Português",
+  fr: "Français",
+  en: "English",
+  de: "Deutsch",
+};
+
+// 「他の言語版もあります」という一文。表示しているページの言語ごとに変える。
+const OTHER_LANGS_CAPTION = {
+  es: "También disponible en:",
+  pt: "Também disponível em:",
+  fr: "Aussi disponible en :",
+  en: "Also available in:",
+  de: "Auch erhältlich auf:",
+};
+
+// 他言語版へのリンクは、訪問者がいる場所ではなく「その言語の本を出している
+// ストア」に固定する（フランス語版を紹介するなら常にamazon.fr、など）。
+function amazonLinkForHomeDomain(bookKey) {
+  const book = BOOKS[bookKey];
+  if (!book || book.asin === "PENDING_ASIN") {
+    return null;
+  }
+  const domain = LANGUAGE_FALLBACK_DOMAIN[book.lang || "es"] || DEFAULT_DOMAIN;
+  const url = `https://www.${domain}/dp/${book.asin}`;
+  const tag = DOMAIN_TO_ASSOCIATE_TAG[domain];
+  return tag ? `${url}?tag=${tag}` : url;
+}
+
+// 各本のカードに「他の言語版もあります」という行を追加する。
+// 同じseriesの本が他言語にもある場合にだけ表示する。
+function wireUpOtherLanguages(root) {
+  const scope = root || document;
+  const pageLang = document.documentElement.lang || "es";
+  const caption = OTHER_LANGS_CAPTION[pageLang] || OTHER_LANGS_CAPTION.es;
+
+  const titleEls = scope.querySelectorAll("[data-book-title]");
+  titleEls.forEach((el) => {
+    const key = el.getAttribute("data-book-title");
+    const book = BOOKS[key];
+    const group = book && book.series && SERIES_TO_BOOKS[book.series];
+    if (!group) return;
+
+    const ownLang = book.lang || "es";
+    const others = LANG_DISPLAY_ORDER.filter(
+      (lang) => lang !== ownLang && group[lang]
+    );
+    if (others.length === 0) return;
+
+    const card = el.closest(".book-card");
+    const buyBtn = card && card.querySelector(".btn-accent");
+    if (!buyBtn) return;
+
+    const p = document.createElement("p");
+    p.className = "book-other-langs";
+    p.append(`${caption} `);
+    others.forEach((lang, i) => {
+      if (i > 0) p.append(" · ");
+      const a = document.createElement("a");
+      a.href = amazonLinkForHomeDomain(group[lang]) || "#";
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = LANGUAGE_NATIVE_NAME[lang] || lang;
+      p.append(a);
+    });
+    buyBtn.before(p);
+  });
+}
+
 // 表示している本の一覧をGoogleにも分かりやすくするための構造化データ（JSON-LD）。
 // タイトルの出どころは上のBOOKSオブジェクトだけ（画面表示と完全に同じ
 // データソース）なので、ここだけ書き換えて情報がずれる心配がない。
@@ -480,5 +620,6 @@ function injectBookStructuredData() {
 document.addEventListener("DOMContentLoaded", () => {
   wireUpBookLinks();
   wireUpBookTitles();
+  wireUpOtherLanguages();
   injectBookStructuredData();
 });
